@@ -1,0 +1,7 @@
+{
+  "status": "PASS_NAMESPACE_RECONCILED",
+  "method": "file_key<->file_key via raw",
+  "n_mapped": 192,
+  "metadata_mismatches": 0,
+  "score": 210
+}

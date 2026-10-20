@@ -1,0 +1,20 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_04A_fix_transition_summary_n_val_files",
+  "created_at_utc": "2026-05-17T06:24:39+00:00",
+  "status": "PASS",
+  "operation": "summary recomputation only; no training and no metric recomputation",
+  "dir_04a": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank",
+  "transition_bank": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank\\07_transition_bank_primary.csv",
+  "transition_bank_sha256": "66860461d2777c2bf6da85bc05824f3b7b97b6e355860ac6aa1ba12382a08b41",
+  "detected_file_col": "file_name",
+  "old_summary_backup": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank\\08_transition_summary_primary.before_nval_fix.csv",
+  "new_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank\\08_transition_summary_primary.csv",
+  "new_summary_sha256": "9e17d7ce3596ccf446941f254bd6a33987f534f0c55799bb253aaff2ee3ff5bd",
+  "n_summary_rows": 27,
+  "n_val_files_min": 48,
+  "n_val_files_max": 48,
+  "n_repeats_estimated_unique": [
+    20
+  ]
+}

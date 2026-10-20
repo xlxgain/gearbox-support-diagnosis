@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "unit_tests",
+      "return_code": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "offline_rebuild",
+      "return_code": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "candidate_imports",
+      "return_code": 0,
+      "status": "PASS"
+    }
+  ],
+  "scope": "Independent export; no original source root on PYTHONPATH; existing interpreter dependencies reused",
+  "raw_data_or_large_features_required": false,
+  "training_executed": false,
+  "fresh_environment_installed": false,
+  "unit_test_count": 19,
+  "current_safety_changes_rechecked": true,
+  "min_recall_rebuild_rechecked": true
+}

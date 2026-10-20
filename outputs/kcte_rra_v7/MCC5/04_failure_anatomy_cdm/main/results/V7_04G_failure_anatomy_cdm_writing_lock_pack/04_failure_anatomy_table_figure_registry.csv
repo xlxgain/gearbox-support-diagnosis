@@ -1,0 +1,7 @@
+﻿item_id,source_file,recommended_location,purpose
+Table_FA_1,01_failure_anatomy_main_summary_table.csv,Main text,Compact 04F paper-ready summary and core claims.
+Table_FA_2,02_failure_anatomy_claim_lock.csv,Internal writing lock,Allowed claim strength and boundaries.
+Table_FA_3,evidence_files/04_cdm_three_layer_diagnosis_table.csv,Main text,"CDM three-layer vocabulary: 补齐/补广, 补厚, 补强."
+Table_FA_4,evidence_files/05_cross_dataset_boundary_table.csv,Robustness / Supplement,MCC5 vs external boundary contrast.
+Table_FA_S1,evidence_files/08_source_inventory.csv,Supplement,Upstream 04B-04E source inventory.
+Figure_FA_1,CDM three-layer table + source inventory,Main text,Failure Anatomy → CDM known-risk map schematic.

@@ -1,0 +1,14 @@
+COMMAND: ${ORIGINAL_ROOT}\.venv\Scripts\python.exe ${ORIGINAL_ROOT}\src\kcte_rra_v7\MCC5\06_robustness_external_support\_r20_patched\v7_06F_R20_patched_v7_06E_mcc5_deep_handoff_pack.py --root ${ORIGINAL_ROOT} --source_06a ${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934 --source_06b ${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06B_R20_mcc5_deep_bsm_anatomy_pack --source_06c ${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit --source_06d ${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06D_R20_mcc5_deep_writing_lock_pack --out_dir ${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06E_R20_mcc5_deep_handoff_pack --overwrite
+CWD: ${ORIGINAL_ROOT}
+
+status=PASS
+step=V7_06E_R20_mcc5_deep_handoff_pack
+out_dir=${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06E_R20_mcc5_deep_handoff_pack
+source_brief=${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06E_R20_mcc5_deep_handoff_pack\V7_deep_stress_anatomy_source_brief.md
+manifest=${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06E_R20_mcc5_deep_handoff_pack\V7_deep_stress_anatomy_R20_handoff_manifest.json
+bundle=${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06E_R20_mcc5_deep_handoff_pack\V7_deep_stress_anatomy_handoff_bundle.zip
+n_indexed_files=23
+n_missing_files=0
+next=rerun V7_99A all-results handoff to include 06A-06E deep outputs
+
+RETURN_CODE=0

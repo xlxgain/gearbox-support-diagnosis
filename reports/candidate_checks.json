@@ -1,0 +1,513 @@
+{
+  "status": "PASS_PACKAGING_CHECKS_NOT_FULL_REPRODUCTION",
+  "copied_files_checked": 937,
+  "copy_hash_mismatches": [],
+  "python_files_parsed_and_compiled_in_memory": 110,
+  "syntax_errors": [],
+  "dependencies_observed": [
+    {
+      "import": "joblib",
+      "distribution": "joblib",
+      "installed_version": "1.5.3",
+      "import_spec_available": true
+    },
+    {
+      "import": "lightgbm",
+      "distribution": "lightgbm",
+      "installed_version": "4.6.0",
+      "import_spec_available": true
+    },
+    {
+      "import": "matplotlib",
+      "distribution": "matplotlib",
+      "installed_version": "3.10.9",
+      "import_spec_available": true
+    },
+    {
+      "import": "numpy",
+      "distribution": "numpy",
+      "installed_version": "2.4.4",
+      "import_spec_available": true
+    },
+    {
+      "import": "pandas",
+      "distribution": "pandas",
+      "installed_version": "3.0.2",
+      "import_spec_available": true
+    },
+    {
+      "import": "pywt",
+      "distribution": "PyWavelets",
+      "installed_version": "1.9.0",
+      "import_spec_available": true
+    },
+    {
+      "import": "scipy",
+      "distribution": "scipy",
+      "installed_version": "1.17.1",
+      "import_spec_available": true
+    },
+    {
+      "import": "sklearn",
+      "distribution": "scikit-learn",
+      "installed_version": "1.8.0",
+      "import_spec_available": true
+    },
+    {
+      "import": "tabulate",
+      "distribution": "tabulate",
+      "installed_version": "0.10.0",
+      "import_spec_available": true
+    },
+    {
+      "import": "torch",
+      "distribution": "torch",
+      "installed_version": "2.11.0",
+      "import_spec_available": true
+    }
+  ],
+  "common_import_smoke": [
+    {
+      "module": "src.kcte_rra_v7.common.bsm_metrics",
+      "ok": true,
+      "loaded_from": "src/kcte_rra_v7/common/bsm_metrics.py"
+    },
+    {
+      "module": "src.kcte_rra_v7.common.v5_common_cbi_selectors",
+      "ok": true,
+      "loaded_from": "src/kcte_rra_v7/common/v5_common_cbi_selectors.py"
+    },
+    {
+      "module": "src.kcte_rra_v7.common.v5_common_filelevel_eval",
+      "ok": true,
+      "loaded_from": "src/kcte_rra_v7/common/v5_common_filelevel_eval.py"
+    },
+    {
+      "module": "src.kcte_rra_v7.common.v5_common_signal_feature_contract",
+      "ok": true,
+      "loaded_from": "src/kcte_rra_v7/common/v5_common_signal_feature_contract.py"
+    },
+    {
+      "module": "src.kcte_rra_v6.common.v5_common_signal_feature_contract",
+      "ok": true,
+      "loaded_from": "src/kcte_rra_v6/common/v5_common_signal_feature_contract.py"
+    }
+  ],
+  "signal_contract_checks": [
+    {
+      "dataset": "MCC5",
+      "sensors": [
+        "gearbox_vibration_x",
+        "gearbox_vibration_y",
+        "gearbox_vibration_z"
+      ],
+      "n_features": 63
+    },
+    {
+      "dataset": "Aalto",
+      "sensors": [
+        "acc3",
+        "acc4",
+        "acc1"
+      ],
+      "n_features": 63
+    },
+    {
+      "dataset": "Paderborn",
+      "sensors": [
+        "phase_current_1",
+        "phase_current_2",
+        "vibration_1"
+      ],
+      "n_features": 63
+    }
+  ],
+  "fixed_splits": {
+    "MCC5": {
+      "rows": 240,
+      "unique_records": 240,
+      "split_counts": {
+        "val": 48,
+        "train_pool": 144,
+        "test": 48
+      }
+    },
+    "Aalto": {
+      "rows": 425,
+      "unique_records": 425,
+      "split_counts": {
+        "val": 157,
+        "train_pool": 250,
+        "test": 18
+      }
+    },
+    "Paderborn": {
+      "rows": 2559,
+      "unique_records": 2559,
+      "split_counts": {
+        "test": 479,
+        "train_pool": 1600,
+        "val": 480
+      },
+      "bearing_code_pairwise_disjoint": true
+    }
+  },
+  "external_inputs": [
+    {
+      "id": "MCC5_C63",
+      "candidate_expected_path": "data/kcte_rra_v5/MCC5/05_feature_sets/main_gearbox_xyz/C63_no_constant_time.csv",
+      "historical_sha256": "0cbaa5475a097a4b1a1339af551669df6a5b67d83165347855f0bb0051f3e108",
+      "hash_source": "outputs/kcte_rra_v7/MCC5/03_coverage_aware_cbi/main/results/V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel/run_manifest.json",
+      "copied": false,
+      "reason": "Large feature CSV intentionally external",
+      "required_for": "Classical training; never needed just to inspect existing summaries",
+      "present_in_candidate": false
+    },
+    {
+      "id": "Aalto_C63",
+      "candidate_expected_path": "data/kcte_rra_v5/Aalto/05_feature_sets/main_acc_top3_v5_00M/C63_no_constant_time.csv",
+      "historical_sha256": "276eb0ecc0ebe1597de8c2a89c9426f9c4412a09b200f9fec195fb845b095373",
+      "hash_source": "outputs/kcte_rra_v7/external_support/main/results/V7_05A_external_crossplatform_cbi_2budget_3clf/Aalto/12_U_select_manifest.json",
+      "copied": false,
+      "reason": "Large feature CSV intentionally external",
+      "required_for": "Classical training; never needed just to inspect existing summaries",
+      "present_in_candidate": false
+    },
+    {
+      "id": "Paderborn_C63",
+      "candidate_expected_path": "data/kcte_rra_v5/Paderborn/04_features/paderborn_C63_native_time_wpt_w8192_s8192.csv",
+      "historical_sha256": "f80562fe8ee14a10b03727df94e2f0ffb6acf906b8e6000b1864533f09e3d31f",
+      "hash_source": "outputs/kcte_rra_v7/external_support/main/results/V7_05A_external_crossplatform_cbi_2budget_3clf/Paderborn/12_U_select_manifest.json",
+      "copied": false,
+      "reason": "Large feature CSV intentionally external",
+      "required_for": "Classical training; never needed just to inspect existing summaries",
+      "present_in_candidate": false
+    },
+    {
+      "id": "MCC5_tensor_X_raw_windows_float32.npy",
+      "candidate_expected_path": "data/kcte_rra_v5/MCC5/07_deep_tensors/V5_06B_deep_raw_window_tensor_bank/X_raw_windows_float32.npy",
+      "historical_sha256": null,
+      "hash_source": "R20 15_run_manifest records paths; not asserting an unrecorded full-file hash",
+      "copied": false,
+      "reason": "External tensor bank/index; no new tensor generation in phase one",
+      "required_for": "R20 deep training (y_label_id file belongs to upstream bank; R20 may derive labels from index)",
+      "present_in_candidate": false
+    },
+    {
+      "id": "MCC5_tensor_tensor_bank_index.csv",
+      "candidate_expected_path": "data/kcte_rra_v5/MCC5/07_deep_tensors/V5_06B_deep_raw_window_tensor_bank/tensor_bank_index.csv",
+      "historical_sha256": null,
+      "hash_source": "R20 15_run_manifest records paths; not asserting an unrecorded full-file hash",
+      "copied": false,
+      "reason": "External tensor bank/index; no new tensor generation in phase one",
+      "required_for": "R20 deep training (y_label_id file belongs to upstream bank; R20 may derive labels from index)",
+      "present_in_candidate": false
+    },
+    {
+      "id": "MCC5_tensor_y_label_id_int64.npy",
+      "candidate_expected_path": "data/kcte_rra_v5/MCC5/07_deep_tensors/V5_06B_deep_raw_window_tensor_bank/y_label_id_int64.npy",
+      "historical_sha256": null,
+      "hash_source": "R20 15_run_manifest records paths; not asserting an unrecorded full-file hash",
+      "copied": false,
+      "reason": "External tensor bank/index; no new tensor generation in phase one",
+      "required_for": "R20 deep training (y_label_id file belongs to upstream bank; R20 may derive labels from index)",
+      "present_in_candidate": false
+    },
+    {
+      "id": "MCC5_window_index",
+      "candidate_expected_path": "data/kcte_rra_v5/MCC5/03_windows/window_index.csv",
+      "historical_sha256": null,
+      "copied": false,
+      "reason": "Window-level index intentionally external; file-level fixed splits retained",
+      "required_for": "Upstream feature/tensor generation; rebuild and relocate paths only after validation",
+      "present_in_candidate": false
+    },
+    {
+      "id": "Aalto_window_index",
+      "candidate_expected_path": "data/kcte_rra_v5/Aalto/03_window_index/window_index.csv",
+      "historical_sha256": null,
+      "copied": false,
+      "reason": "Window-level index intentionally external; file-level fixed splits retained",
+      "required_for": "Upstream feature/tensor generation; rebuild and relocate paths only after validation",
+      "present_in_candidate": false
+    },
+    {
+      "id": "Paderborn_window_index",
+      "candidate_expected_path": "data/kcte_rra_v5/Paderborn/03_windows/paderborn_window_index_paderborn_hf3_C63_native_w8192_s8192_SIGNAL_OK.csv",
+      "historical_sha256": null,
+      "copied": false,
+      "reason": "Window-level index intentionally external; file-level fixed splits retained",
+      "required_for": "Upstream feature/tensor generation; rebuild and relocate paths only after validation",
+      "present_in_candidate": false
+    }
+  ],
+  "fixed_split_errors": [],
+  "unresolved_explicit_local_imports": [],
+  "optional_dynamic_module_names_not_present": [
+    {
+      "path": "src/kcte_rra_v5/00_data_contract/v5_00F_trainval_only_sensor_selection.py",
+      "line": 75,
+      "module": "kcte_rra_v4_rawlocked",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v5/00_data_contract/v5_00M_main_gearbox_xyz_f75_feature_sets.py",
+      "line": 116,
+      "module": "kcte_rra_v4_rawlocked",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v5/08_external_replication/v5_08C_aalto_v5_00M_derived_feature_sets.py",
+      "line": 120,
+      "module": "kcte_rra_v4_rawlocked",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v6/common/v5_common_signal_feature_contract.py",
+      "line": 96,
+      "module": "kcte_rra_v4_rawlocked",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/common/v5_common_signal_feature_contract.py",
+      "line": 96,
+      "module": "kcte_rra_v4_rawlocked",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01A_protocol_ladder_input_audit.py",
+      "line": 85,
+      "module": "src.kcte_rra_v7.common.v5_common_signal_feature_contract_v2",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01A_protocol_ladder_input_audit.py",
+      "line": 86,
+      "module": "src.kcte_rra_v5.common.v5_common_signal_feature_contract",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01A_protocol_ladder_input_audit.py",
+      "line": 87,
+      "module": "src.kcte_rra_v5.common.v5_common_signal_feature_contract_v2",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01A_protocol_ladder_input_audit.py",
+      "line": 252,
+      "module": "src.kcte_rra_v5/common signal-feature contract",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01B_protocol_ladder_r1_r2_countercheck.py",
+      "line": 124,
+      "module": "src.kcte_rra_v7.common.v5_common_signal_feature_contract_v2",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01B_protocol_ladder_r1_r2_countercheck.py",
+      "line": 125,
+      "module": "src.kcte_rra_v5.common.v5_common_signal_feature_contract",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01B_protocol_ladder_r1_r2_countercheck.py",
+      "line": 126,
+      "module": "src.kcte_rra_v5.common.v5_common_signal_feature_contract_v2",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01B_protocol_ladder_r1_r2_countercheck.py",
+      "line": 149,
+      "module": "src.kcte_rra_v7.common.v5_common_filelevel_eval_v3",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01B_protocol_ladder_r1_r2_countercheck.py",
+      "line": 150,
+      "module": "src.kcte_rra_v5.common.v5_common_filelevel_eval",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01B_protocol_ladder_r1_r2_countercheck.py",
+      "line": 151,
+      "module": "src.kcte_rra_v5.common.v5_common_filelevel_eval_v3",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 121,
+      "module": "src.kcte_rra_v7.common.v5_common_signal_feature_contract_v2",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 122,
+      "module": "src.kcte_rra_v5.common.v5_common_signal_feature_contract",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 123,
+      "module": "src.kcte_rra_v5.common.v5_common_signal_feature_contract_v2",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 138,
+      "module": "src.kcte_rra_v7.common.v5_common_filelevel_eval_v3",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 139,
+      "module": "src.kcte_rra_v5.common.v5_common_filelevel_eval",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 140,
+      "module": "src.kcte_rra_v5.common.v5_common_filelevel_eval_v3",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 155,
+      "module": "src.kcte_rra_v7.common.v5_common_cbi_selectors_v3",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 156,
+      "module": "src.kcte_rra_v5.common.v5_common_cbi_selectors",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 157,
+      "module": "src.kcte_rra_v5.common.v5_common_cbi_selectors_v3",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 172,
+      "module": "src.kcte_rra_v7.common.bsm_metrics_fixed",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 173,
+      "module": "src.kcte_rra_v5.common.bsm_metrics",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/01_protocol_ladder/v7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi.py",
+      "line": 174,
+      "module": "src.kcte_rra_v5.common.bsm_metrics_fixed",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/06_robustness_external_support/_r20_patched/v7_06F_R20_patched_v7_06A_mcc5_rawsignal_deep_stress.py",
+      "line": 94,
+      "module": "src.kcte_rra_v7.common.cbi_selectors",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/06_robustness_external_support/_r20_patched/v7_06F_R20_patched_v7_06A_mcc5_rawsignal_deep_stress.py",
+      "line": 95,
+      "module": "src.kcte_rra_v5.common.v5_common_cbi_selectors",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/06_robustness_external_support/_r20_patched/v7_06F_R20_patched_v7_06A_mcc5_rawsignal_deep_stress.py",
+      "line": 106,
+      "module": "src.kcte_rra_v5.common.bsm_metrics",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/06_robustness_external_support/v7_06A_mcc5_rawsignal_deep_stress.py",
+      "line": 89,
+      "module": "src.kcte_rra_v7.common.cbi_selectors",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/06_robustness_external_support/v7_06A_mcc5_rawsignal_deep_stress.py",
+      "line": 90,
+      "module": "src.kcte_rra_v5.common.v5_common_cbi_selectors",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "src/kcte_rra_v7/mcc5/06_robustness_external_support/v7_06A_mcc5_rawsignal_deep_stress.py",
+      "line": 101,
+      "module": "src.kcte_rra_v5.common.bsm_metrics",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "tools/check_candidate.py",
+      "line": 171,
+      "module": "kcte_rra_",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "tools/check_candidate.py",
+      "line": 95,
+      "module": "src.kcte_rra_",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    },
+    {
+      "path": "tools/check_candidate.py",
+      "line": 95,
+      "module": "kcte_rra_",
+      "exists": false,
+      "note": "Candidate list may include fallback names; not all must exist."
+    }
+  ],
+  "path_portability_findings_count": 5,
+  "forbidden_binary_files": [],
+  "original_verification": {
+    "checked": 1104,
+    "changed_or_missing": []
+  },
+  "training_executed": false,
+  "limits": [
+    "No experiment entrypoint imported or executed.",
+    "Imports use the observed existing environment, not a fresh installation.",
+    "No full raw signals, feature CSVs, tensors, weights, or large prediction banks read.",
+    "Missing legacy fallbacks are reported separately from the working V7 primary imports."
+  ]
+}

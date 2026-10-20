@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gearbox-support-diagnosis"
+version = "0.1.0"
+description = "Research candidate for file-level training support, BSM and CBI in fault diagnosis"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+deep = ["torch>=2.2,<3"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gearbox_support*", "src.kcte_rra_v5*", "src.kcte_rra_v6*", "src.kcte_rra_v7*"]
+namespaces = true

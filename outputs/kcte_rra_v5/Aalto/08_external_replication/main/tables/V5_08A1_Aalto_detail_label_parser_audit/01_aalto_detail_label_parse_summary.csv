@@ -1,0 +1,11 @@
+﻿metric,value
+n_files,425
+n_label_binary,2
+n_fault_modes_including_healthy,5
+n_severity_including_healthy,3
+n_label_detail,9
+n_conditions,18
+n_concepts_binary,36
+n_concepts_detail,162
+n_unparsed_label_detail,0
+n_unparsed_condition,0

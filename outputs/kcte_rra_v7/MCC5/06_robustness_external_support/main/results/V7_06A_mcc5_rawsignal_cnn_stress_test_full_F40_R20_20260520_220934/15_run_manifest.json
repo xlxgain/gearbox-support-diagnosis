@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-20 22:52:36",
+  "script": "v7_06F_R20_patched_v7_06A_mcc5_rawsignal_deep_stress.py",
+  "run_namespace": "kcte_rra_v7",
+  "mode": "full",
+  "dataset": "MCC5",
+  "purpose": "V7 raw-signal CNN/TinyResNet stress test; not an architecture benchmark",
+  "project_root": "${ORIGINAL_ROOT}",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+  "tensor_bank_dir": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\07_deep_tensors\\V5_06B_deep_raw_window_tensor_bank",
+  "x_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\07_deep_tensors\\V5_06B_deep_raw_window_tensor_bank\\X_raw_windows_float32.npy",
+  "meta_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\07_deep_tensors\\V5_06B_deep_raw_window_tensor_bank\\tensor_bank_index.csv",
+  "x_shape": [
+    9024,
+    3,
+    8192
+  ],
+  "selector_source": "src.kcte_rra_v7.common.v5_common_cbi_selectors",
+  "selector_import_errors": [],
+  "bsm_source": "src.kcte_rra_v7.common.bsm_metrics",
+  "bsm_import_errors": [],
+  "protocols": [
+    "random_budget",
+    "label_uniform_random",
+    "cbi_lucf_v1"
+  ],
+  "architectures": [
+    "tiny_cnn",
+    "tiny_resnet"
+  ],
+  "fraction": 0.4,
+  "budget": 58,
+  "repeats": 20,
+  "epochs": 8,
+  "patience": 3,
+  "early_metric": "val_file_macro_f1",
+  "max_windows_per_file": 0,
+  "n_train_pool_files": 144,
+  "n_val_files": 48,
+  "n_error_rows": 0,
+  "n_test_rows_used": 0,
+  "old_outputs_used": false,
+  "old_v6_import_used": false,
+  "paper_final_data": true,
+  "interpretation": "Use as raw-signal stress-test evidence only. Do not claim CNN/ResNet innovation or SOTA."
+}

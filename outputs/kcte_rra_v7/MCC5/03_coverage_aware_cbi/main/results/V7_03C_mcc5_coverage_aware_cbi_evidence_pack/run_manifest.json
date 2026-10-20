@@ -1,0 +1,48 @@
+{
+  "project": "kcte_rra_v7",
+  "dataset": "MCC5",
+  "step": "V7_03C_mcc5_coverage_aware_cbi_evidence_pack",
+  "created_at_utc": "2026-05-17T03:30:38+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "source_03b_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel",
+  "metric_by_run": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel\\06_metric_by_run_with_bsm.csv",
+  "metric_by_run_sha256": "54cfaaf4fc102c49622a2bbd6a980e7d968f85a0b7ca8d9e1c6ea4c23ce4e145",
+  "paper_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel\\07_paper_metric_summary_with_bsm.csv",
+  "paper_summary_sha256": "6991f94893968b4c328857ee1cd6ad8f58aef7d59425f03473a286cb0c1b7c69",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03C_mcc5_coverage_aware_cbi_evidence_pack",
+  "n_metric_by_run_rows": 720,
+  "n_paper_summary_rows": 36,
+  "n_paired_delta_rows": 540,
+  "n_delta_label_rows": 9,
+  "n_samebudget_main_rows": 36,
+  "selectors": [
+    "cbi_lucf_v1",
+    "condition_balanced_random",
+    "label_uniform_random",
+    "random_budget"
+  ],
+  "classifiers": [
+    "LightGBM",
+    "LogisticRegression",
+    "SVM_RBF"
+  ],
+  "fractions": [
+    0.2,
+    0.4,
+    0.6
+  ],
+  "claim_gate_status_counts": {
+    "PASS": 6,
+    "PASS_WITH_CAVEAT": 1,
+    "PARTIAL": 1
+  },
+  "primary_baseline": "label_uniform_random",
+  "same_budget_control": true,
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "claim_role": "paper-ready coverage-aware CBI evidence pack"
+}

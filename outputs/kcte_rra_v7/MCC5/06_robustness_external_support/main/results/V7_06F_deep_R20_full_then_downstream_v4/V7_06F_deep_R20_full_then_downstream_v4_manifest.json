@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "step": "V7_06F_deep_R20_full_then_downstream_v4",
+  "created_at": "2026-05-20 22:09:32",
+  "finished_at": "2026-05-20 22:52:41",
+  "elapsed_seconds": 2589.174166,
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06F_deep_R20_full_then_downstream_v4",
+  "sources": {
+    "source_06a": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+    "out_06b": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06B_R20_mcc5_deep_bsm_anatomy_pack",
+    "out_06c": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit",
+    "out_06d": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06D_R20_mcc5_deep_writing_lock_pack",
+    "out_06e": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack"
+  },
+  "candidate_06a_outputs": [
+    {
+      "dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_FULLDATA_DRYRUN_F40_R1_E1_BOTH",
+      "name": "V7_06A_mcc5_rawsignal_cnn_stress_test_FULLDATA_DRYRUN_F40_R1_E1_BOTH",
+      "has_required_files": true,
+      "missing": [],
+      "n_rows": 6,
+      "n_arch": 2,
+      "n_protocols": 3,
+      "n_repeats": 1,
+      "min_repeat": 0,
+      "max_repeat": 0,
+      "epochs_values": "",
+      "max_windows_per_file_values": "0",
+      "status_pass_rows": 6,
+      "mtime": 1779009238.1880727
+    },
+    {
+      "dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_FULL_F40_R10_E8_BOTH",
+      "name": "V7_06A_mcc5_rawsignal_cnn_stress_test_FULL_F40_R10_E8_BOTH",
+      "has_required_files": true,
+      "missing": [],
+      "n_rows": 60,
+      "n_arch": 2,
+      "n_protocols": 3,
+      "n_repeats": 10,
+      "min_repeat": 0,
+      "max_repeat": 9,
+      "epochs_values": "",
+      "max_windows_per_file_values": "0",
+      "status_pass_rows": 60,
+      "mtime": 1779010586.0758238
+    },
+    {
+      "dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+      "name": "V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+      "has_required_files": true,
+      "missing": [],
+      "n_rows": 120,
+      "n_arch": 2,
+      "n_protocols": 3,
+      "n_repeats": 20,
+      "min_repeat": 0,
+      "max_repeat": 19,
+      "epochs_values": "",
+      "max_windows_per_file_values": "0",
+      "status_pass_rows": 120,
+      "mtime": 1779288756.6633584
+    },
+    {
+      "dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_smoke_F40_R1_20260520_215258",
+      "name": "V7_06A_mcc5_rawsignal_cnn_stress_test_smoke_F40_R1_20260520_215258",
+      "has_required_files": true,
+      "missing": [],
+      "n_rows": 6,
+      "n_arch": 2,
+      "n_protocols": 3,
+      "n_repeats": 1,
+      "min_repeat": 0,
+      "max_repeat": 0,
+      "epochs_values": "",
+      "max_windows_per_file_values": "2",
+      "status_pass_rows": 6,
+      "mtime": 1779285183.322899
+    },
+    {
+      "dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_SMOKE_F40_R1_E1_BOTH",
+      "name": "V7_06A_mcc5_rawsignal_cnn_stress_test_SMOKE_F40_R1_E1_BOTH",
+      "has_required_files": true,
+      "missing": [],
+      "n_rows": 6,
+      "n_arch": 2,
+      "n_protocols": 3,
+      "n_repeats": 1,
+      "min_repeat": 0,
+      "max_repeat": 0,
+      "epochs_values": "",
+      "max_windows_per_file_values": "2",
+      "status_pass_rows": 6,
+      "mtime": 1779009024.4733188
+    }
+  ],
+  "run_rows": [
+    {
+      "key": "06A_FULL",
+      "script": "${ORIGINAL_ROOT}\\src\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\_r20_patched\\v7_06F_R20_patched_v7_06A_mcc5_rawsignal_deep_stress.py",
+      "status": "PASS",
+      "return_code": 0,
+      "command": "${ORIGINAL_ROOT}\\.venv\\Scripts\\python.exe ${ORIGINAL_ROOT}\\src\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\_r20_patched\\v7_06F_R20_patched_v7_06A_mcc5_rawsignal_deep_stress.py --root ${ORIGINAL_ROOT} --mode full --repeats 20 --epochs 8 --max_windows_per_file 0 --torch_threads 14 --protocols random_budget,label_uniform_random,cbi_lucf_v1 --architectures tiny_cnn,tiny_resnet --fraction 0.4 --overwrite",
+      "log": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06F_deep_R20_full_then_downstream_v4\\logs\\06A_FULL.log"
+    },
+    {
+      "key": "06B",
+      "script": "${ORIGINAL_ROOT}\\src\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\_r20_patched\\v7_06F_R20_patched_v7_06B_mcc5_deep_bsm_anatomy_pack.py",
+      "status": "PASS",
+      "return_code": 0,
+      "command": "${ORIGINAL_ROOT}\\.venv\\Scripts\\python.exe ${ORIGINAL_ROOT}\\src\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\_r20_patched\\v7_06F_R20_patched_v7_06B_mcc5_deep_bsm_anatomy_pack.py --root ${ORIGINAL_ROOT} --source_dir ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934 --output_dir ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06B_R20_mcc5_deep_bsm_anatomy_pack --overwrite",
+      "log": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06F_deep_R20_full_then_downstream_v4\\logs\\06B.log"
+    },
+    {
+      "key": "06C",
+      "script": "${ORIGINAL_ROOT}\\src\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\_r20_patched\\v7_06F_R20_patched_v7_06C_mcc5_deep_tail_floor_bsm_response_audit.py",
+      "status": "PASS",
+      "return_code": 0,
+      "command": "${ORIGINAL_ROOT}\\.venv\\Scripts\\python.exe ${ORIGINAL_ROOT}\\src\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\_r20_patched\\v7_06F_R20_patched_v7_06C_mcc5_deep_tail_floor_bsm_response_audit.py --root ${ORIGINAL_ROOT} --source_dir ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934 --out_dir ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit --overwrite",
+      "log": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06F_deep_R20_full_then_downstream_v4\\logs\\06C.log"
+    },
+    {
+      "key": "06D",
+      "script": "${ORIGINAL_ROOT}\\src\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\_r20_patched\\v7_06F_R20_patched_v7_06D_mcc5_deep_writing_lock_pack.py",
+      "status": "PASS",
+      "return_code": 0,
+      "command": "${ORIGINAL_ROOT}\\.venv\\Scripts\\python.exe ${ORIGINAL_ROOT}\\src\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\_r20_patched\\v7_06F_R20_patched_v7_06D_mcc5_deep_writing_lock_pack.py --root ${ORIGINAL_ROOT} --source_06a ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934 --source_06b ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06B_R20_mcc5_deep_bsm_anatomy_pack --source_06c ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit --out_dir ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06D_R20_mcc5_deep_writing_lock_pack --overwrite",
+      "log": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06F_deep_R20_full_then_downstream_v4\\logs\\06D.log"
+    },
+    {
+      "key": "06E",
+      "script": "${ORIGINAL_ROOT}\\src\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\_r20_patched\\v7_06F_R20_patched_v7_06E_mcc5_deep_handoff_pack.py",
+      "status": "PASS",
+      "return_code": 0,
+      "command": "${ORIGINAL_ROOT}\\.venv\\Scripts\\python.exe ${ORIGINAL_ROOT}\\src\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\_r20_patched\\v7_06F_R20_patched_v7_06E_mcc5_deep_handoff_pack.py --root ${ORIGINAL_ROOT} --source_06a ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934 --source_06b ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06B_R20_mcc5_deep_bsm_anatomy_pack --source_06c ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit --source_06d ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06D_R20_mcc5_deep_writing_lock_pack --out_dir ${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack --overwrite",
+      "log": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06F_deep_R20_full_then_downstream_v4\\logs\\06E.log"
+    }
+  ],
+  "next_if_pass": "Inspect R20 06D/06E outputs; then refresh 99A/99D/99F with M6 source pointed to R20."
+}

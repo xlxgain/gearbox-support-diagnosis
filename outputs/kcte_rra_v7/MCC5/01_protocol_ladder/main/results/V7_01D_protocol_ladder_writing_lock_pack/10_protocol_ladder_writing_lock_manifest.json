@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "step": "V7_01D_protocol_ladder_writing_lock_pack",
+  "created_at": "2026-05-17 20:18:36",
+  "project_root": "${ORIGINAL_ROOT}",
+  "dataset": "MCC5",
+  "run_namespace": "kcte_rra_v7",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack",
+  "source_dirs": {
+    "01A": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01A_protocol_ladder_input_audit",
+    "01B": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01B_protocol_ladder_r1_r2_countercheck",
+    "01C": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi"
+  },
+  "paper_position": "Protocol ladder as reliability audit chain; not a classifier contribution.",
+  "paper_verdict": "LOCKED_FOR_WRITING",
+  "input_contract": "01A public C63 feature contract PASS",
+  "r1_r2_core": "window-random leaked file aggregation vs strict file-level countercheck",
+  "r3_r4_core": "F40 random/label-uniform/CBI same-budget small-file coverage response",
+  "n_missing_key_files": 0,
+  "allowed_summary": [
+    "R1 window-random is optimistic and not a formal file-level reliability claim.",
+    "R2 strict file-level countercheck lowers the leaked file-aggregation reliability claim.",
+    "R3 random small-file selection exposes support fracture.",
+    "R4 CBI eliminates BSM0 and improves file-level reliability under the same F40 budget.",
+    "Label-uniform shows the improvement is not merely class balancing."
+  ],
+  "forbidden_summary": [
+    "No new classifier claim.",
+    "No deployable optimal sampler claim.",
+    "No claim that CBI fully repairs all coverage dimensions.",
+    "No use of test for training, selection, BSM target, or tuning."
+  ],
+  "outputs": {
+    "master_index": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\00_protocol_ladder_evidence_master_index.csv",
+    "main_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\01_protocol_ladder_main_summary_table.csv",
+    "r1r2": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\02_protocol_ladder_r1_r2_cliff_table.csv",
+    "r3r4": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\03_protocol_ladder_r3_r4_coverage_response_table.csv",
+    "claim_lock": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\04_protocol_ladder_claim_lock.csv",
+    "allowed_forbidden": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\05_protocol_ladder_allowed_forbidden_claims.csv",
+    "registry": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\06_protocol_ladder_table_figure_registry.csv",
+    "anchors": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\07_protocol_ladder_discussion_evidence_anchors.csv",
+    "paragraphs": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\08_protocol_ladder_writing_paragraphs.md",
+    "source_brief": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\09_protocol_ladder_source_brief.md",
+    "manifest": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01D_protocol_ladder_writing_lock_pack\\10_protocol_ladder_writing_lock_manifest.json"
+  },
+  "next_step_if_pass": "Refresh V7_99A all-results handoff so 01A-01D protocol ladder evidence enters global source brief/SQLite."
+}

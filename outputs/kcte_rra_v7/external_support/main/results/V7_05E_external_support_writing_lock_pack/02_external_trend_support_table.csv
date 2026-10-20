@@ -1,0 +1,5 @@
+﻿dataset,budget_or_fraction,classifier,concept_definition,delta_bsm0,delta_lowcov_le1,delta_density_risk,delta_macro_f1,delta_gmean,delta_wrong_files,trend_verdict,boundary_note,source_row_excerpt
+Aalto,20%,,,,,0.0012,0.1154,,,,,Dataset=Aalto; Budget=20%; Files=50; Random macro-F1=0.4161; Label-uniform macro-F1=0.5315; CBI-LUCF macro-F1=0.5114; Random→LU Δmacro-F1=0.1154; LU→CBI Δmacro-F1=-0.0201
+Aalto,40%,,,,,0.0068,0.0868,,,,,Dataset=Aalto; Budget=40%; Files=100; Random macro-F1=0.5712; Label-uniform macro-F1=0.658; CBI-LUCF macro-F1=0.6699; Random→LU Δmacro-F1=0.0868; LU→CBI Δmacro-F1=0.0119
+Paderborn,20%,,,,,8.02e-07,0.0157,,,,,Dataset=Paderborn; Budget=20%; Files=320; Random macro-F1=0.539; Label-uniform macro-F1=0.5547; CBI-LUCF macro-F1=0.5517; Random→LU Δmacro-F1=0.0157; LU→CBI Δmacro-F1=-0.003
+Paderborn,40%,,,,,2.69e-18,-0.002,,,,,Dataset=Paderborn; Budget=40%; Files=640; Random macro-F1=0.5523; Label-uniform macro-F1=0.5503; CBI-LUCF macro-F1=0.5546; Random→LU Δmacro-F1=-0.002; LU→CBI Δmacro-F1=0.0042

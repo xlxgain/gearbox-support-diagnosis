@@ -1,0 +1,4 @@
+﻿split,n_files,n_labels,n_conditions,n_label_condition_concepts,min_files_per_concept,median_files_per_concept,max_files_per_concept
+test,479,4,4,16,20,29.5,40
+train_pool,1600,4,4,16,20,110.0,160
+val,480,4,4,16,20,30.0,40

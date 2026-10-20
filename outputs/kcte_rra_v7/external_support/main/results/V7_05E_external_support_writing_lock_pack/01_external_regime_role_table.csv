@@ -1,0 +1,3 @@
+﻿dataset,dataset_native_concept,risk_regime,main_evidence_role,allowed_claim,boundary
+Aalto,,,class/health imbalance + coverage-repair positive case,Do not claim CBI improves Aalto at the 20% over-compressed budget.,
+Paderborn,,,coverage-saturation negative control / specificity case,Do not present Paderborn as strong CBI repair evidence or as a failed dataset.,

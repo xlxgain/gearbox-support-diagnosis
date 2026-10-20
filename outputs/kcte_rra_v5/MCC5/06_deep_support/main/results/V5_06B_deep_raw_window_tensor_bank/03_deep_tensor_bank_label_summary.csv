@@ -1,0 +1,17 @@
+fixed_split,label_8class,n_windows,n_files
+train_pool,gear_pitting,1034,22
+train_pool,gear_wear,1034,22
+train_pool,health,282,6
+train_pool,miss_teeth,282,6
+train_pool,teeth_break,1034,22
+train_pool,teeth_break_and_bearing_inner,1034,22
+train_pool,teeth_break_and_bearing_outer,1034,22
+train_pool,teeth_crack,1034,22
+val,gear_pitting,329,7
+val,gear_wear,329,7
+val,health,141,3
+val,miss_teeth,141,3
+val,teeth_break,329,7
+val,teeth_break_and_bearing_inner,329,7
+val,teeth_break_and_bearing_outer,329,7
+val,teeth_crack,329,7

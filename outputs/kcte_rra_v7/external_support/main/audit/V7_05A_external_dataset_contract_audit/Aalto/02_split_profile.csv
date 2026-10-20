@@ -1,0 +1,4 @@
+﻿split,n_rows,n_files,n_labels,n_speed_condition,n_load_condition,n_condition_id,n_label_condition_concepts
+test,2880,18,1,6,3,18,18
+train_pool,65385,250,9,6,3,18,162
+val,49722,157,9,6,3,18,157

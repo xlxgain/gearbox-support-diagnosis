@@ -1,0 +1,10 @@
+﻿classifier,fraction,budget,persistent_mean_right_support,persistent_thin_unresolved_no_improvement_rate,persistent_feature_same_label_weak_rate,persistent_minus_rescued_nn_same_label_dist,persistent_minus_stable_nn_same_label_dist,right_covered_persistent_rows,boundary_diagnosis,cdm_action
+LightGBM,0.2,29,0.35172413793103446,0.7655172413793103,1.0,1.4953758591362973,1.339412061026028,0,support_thickness_deficit_dominant,补厚: targeted support thickening for thin label-speed-load concepts
+LightGBM,0.4,58,1.145985401459854,0.5766423357664233,1.0,-0.0625593728878675,-0.08718129698555988,0,support_thickness_deficit_dominant,补厚: targeted support thickening for thin label-speed-load concepts
+LightGBM,0.6,86,2.032967032967033,0.31868131868131866,1.0,-0.2125452036171298,0.07442918311626556,4,limited_representation_gap_in_covered_residual,补强: representation/feature-space audit for covered residual subset
+LogisticRegression,0.2,29,0.38235294117647056,0.761437908496732,1.0,1.5699918211597135,1.2597304776100167,0,support_thickness_deficit_dominant,补厚: targeted support thickening for thin label-speed-load concepts
+LogisticRegression,0.4,58,1.1333333333333333,0.64,1.0,0.7858512926166235,0.05734911784926666,0,support_thickness_deficit_dominant,补厚: targeted support thickening for thin label-speed-load concepts
+LogisticRegression,0.6,86,2.0316455696202533,0.35443037974683544,1.0,0.2637440404862703,-0.04666654704360784,5,limited_representation_gap_in_covered_residual,补强: representation/feature-space audit for covered residual subset
+SVM_RBF,0.2,29,0.36065573770491804,0.7770491803278688,1.0,1.0475388318068966,1.2352504105650395,0,support_thickness_deficit_dominant,补厚: targeted support thickening for thin label-speed-load concepts
+SVM_RBF,0.4,58,1.118881118881119,0.6293706293706294,1.0,0.5494277501842708,0.09620269917510349,0,support_thickness_deficit_dominant,补厚: targeted support thickening for thin label-speed-load concepts
+SVM_RBF,0.6,86,1.8373983739837398,0.4878048780487805,1.0,0.518438838547969,0.13503412150058036,4,limited_representation_gap_in_covered_residual,补强: representation/feature-space audit for covered residual subset

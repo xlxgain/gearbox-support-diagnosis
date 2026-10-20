@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "main_status": "AALTO_FORMAL_SENSOR_CONTRACT_LOCK_READY",
+  "project": "kcte_rra_v5",
+  "dataset": "Aalto",
+  "step": "V5_08A4R_Aalto_formal_sensor_contract_lock",
+  "created_at": "2026-05-10 22:13:20",
+  "sensor_group_name": "aalto_acc_top3_trainval_only",
+  "main_sensors": [
+    "acc3",
+    "acc4",
+    "acc1"
+  ],
+  "strict_core_sensors": [
+    "acc3",
+    "acc1"
+  ],
+  "all_candidate_accelerometers": [
+    "acc1",
+    "acc2",
+    "acc3",
+    "acc4"
+  ],
+  "selection_source_step": "V5_08A3R_Aalto_trainval_only_sensor_reselection",
+  "selection_lock_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\sensor_selection_trainval_only\\aalto_sensor_selection_trainval_only_lock.json",
+  "selection_score_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\tables\\V5_08A3R_Aalto_trainval_only_sensor_reselection\\05_sensor_selection_scores_trainval_only.csv",
+  "selection_group_val_sanity_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\tables\\V5_08A3R_Aalto_trainval_only_sensor_reselection\\07_sensor_group_val_sanity_metrics.csv",
+  "selection_method": "train/val-only sensor reselection analogous to MCC5 V5-00F: train-only discriminability + train-only LightGBM gain + train-only file-bootstrap stability; validation sanity only; test unused.",
+  "formal_sensor_rule": "top-3 by train-only sensor_score; validation only reported for sanity/human review",
+  "no_test_rule": "No test windows/files are used for sensor selection, scoring, validation sanity, or this lock decision.",
+  "n_test_rows_used": 0,
+  "n_test_windows_used": 0,
+  "previous_wrong_locks": {
+    "deprecated_eligibility_only_lock": "Any previous acc1-acc4 eligibility-only sensor lock is superseded by this formal train/val-only contract.",
+    "deprecated_score_1p0_table": "Any previous saturated sensor_candidate_score table is not a contribution or selection result and must not be used downstream."
+  },
+  "downstream_rule": [
+    "Aalto formal feature extraction must read this main_sensor_contract.json or aalto_formal_sensor_contract_lock.json.",
+    "Do not read raw_derived_c63_like or old dataset_native feature folders if they exist.",
+    "Do not reuse MCC5 feature CSV.",
+    "Do not use sensor-selection audit features as paper feature input.",
+    "Formal Aalto time-WPT features must be regenerated from Aalto raw CSV and the formal window index."
+  ],
+  "feature_extraction_done": false,
+  "final_feature_set_created": false,
+  "training_for_paper_result_done": false,
+  "issues": [],
+  "fatal_issues": []
+}

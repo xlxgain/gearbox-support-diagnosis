@@ -1,0 +1,55 @@
+# Local environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local path choices, credentials, runtime outputs
+configs/paths.local.json
+.env
+.env.*
+!/.env.example
+/runs/
+/.local/
+/build/
+/*.egg-info/
+/internal/export_local_context.json
+/raw_data/
+/MCC5-THU gearbox fault diagnosis datasets/
+/Aalto Gear Failure Dataset 3012Hz/
+/Paderborn/
+
+# Signals, generated features/tensors, weights, and bulk prediction banks
+*.mat
+*.npy
+*.npz
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.zip
+*.7z
+/data/**/C63*.csv
+/data/**/C75*.csv
+/data/**/C54*.csv
+/data/**/C39*.csv
+/data/**/F75*.csv
+/data/**/window_index.csv
+/data/**/tensor_bank_index.csv
+**/*window_prediction_bank*
+**/window_predictions.csv
+**/run_shards/
+**/checkpoints/
+**/models/
+**/_temp*/
+
+# Copied lightweight outputs and provenance are intentionally reviewable/tracked.

@@ -1,0 +1,5 @@
+﻿module,overall_status,n_claims,status_counts
+04B_error_concentration_negative_controls,PASS,5,"{""PASS"": 5}"
+04C_multirun_probability_anatomy,PASS,5,"{""PASS"": 5}"
+04D2_thin_support_refinement,PASS,5,"{""PASS"": 5}"
+04E_limited_feature_residual_boundary,PASS,5,"{""PASS"": 5}"

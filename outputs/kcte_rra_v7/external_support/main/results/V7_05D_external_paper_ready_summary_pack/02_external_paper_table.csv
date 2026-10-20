@@ -1,0 +1,5 @@
+﻿Dataset,Budget,Files,Random macro-F1,Label-uniform macro-F1,CBI-LUCF macro-F1,Random→LU Δmacro-F1,LU→CBI Δmacro-F1,Random BSM0,LU BSM0,CBI BSM0,LU→CBI Δdensity-risk,Interpretation
+Aalto,20%,50,0.4161,0.5315,0.5114,0.1154,-0.0201,0.7398,0.6944,0.6914,0.0012,class-imbalance correction; over-compressed repair boundary
+Aalto,40%,100,0.5712,0.6580,0.6699,0.0868,0.0119,0.5435,0.3991,0.3827,0.0068,positive external repair case
+Paderborn,20%,320,0.5390,0.5547,0.5517,0.0157,-0.0030,0.0031,0.0000,0.0000,8.02e-07,coverage-saturation negative control
+Paderborn,40%,640,0.5523,0.5503,0.5546,-0.0020,0.0042,0.0000,0.0000,0.0000,2.69e-18,coverage-saturation negative control

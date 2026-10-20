@@ -1,0 +1,139 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_05A_external_crossplatform_cbi_2budget_3clf",
+  "created_at_utc": "2026-05-17T04:55:04+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf",
+  "datasets": [
+    "Aalto",
+    "Paderborn"
+  ],
+  "dataset_results": [
+    {
+      "dataset": "Aalto",
+      "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto",
+      "paths": {
+        "selected_assignments": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\01_selected_assignments.csv",
+        "selector_support_summary_raw": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\02_selector_support_summary_raw.csv",
+        "bsm_by_run": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\03_bsm_by_run.csv",
+        "bsm_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\04_bsm_summary.csv",
+        "window_prediction_bank": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\05_window_prediction_bank.csv",
+        "metric_by_run_with_bsm": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\06_metric_by_run_with_bsm.csv",
+        "paper_metric_summary_with_bsm": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\07_paper_metric_summary_with_bsm.csv",
+        "cbi_vs_label_uniform_delta_by_run": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\08_cbi_vs_label_uniform_delta_by_run.csv",
+        "cbi_vs_label_uniform_delta_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\09_cbi_vs_label_uniform_delta_summary.csv",
+        "external_claim_gate": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\10_external_claim_gate.csv",
+        "eval_metrics_by_run_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\filelevel_eval\\11_filelevel_eval_metrics_by_run.csv",
+        "eval_file_predictions_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\filelevel_eval\\11_filelevel_eval_file_predictions.csv",
+        "eval_wrong_files_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\filelevel_eval\\11_filelevel_eval_wrong_files.csv",
+        "eval_manifest_json": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\filelevel_eval\\11_filelevel_eval_manifest.json",
+        "eval_output_hashes_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\filelevel_eval\\11_filelevel_eval_output_hashes.csv",
+        "eval_metrics_summary_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\filelevel_eval\\11_filelevel_eval_metrics_summary.csv",
+        "U_select_manifest": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\12_U_select_manifest.json",
+        "no_target_leak_audit": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\13_no_target_leak_audit.md",
+        "output_hashes": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Aalto\\14_output_hashes.csv"
+      },
+      "n_tasks": 360,
+      "n_metric_runs": 360,
+      "n_prediction_rows": 17899920,
+      "n_summary_rows": 18,
+      "claim_status_counts": {
+        "PASS": 2,
+        "PARTIAL": 1
+      },
+      "selectors": [
+        "random_budget",
+        "label_uniform_random",
+        "cbi_lucf_v1"
+      ],
+      "budgets": {
+        "0.2": 50,
+        "0.4": 100
+      },
+      "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\main_acc_top3_v5_00M\\C63_no_constant_time.csv",
+      "split_csv": "",
+      "n_train_pool_files": 250,
+      "n_val_files": 157,
+      "n_feature_cols": 63
+    },
+    {
+      "dataset": "Paderborn",
+      "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn",
+      "paths": {
+        "selected_assignments": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\01_selected_assignments.csv",
+        "selector_support_summary_raw": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\02_selector_support_summary_raw.csv",
+        "bsm_by_run": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\03_bsm_by_run.csv",
+        "bsm_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\04_bsm_summary.csv",
+        "window_prediction_bank": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\05_window_prediction_bank.csv",
+        "metric_by_run_with_bsm": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\06_metric_by_run_with_bsm.csv",
+        "paper_metric_summary_with_bsm": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\07_paper_metric_summary_with_bsm.csv",
+        "cbi_vs_label_uniform_delta_by_run": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\08_cbi_vs_label_uniform_delta_by_run.csv",
+        "cbi_vs_label_uniform_delta_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\09_cbi_vs_label_uniform_delta_summary.csv",
+        "external_claim_gate": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\10_external_claim_gate.csv",
+        "eval_metrics_by_run_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\filelevel_eval\\11_filelevel_eval_metrics_by_run.csv",
+        "eval_file_predictions_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\filelevel_eval\\11_filelevel_eval_file_predictions.csv",
+        "eval_wrong_files_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\filelevel_eval\\11_filelevel_eval_wrong_files.csv",
+        "eval_manifest_json": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\filelevel_eval\\11_filelevel_eval_manifest.json",
+        "eval_output_hashes_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\filelevel_eval\\11_filelevel_eval_output_hashes.csv",
+        "eval_metrics_summary_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\filelevel_eval\\11_filelevel_eval_metrics_summary.csv",
+        "U_select_manifest": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\12_U_select_manifest.json",
+        "no_target_leak_audit": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\13_no_target_leak_audit.md",
+        "output_hashes": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\Paderborn\\14_output_hashes.csv"
+      },
+      "n_tasks": 360,
+      "n_metric_runs": 360,
+      "n_prediction_rows": 5371560,
+      "n_summary_rows": 18,
+      "claim_status_counts": {
+        "PARTIAL": 2,
+        "PASS": 1
+      },
+      "selectors": [
+        "random_budget",
+        "label_uniform_random",
+        "cbi_lucf_v1"
+      ],
+      "budgets": {
+        "0.2": 320,
+        "0.4": 640
+      },
+      "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\04_features\\paderborn_C63_native_time_wpt_w8192_s8192.csv",
+      "split_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\02_splits\\paderborn_fixed_split_assignments.csv",
+      "n_train_pool_files": 1600,
+      "n_val_files": 480,
+      "n_feature_cols": 63
+    }
+  ],
+  "fractions": [
+    0.2,
+    0.4
+  ],
+  "classifiers": [
+    "LightGBM",
+    "SVM_RBF",
+    "LogisticRegression"
+  ],
+  "selector_mode": "minimal",
+  "repeats": 20,
+  "seed_base": 20260514,
+  "parallel_jobs": 10,
+  "inner_n_jobs": 1,
+  "combined_paths": {
+    "combined_metric_by_run_with_bsm": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\01_combined_metric_by_run_with_bsm.csv",
+    "combined_paper_metric_summary_with_bsm": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\02_combined_paper_metric_summary_with_bsm.csv",
+    "combined_cbi_vs_label_uniform_delta_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\03_combined_cbi_vs_label_uniform_delta_summary.csv",
+    "combined_bsm_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\04_combined_bsm_summary.csv",
+    "combined_external_claim_gate": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\05_combined_external_claim_gate.csv",
+    "key_claims": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\06_key_claims.md",
+    "output_hashes": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf\\07_output_hashes.csv"
+  },
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "training_run": true,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "claim_role": "cross-platform external support for BSM/CBI under same-budget small-file setting",
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0"
+}

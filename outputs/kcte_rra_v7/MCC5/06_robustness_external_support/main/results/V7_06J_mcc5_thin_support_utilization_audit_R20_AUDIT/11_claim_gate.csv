@@ -1,0 +1,4 @@
+﻿claim,status,evidence,writing_boundary
+Input contracts and locked R20 source are valid.,PASS,All 00_input_contract_audit rows passed.,Proceed to smoke; no result claim is made in audit mode.
+LU/CBI selections are reused from locked R20 without regeneration.,PASS,budget=58; repeats_available=20.,Smoke/full runs must keep these hashes unchanged.
+Panel-B utilization result is established.,PENDING,Audit mode performs no model training.,Do not write the Panel-B claim until full mode completes.

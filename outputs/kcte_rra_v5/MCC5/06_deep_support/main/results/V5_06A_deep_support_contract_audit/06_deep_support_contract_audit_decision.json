@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-10 18:26:17",
+  "project": "kcte_rra_v5",
+  "dataset": "MCC5",
+  "step": "V5_06A_deep_support_contract_audit",
+  "main_status": "DEEP_SUPPORT_CONTRACT_AUDIT_READY",
+  "deep_training_ready": true,
+  "n_jobs_requested": 14,
+  "n_test_rows_used": 0,
+  "n_test_files_used_for_selection": 0,
+  "n_test_predictions_used_for_selection": 0,
+  "raw_manifest_found": true,
+  "window_index_found": true,
+  "AF2_assignments_found": true,
+  "fixed_split_found": true,
+  "issues": [],
+  "fatal_issues": [],
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\06_deep_support\\main\\results\\V5_06A_deep_support_contract_audit"
+}

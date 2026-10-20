@@ -1,0 +1,7 @@
+﻿item_id,source_file,recommended_location,purpose
+Table_PL_1,01_protocol_ladder_main_summary_table.csv,Main text,Compact R1-R4 protocol ladder evidence table.
+Table_PL_2,02_protocol_ladder_r1_r2_cliff_table.csv,Main text or Supplement,R1 window-random / leaked file aggregation / R2 strict file-level performance cliff.
+Table_PL_3,03_protocol_ladder_r3_r4_coverage_response_table.csv,Main text,R3 random / label-uniform / R4 CBI F40 coverage and reliability response.
+Figure_PL_1,01_protocol_ladder_main_summary_table.csv + 03_protocol_ladder_r3_r4_coverage_response_table.csv,Main text,Protocol ladder schematic with accuracy/BSM0 annotations.
+Supplement_PL_A,evidence_files/01C/03_filelevel_metrics_by_run.csv,Supplement,Run-level R3/R4 metrics.
+Supplement_PL_B,evidence_files/01C/06_bsm_support_summary_by_run.csv,Supplement,Run-level selected-subset BSM support audit.

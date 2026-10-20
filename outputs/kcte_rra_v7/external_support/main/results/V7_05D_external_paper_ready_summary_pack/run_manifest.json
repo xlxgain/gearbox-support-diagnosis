@@ -1,0 +1,27 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_05D_external_paper_ready_summary_pack",
+  "created_at_utc": "2026-05-17T06:10:14+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "source_05b_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05B_external_framework_evaluation_pack",
+  "source_05c_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05C_paderborn_saturation_boundary_audit",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05D_external_paper_ready_summary_pack",
+  "stage_overview": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05B_external_framework_evaluation_pack\\11_stage_overview.csv",
+  "stage_overview_sha256": "05aea7c96ad5aa2ccb660e683bdf13731d029d4319fcea19e976256b2ba79b20",
+  "external_claim_gate": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05B_external_framework_evaluation_pack\\07_external_framework_claim_gate.csv",
+  "external_claim_gate_sha256": "eaf8ddc2240f1cc958c47ee440cb3aba40c64fc1e042c49d694dcfb7f4e2d0e2",
+  "paderborn_boundary_claim_gate": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05C_paderborn_saturation_boundary_audit\\13_paderborn_boundary_claim_gate.csv",
+  "paderborn_boundary_claim_gate_sha256": "ee96902d598a4436b855eaaa96e26967f9b6a0341fa031a188c773df731d52e1",
+  "n_compact_rows": 4,
+  "n_paper_table_rows": 4,
+  "n_role_summary_rows": 2,
+  "claim_status_counts": {
+    "PASS": 3,
+    "PASS_WITH_REFINED_INTERPRETATION": 1
+  },
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "claim_role": "paper-ready external framework evaluation summary"
+}

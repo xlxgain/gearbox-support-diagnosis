@@ -1,0 +1,3 @@
+﻿check,status,value,detail
+file_one_split,PASS,0,number of files assigned to multiple splits
+split_disjoint_train_pool_vs_val,PASS,0,

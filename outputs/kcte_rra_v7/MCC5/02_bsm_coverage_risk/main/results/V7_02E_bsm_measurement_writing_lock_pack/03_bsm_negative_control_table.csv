@@ -1,0 +1,7 @@
+﻿control_concept_type,control_concept_family,full_minus_control_bsm0_wrong_gap,full_minus_control_lowcov_le1_wrong_gap,full_minus_control_density_auc,interpretation
+condition_only_speed_load,real,,0.315 ± 0.150,0.172 ± 0.065,Reduced concept family: tests whether full label-condition BSM is reducible to a simpler axis.
+label_load,real,0.092 ± 0.082,0.050 ± 0.123,0.086 ± 0.032,Reduced concept family: tests whether full label-condition BSM is reducible to a simpler axis.
+label_only,real,-0.161 ± 0.143,0.020 ± 0.211,0.118 ± 0.064,Reduced concept family: tests whether full label-condition BSM is reducible to a simpler axis.
+label_speed,real,-0.116 ± 0.091,-0.083 ± 0.133,0.016 ± 0.019,Reduced concept family: tests whether full label-condition BSM is reducible to a simpler axis.
+placebo_preserve_full_distribution,placebo,0.414 ± 0.072,0.279 ± 0.114,0.200 ± 0.049,Placebo control: full concept should outperform random grouping.
+placebo_random_groups,placebo,0.411 ± 0.078,0.279 ± 0.111,0.200 ± 0.049,Placebo control: full concept should outperform random grouping.

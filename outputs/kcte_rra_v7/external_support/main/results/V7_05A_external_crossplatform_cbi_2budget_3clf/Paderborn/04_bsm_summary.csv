@@ -1,0 +1,7 @@
+﻿dataset,selector,fraction,budget,n_repeats,bsm0_rate_mean,bsm0_rate_std,support0_reachable_rate_mean,support0_reachable_rate_std,support1_rate_mean,support1_rate_std,support2_rate_mean,support2_rate_std,support_ge3_rate_mean,support_ge3_rate_std,lowcov_le1_rate_mean,lowcov_le1_rate_std,lowcov_le2_rate_mean,lowcov_le2_rate_std,mean_support_count_mean,mean_support_count_std,density_risk_a1p0_mean,density_risk_a1p0_std,label_count_range_mean,label_count_range_std
+Paderborn,cbi_lucf_v1,0.2,320,20,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,2.0611536224385575e-09,4.243347008719718e-25,0.0,0.0
+Paderborn,cbi_lucf_v1,0.4,640,20,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,40.0,0.0,5.152884056142092e-10,6.709320725008341e-26,107.0,0.0
+Paderborn,label_uniform_random,0.2,320,20,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,20.0,0.0,8.041818061219834e-07,1.8592232415031031e-06,0.0,0.0
+Paderborn,label_uniform_random,0.4,640,20,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,40.0,0.0,5.152884083022852e-10,4.96593256887013e-18,107.0,0.0
+Paderborn,random_budget,0.2,320,20,0.003125,0.013975424859373684,0.003125,0.013975424859373684,0.015625,0.027766353644957456,0.0375,0.031414043121877164,0.94375,0.040045204719824215,0.01875,0.03570253566109246,0.05625,0.040045204719824215,20.0,0.0,0.017809544457250463,0.019003022245196937,112.55,7.029823685742878
+Paderborn,random_budget,0.4,640,20,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.0,40.0,0.0,0.0009063845482455265,0.0011744436301370912,226.9,11.55262558446074

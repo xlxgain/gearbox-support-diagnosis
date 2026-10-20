@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-09 16:40:27",
+  "project": "kcte_rra_v5",
+  "step": "V5-00D_splits",
+  "dataset": "MCC5",
+  "root": "${ORIGINAL_ROOT}",
+  "input_metadata": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\01_metadata\\metadata.csv",
+  "data_dir": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\02_splits",
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\00_data_contract\\main\\results\\V5_00D_splits",
+  "seed": 20260509,
+  "n_files": 240,
+  "fixed_counts": {
+    "val": 48,
+    "train_pool": 144,
+    "test": 48
+  },
+  "n_repeats": 30,
+  "fractions": [
+    0.2,
+    0.4
+  ],
+  "protocols": [
+    "random",
+    "coverage_aware"
+  ],
+  "budgets": {
+    "0.2": 29,
+    "0.4": 58
+  },
+  "n_small_sample_rows": 28800,
+  "n_coverage_audit_rows": 120,
+  "issues": [],
+  "note": "V5 formal budgets use round(fraction * fixed_train_pool). Main fraction 0.4 remains 58 train files."
+}

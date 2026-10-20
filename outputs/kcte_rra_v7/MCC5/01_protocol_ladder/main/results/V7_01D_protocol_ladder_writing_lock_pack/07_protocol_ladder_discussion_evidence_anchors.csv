@@ -1,0 +1,6 @@
+﻿anchor_id,discussion_point,evidence_source,status
+PL-D1,Accuracy is conditional on evaluation assumptions; window-random can overstate reliability.,01B R1 leaked file aggregation vs R2 strict file-level cliff.,supported
+PL-D2,Small-file training creates support fracture that is visible in BSM0 and downstream reliability.,01C random_budget BSM0 and file metrics.,supported
+PL-D3,Label balance alone is insufficient; joint label-condition coverage has independent value.,01C CBI vs label_uniform_random delta.,supported
+PL-D4,CBI repairs complete blind spots but fixed-budget lowcov/thickness trade-off remains.,01C lowcov≤1 and support≥3 summary.,supported
+PL-D5,Protocol ladder motivates CDM and deeper risk anatomy rather than only reporting final accuracy.,R1-R4 staged audit chain.,bridge_to_failure_anatomy

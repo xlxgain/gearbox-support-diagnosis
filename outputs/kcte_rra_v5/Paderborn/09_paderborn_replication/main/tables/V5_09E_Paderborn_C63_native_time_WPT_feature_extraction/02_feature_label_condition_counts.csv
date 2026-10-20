@@ -1,0 +1,17 @@
+﻿label_main,condition_id,n_windows
+KA_damage_family,N09__M07__F10,7453
+KA_damage_family,N15__M01__F10,7417
+KA_damage_family,N15__M07__F04,7457
+KA_damage_family,N15__M07__F10,7462
+KB_damage_family,N09__M07__F10,1864
+KB_damage_family,N15__M01__F10,1872
+KB_damage_family,N15__M07__F04,1863
+KB_damage_family,N15__M07__F10,1860
+KI_damage_family,N09__M07__F10,6833
+KI_damage_family,N15__M01__F10,6838
+KI_damage_family,N15__M07__F04,6846
+KI_damage_family,N15__M07__F10,6830
+healthy,N09__M07__F10,3720
+healthy,N15__M01__F10,3725
+healthy,N15__M07__F04,3722
+healthy,N15__M07__F10,3723

@@ -1,0 +1,44 @@
+{
+  "module": "cbi",
+  "return_code": 0,
+  "status": "PASS",
+  "tables": [
+    {
+      "table": "01_table_cbi_samebudget_main.csv",
+      "status": "PASS",
+      "rows": 36
+    },
+    {
+      "table": "02_table_cbi_vs_label_uniform_delta.csv",
+      "status": "PASS",
+      "rows": 9
+    },
+    {
+      "table": "03_table_cbi_vs_all_baselines_delta.csv",
+      "status": "PASS",
+      "rows": 9
+    },
+    {
+      "table": "04_table_budget_response_cbi_lucf.csv",
+      "status": "PASS",
+      "rows": 9
+    },
+    {
+      "table": "05_table_cbi_claim_gate.csv",
+      "status": "PASS",
+      "rows": 8
+    },
+    {
+      "table": "07_paired_delta_by_run.csv",
+      "status": "PASS",
+      "rows": 540
+    }
+  ],
+  "rendered_png": [
+    "fig_CBI1_metric_delta_vs_label_uniform.png",
+    "fig_CBI2_bsm_risk_reduction.png",
+    "fig_CBI3_budget_response.png"
+  ],
+  "training_executed": false,
+  "final_paper_numbering_confirmed": false
+}

@@ -1,0 +1,17 @@
+﻿label_main,condition_id,n_records_before,n_records_after,n_records_removed
+KA_damage_family,N09__M07__F10,240,240,0
+KA_damage_family,N15__M01__F10,240,239,1
+KA_damage_family,N15__M07__F04,240,240,0
+KA_damage_family,N15__M07__F10,240,240,0
+KB_damage_family,N09__M07__F10,60,60,0
+KB_damage_family,N15__M01__F10,60,60,0
+KB_damage_family,N15__M07__F04,60,60,0
+KB_damage_family,N15__M07__F10,60,60,0
+KI_damage_family,N09__M07__F10,220,220,0
+KI_damage_family,N15__M01__F10,220,220,0
+KI_damage_family,N15__M07__F04,220,220,0
+KI_damage_family,N15__M07__F10,220,220,0
+healthy,N09__M07__F10,120,120,0
+healthy,N15__M01__F10,120,120,0
+healthy,N15__M07__F04,120,120,0
+healthy,N15__M07__F10,120,120,0

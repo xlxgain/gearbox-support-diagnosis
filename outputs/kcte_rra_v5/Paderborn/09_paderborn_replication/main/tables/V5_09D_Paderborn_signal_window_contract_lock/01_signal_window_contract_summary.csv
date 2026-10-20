@@ -1,0 +1,15 @@
+﻿metric,value
+profile_id,paderborn_hf3_C63_native
+n_channels,3
+window_size,8192
+step_size,8192
+n_records_audited,2560
+n_records_all_channels_present,2559
+n_records_missing_or_bad,1
+min_signal_length,0
+median_signal_length,256001.0
+max_signal_length,299038
+n_window_rows,79485
+per_record_windows_min,30
+per_record_windows_median,31.0
+per_record_windows_max,36

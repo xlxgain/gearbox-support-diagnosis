@@ -1,0 +1,50 @@
+COMMAND: ${ORIGINAL_ROOT}\.venv\Scripts\python.exe ${ORIGINAL_ROOT}\src\kcte_rra_v7\MCC5\06_robustness_external_support\_r20_patched\v7_06F_R20_patched_v7_06A_mcc5_rawsignal_deep_stress.py --help
+CWD: ${ORIGINAL_ROOT}
+
+usage: v7_06F_R20_patched_v7_06A_mcc5_rawsignal_deep_stress.py
+       [-h] [--root ROOT] [--run_namespace RUN_NAMESPACE]
+       [--mode {audit,smoke,full}] [--tensor_bank_dir TENSOR_BANK_DIR]
+       [--fraction FRACTION] [--repeats REPEATS] [--seed_base SEED_BASE]
+       [--protocols PROTOCOLS] [--architectures ARCHITECTURES]
+       [--epochs EPOCHS] [--patience PATIENCE]
+       [--early_metric {val_window_acc,val_window_macro_f1,val_window_balanced_acc,val_file_acc,val_file_macro_f1,val_file_balanced_acc,val_file_gmean,val_file_min_recall}]
+       [--batch_size BATCH_SIZE] [--val_batch_multiplier VAL_BATCH_MULTIPLIER]
+       [--loader_workers LOADER_WORKERS] [--torch_threads TORCH_THREADS]
+       [--lr LR] [--weight_decay WEIGHT_DECAY] [--base_channels BASE_CHANNELS]
+       [--dropout DROPOUT] [--device DEVICE]
+       [--max_windows_per_file MAX_WINDOWS_PER_FILE]
+       [--log_every_batches LOG_EVERY_BATCHES] [--allow_internal_bsm_fallback]
+       [--strict_common_bsm] [--tag TAG] [--overwrite]
+
+options:
+  -h, --help            show this help message and exit
+  --root ROOT
+  --run_namespace RUN_NAMESPACE
+  --mode {audit,smoke,full}
+  --tensor_bank_dir TENSOR_BANK_DIR
+  --fraction FRACTION
+  --repeats REPEATS     0 means mode default: audit=1, smoke=1, full=10
+  --seed_base SEED_BASE
+  --protocols PROTOCOLS
+  --architectures ARCHITECTURES
+  --epochs EPOCHS       0 means mode default: audit=0, smoke=1, full=8
+  --patience PATIENCE
+  --early_metric {val_window_acc,val_window_macro_f1,val_window_balanced_acc,val_file_acc,val_file_macro_f1,val_file_balanced_acc,val_file_gmean,val_file_min_recall}
+  --batch_size BATCH_SIZE
+  --val_batch_multiplier VAL_BATCH_MULTIPLIER
+  --loader_workers LOADER_WORKERS
+  --torch_threads TORCH_THREADS
+  --lr LR
+  --weight_decay WEIGHT_DECAY
+  --base_channels BASE_CHANNELS
+  --dropout DROPOUT
+  --device DEVICE
+  --max_windows_per_file MAX_WINDOWS_PER_FILE
+                        -1 means mode default: audit/full=0, smoke=2
+  --log_every_batches LOG_EVERY_BATCHES
+  --allow_internal_bsm_fallback
+  --strict_common_bsm
+  --tag TAG
+  --overwrite
+
+RETURN_CODE=0

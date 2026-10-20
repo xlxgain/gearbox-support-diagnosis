@@ -1,0 +1,37 @@
+{
+  "status": "PASS_WITH_REVIEW",
+  "created_at": "2026-05-11 16:00:42",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09C2_Paderborn_signal_contract_audit_normalized",
+  "n_metadata_records": 2560,
+  "n_sampled_records": 160,
+  "n_signal_candidate_rows": 1280,
+  "n_failed_sample_files": 0,
+  "recommended_signal_paths": [
+    "Y[6].Data"
+  ],
+  "recommendation_reason": "Stable vibration-like channels detected; prioritize vibration-derived C63 if confirmed by channel names.",
+  "ready_for_09D_window_feature_contract": true,
+  "issues": [],
+  "warnings": [],
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "source_metadata_contract": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\01_metadata\\paderborn_metadata_contract.csv",
+  "source_label_condition_lock": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_label_condition_contract_lock.json",
+  "warning_about_09C": "Do not use 09C file-specific variable paths; use 09C2 normalized_variable_path only.",
+  "input_hashes": {
+    "metadata_contract_csv": "c746e0d0cf5bc01bcac44d0eca236ecacb1fca7d560dff3ceb92bc4aba06c335",
+    "label_condition_lock_json": "1a044d9387952c101b1eccb25dd6a8148fbddde4a3c08b90f3b4d63d848ca293"
+  },
+  "outputs": {
+    "sampled_record_list": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09C2_Paderborn_signal_contract_audit_normalized\\01_sampled_record_list.csv",
+    "signal_array_inventory": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09C2_Paderborn_signal_contract_audit_normalized\\02_signal_array_inventory_by_sample.csv",
+    "non_numeric_metadata_entries": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09C2_Paderborn_signal_contract_audit_normalized\\03_non_numeric_metadata_entries_by_sample.csv",
+    "inspection_errors": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09C2_Paderborn_signal_contract_audit_normalized\\04_signal_inspection_errors.csv",
+    "normalized_signal_candidate_path_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09C2_Paderborn_signal_contract_audit_normalized\\01_normalized_signal_candidate_path_summary.csv",
+    "decision": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09C2_Paderborn_signal_contract_audit_normalized\\05_signal_contract_decision.json"
+  }
+}

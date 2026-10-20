@@ -1,0 +1,6 @@
+﻿anchor_id,discussion_point,evidence_source,status
+BSM-D1,BSM converts file-level support fracture into measurable risk dimensions.,Baseline association and support-gradient tables.,supported
+BSM-D2,BSM is not just class imbalance; label-condition support matters.,Negative-control table and claim gate.,supported/refined
+BSM-D3,"BSM is an audit metric, not a causal proof or a classifier.",Allowed/forbidden claim boundary.,boundary
+BSM-D4,"Speed is a strong MCC5 condition-fracture axis, but full label-speed-load should not be overclaimed as universally dominant.",Full-vs-label-speed rank summary.,refined
+BSM-D5,BSM motivates CBI and Failure Anatomy by telling where support is fractured before intervention or error analysis.,Module bridge.,bridge

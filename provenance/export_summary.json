@@ -1,0 +1,23 @@
+{
+  "copied_files": 937,
+  "copied_bytes": 57536976,
+  "roles": {
+    "fixed_split_or_file_metadata": 15,
+    "feature_names_or_historical_contract": 41,
+    "v6_metadata_bridge": 4,
+    "historical_light_result_or_run_manifest": 780,
+    "successful_r20_orchestration_log": 5,
+    "v6_metadata_bridge_source": 2,
+    "package_marker": 4,
+    "v5_data_preparation_or_contract_lineage": 28,
+    "v7_formal_or_support_source": 55,
+    "v6_metadata_bridge_import_dependency": 3
+  },
+  "original_files_hash_checked": 1104,
+  "all_original_checked_files_unchanged": true,
+  "all_copies_byte_identical": true,
+  "training_executed": false,
+  "feature_generation_executed": false,
+  "git_push_executed": false,
+  "historical_artifact_paths_rewritten": false
+}

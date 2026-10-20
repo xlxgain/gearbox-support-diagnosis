@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "step": "V7_04G_failure_anatomy_cdm_writing_lock_pack",
+  "script_version": "fixed_04f_summary_pack_direct_reader",
+  "created_at": "2026-05-17 20:48:34",
+  "project_root": "${ORIGINAL_ROOT}",
+  "dataset": "MCC5",
+  "run_namespace": "kcte_rra_v7",
+  "source_04f": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04F_failure_anatomy_cdm_evidence_pack",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04G_failure_anatomy_cdm_writing_lock_pack",
+  "paper_position": "Failure Anatomy/CDM as error-structure audit and known-risk map.",
+  "paper_verdict": "LOCKED_FOR_WRITING",
+  "n_missing_required_files": 0,
+  "missing_required_files": [],
+  "n_claim_lock_rows": 10,
+  "n_fail_claim_rows": 0,
+  "source_manifest_status": "PASS",
+  "source_manifest_verdict": "",
+  "allowed_summary": [
+    "Failure Anatomy inspects error structure rather than re-proving CBI effectiveness.",
+    "04F provides paper-ready core claims and claim gate.",
+    "CDM three-layer vocabulary is ready: 补齐/补广, 补厚, 补强.",
+    "Cross-dataset boundary contrast is available."
+  ],
+  "forbidden_summary": [
+    "No claim that coverage fracture explains all errors.",
+    "No single-run rescued-file storytelling.",
+    "No CDM guarantee of future accuracy.",
+    "No feature-space gap proves metadata coverage fracture."
+  ],
+  "outputs": {
+    "master_index": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04G_failure_anatomy_cdm_writing_lock_pack\\00_failure_anatomy_cdm_evidence_master_index.csv",
+    "main_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04G_failure_anatomy_cdm_writing_lock_pack\\01_failure_anatomy_main_summary_table.csv",
+    "claim_lock": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04G_failure_anatomy_cdm_writing_lock_pack\\02_failure_anatomy_claim_lock.csv",
+    "allowed_forbidden": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04G_failure_anatomy_cdm_writing_lock_pack\\03_failure_anatomy_allowed_forbidden_claims.csv",
+    "registry": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04G_failure_anatomy_cdm_writing_lock_pack\\04_failure_anatomy_table_figure_registry.csv",
+    "anchors": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04G_failure_anatomy_cdm_writing_lock_pack\\05_failure_anatomy_discussion_evidence_anchors.csv",
+    "paragraphs": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04G_failure_anatomy_cdm_writing_lock_pack\\06_failure_anatomy_writing_paragraphs.md",
+    "source_brief": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04G_failure_anatomy_cdm_writing_lock_pack\\07_failure_anatomy_cdm_source_brief.md",
+    "manifest": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04G_failure_anatomy_cdm_writing_lock_pack\\08_failure_anatomy_cdm_writing_lock_manifest.json"
+  },
+  "next_step_if_pass": "Refresh V7_99A and final registry; then create External Support writing lock."
+}

@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "step": "V7_01A_protocol_ladder_input_audit",
+  "script_version": "fixed_public_common_signal_contract",
+  "created_at": "2026-05-17 19:54:16",
+  "project_root": "${ORIGINAL_ROOT}",
+  "dataset": "MCC5",
+  "run_namespace": "kcte_rra_v7",
+  "module_role": "Protocol ladder input/lineage gate; no model training.",
+  "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\05_feature_sets\\main_gearbox_xyz\\C63_no_constant_time.csv",
+  "split_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\02_splits\\fixed_split_assignments.csv",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\01_protocol_ladder\\main\\results\\V7_01A_protocol_ladder_input_audit",
+  "common_signal_contract_source": "src.kcte_rra_v7.common.v5_common_signal_feature_contract",
+  "public_validate_feature_frame_status": "PASS",
+  "n_window_rows": 11280,
+  "n_files": 240,
+  "n_feature_cols_public": 63,
+  "expected_feature_dim": 63,
+  "split_counts": {
+    "train_pool": 144,
+    "val": 48,
+    "test": 48
+  },
+  "expected_split_counts": {
+    "train_pool": 144,
+    "val": 48,
+    "test": 48
+  },
+  "expected_per_file_windows": 47,
+  "concept": "label_speed_load = label_8class | speed_condition | load_condition",
+  "n_label_speed_load_concepts": 48,
+  "n_test_rows_used_for_model_training_selection": 0,
+  "forbidden_old_outputs_read": false,
+  "next_step_if_pass": "Run V7_01B window-random vs strict file-level countercheck."
+}

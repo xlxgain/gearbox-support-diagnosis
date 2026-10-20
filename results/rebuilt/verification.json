@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "MCC5 file predictions -> 720 run metrics",
+      "status": "PASS",
+      "groups": 720,
+      "columns": [
+        "file_acc",
+        "file_macro_f1",
+        "file_balanced_acc",
+        "file_gmean"
+      ],
+      "max_absolute_error": 2.220446049250313e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "check": "MCC5 20-repeat means and sample SD",
+      "status": "PASS",
+      "groups": 36,
+      "columns": [
+        "file_acc_mean",
+        "file_acc_std",
+        "file_macro_f1_mean",
+        "file_macro_f1_std",
+        "file_balanced_acc_mean",
+        "file_balanced_acc_std",
+        "file_gmean_mean",
+        "file_gmean_std"
+      ],
+      "max_absolute_error": 2.220446049250313e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "check": "Aalto saved run metrics -> 20-repeat summary (not prediction re-evaluation)",
+      "status": "PASS",
+      "groups": 18,
+      "columns": [
+        "file_acc_mean",
+        "file_acc_std",
+        "file_macro_f1_mean",
+        "file_macro_f1_std",
+        "file_balanced_acc_mean",
+        "file_balanced_acc_std",
+        "file_gmean_mean",
+        "file_gmean_std"
+      ],
+      "max_absolute_error": 2.220446049250313e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "check": "Paderborn saved run metrics -> 20-repeat summary (not prediction re-evaluation)",
+      "status": "PASS",
+      "groups": 18,
+      "columns": [
+        "file_acc_mean",
+        "file_acc_std",
+        "file_macro_f1_mean",
+        "file_macro_f1_std",
+        "file_balanced_acc_mean",
+        "file_balanced_acc_std",
+        "file_gmean_mean",
+        "file_gmean_std"
+      ],
+      "max_absolute_error": 2.220446049250313e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "check": "R20 FULL file predictions -> 120 run metrics",
+      "status": "PASS",
+      "groups": 120,
+      "columns": [
+        "file_acc",
+        "file_macro_f1",
+        "file_balanced_acc",
+        "file_gmean",
+        "file_min_recall"
+      ],
+      "max_absolute_error": 5.551115123125783e-17,
+      "tolerance": 1e-11
+    },
+    {
+      "check": "R20 FULL means and recorded sample SD",
+      "status": "PASS",
+      "groups": 6,
+      "columns": [
+        "file_acc_mean",
+        "file_macro_f1_mean",
+        "file_balanced_acc_mean",
+        "file_gmean_mean",
+        "file_acc_std",
+        "file_macro_f1_std",
+        "file_min_recall_mean"
+      ],
+      "max_absolute_error": 9.71445146547012e-17,
+      "tolerance": 1e-11
+    },
+    {
+      "check": "Paired error states: nine groups of 960 file-run observations",
+      "status": "PASS",
+      "groups": 9,
+      "columns": [
+        "n_pairs",
+        "n_persistent_wrong",
+        "n_regressed",
+        "n_rescued",
+        "n_stable_correct"
+      ],
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "check": "8640 paired support observations -> exp(-support) density risk",
+      "status": "PASS",
+      "max_absolute_error": 7.979727989493313e-17
+    },
+    {
+      "check": "R20 selected files + metadata -> BSM (60 selections)",
+      "status": "PASS",
+      "groups": 60,
+      "columns": [
+        "bsm0_rate",
+        "mean_support_count",
+        "density_bsm_alpha_1p0_mean"
+      ],
+      "max_absolute_error": 6.938893903907228e-17,
+      "tolerance": 1e-11
+    }
+  ],
+  "sources": [
+    {
+      "path": "results/evidence/mcc5_03B_file_predictions.csv.gz",
+      "sha256": "206cad6edd7e1b1de5481be9243377e5e789c443556434bad60716b4282d9f41"
+    },
+    {
+      "path": "results/evidence/mcc5_paired_support.csv.gz",
+      "sha256": "4fbe21f857eb6a876d5216719d89cd8ed64baeb20541cae005eb4a915dbcc66c"
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/03_coverage_aware_cbi/main/results/V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel/06_metric_by_run_with_bsm.csv",
+      "sha256": "54cfaaf4fc102c49622a2bbd6a980e7d968f85a0b7ca8d9e1c6ea4c23ce4e145"
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/06_robustness_external_support/main/results/V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934/08_filelevel_metrics_by_run.csv",
+      "sha256": "0566514cfbaedd0778981239790b0224b22e353d1b8a418e1f132ee26c1a2552"
+    }
+  ],
+  "training_executed": false,
+  "limits": [
+    "Aalto/Paderborn checks start from saved run metrics, not full file/window predictions.",
+    "New plots are review plots, not verified replicas of numbered paper figures.",
+    "04E/06J/Aalto sensor selection remain unresolved."
+  ]
+}

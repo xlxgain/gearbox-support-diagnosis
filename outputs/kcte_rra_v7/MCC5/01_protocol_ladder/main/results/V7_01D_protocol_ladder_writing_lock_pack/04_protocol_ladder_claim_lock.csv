@@ -1,0 +1,8 @@
+﻿claim,status,evidence,writing_boundary
+Protocol ladder input contract is clean.,PASS,"01A status=PASS; C63 public features=63; split_counts={'train_pool': 144, 'val': 48, 'test': 48}.","Can write input contract / split / C63 lineage, but not a performance claim."
+Window-random can create an optimistic reliability illusion.,PASS,R1 leaked file aggregation acc=0.996354; R2 strict file-level acc=0.880208; cliff=-0.116146.,"Write as protocol audit, not as a claim that window-random is invalid for every task."
+Small-file random selection exposes coverage fracture and lower reliability.,PASS,Random BSM0=0.2270833333333333; random acc=0.61875; CBI acc=0.74375.,"Can write R3 as small-file stress condition, not as a universal bound for all small datasets."
+CBI gives benefit beyond label-uniform control.,PASS,CBI acc=0.74375; LU acc=0.6895833333333333; CBI BSM0=0.0; LU BSM0=0.1552083333333333.,"Can write as label-condition coverage contribution, not as deployable optimal sampler claim."
+CBI removes complete blind spots under F40 same-budget preview.,PASS,CBI mean BSM0=0.0; budget=58; runs=20.,Can write BSM0 repair under this formal MCC5 F40 design; do not claim all coverage dimensions are fully repaired.
+Fixed-budget breadth-density trade-off is visible.,PASS,CBI lowcov≤1=0.7666666666666667; support≥3=0.0.,Can write that BSM metrics have distinct meanings; do not say CBI fully thickens all concepts.
+Protocol ladder is ready for main-text writing.,PASS,01A/01B/01C are consolidated into 01D writing lock.,"Use as reliability audit chain, not as standalone classifier SOTA evidence."

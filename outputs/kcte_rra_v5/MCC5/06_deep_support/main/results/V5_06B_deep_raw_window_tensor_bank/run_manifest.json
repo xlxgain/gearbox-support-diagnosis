@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "main_status": "DEEP_RAW_WINDOW_TENSOR_BANK_READY",
+  "project": "kcte_rra_v5",
+  "dataset": "MCC5",
+  "step": "V5_06B_deep_raw_window_tensor_bank",
+  "created_at": "2026-05-10 18:41:07",
+  "tensor_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\07_deep_tensors\\V5_06B_deep_raw_window_tensor_bank\\X_raw_windows_float32.npy",
+  "y_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\07_deep_tensors\\V5_06B_deep_raw_window_tensor_bank\\y_label_id_int64.npy",
+  "index_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\07_deep_tensors\\V5_06B_deep_raw_window_tensor_bank\\tensor_bank_index.csv",
+  "shape": [
+    9024,
+    3,
+    8192
+  ],
+  "n_files": 192,
+  "n_test_files_in_bank": 0,
+  "n_test_rows_used_for_selection": 0,
+  "n_test_predictions_used_for_selection": 0,
+  "n_test_correctness_used_for_selection": 0,
+  "issues": [
+    "dropped_window_index_metadata_conflicts=fixed_split;label_8class;speed_condition;load_condition;condition_type;severity"
+  ],
+  "file_issues_count": 0,
+  "fatal_issues": [],
+  "raw_manifest": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\00_raw\\raw_manifest.csv",
+  "window_index": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\03_windows\\window_index.csv",
+  "fixed_split": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\02_splits\\fixed_split_assignments.csv",
+  "raw_manifest_sha256": "d9c275b20dd9ff4a0bb6c4fa9d0c960d6ddba942578229c68820adba070e8d46",
+  "window_index_sha256": "a3961b942dcd446baad3d365422fad507751b47293f03e9400d6095bf28df1af",
+  "fixed_split_sha256": "ccd177b637b4093abbb539eb8bedca9b2160132c7540292e4b603085c7ce373b",
+  "support_unit": "raw CSV file / record",
+  "signal_channels": [
+    "gearbox_vibration_x",
+    "gearbox_vibration_y",
+    "gearbox_vibration_z"
+  ],
+  "include_test": false,
+  "n_jobs": 14
+}

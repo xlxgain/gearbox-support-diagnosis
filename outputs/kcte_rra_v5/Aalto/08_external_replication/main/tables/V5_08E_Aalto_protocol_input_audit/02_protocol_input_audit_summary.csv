@@ -1,0 +1,2 @@
+﻿status,main_status,protocol_input_ready,main_external_feature_set,n_features,n_rows,n_files,split_counts,n_deprecated_blocking_artifacts,n_test_rows_used
+PASS,AALTO_PROTOCOL_INPUT_AUDIT_READY,True,C63_no_constant_time,63,117987,425,"{""test"": 2880, ""train_pool"": 65385, ""val"": 49722}",0,0

@@ -1,0 +1,56 @@
+gearbox-support-diagnosis/
+  .gitattributes
+  .github/ (1 files)
+  .gitignore
+  CITATION.md
+  LICENSE_PENDING.md
+  README.md
+  configs/ (4 files)
+    baseline_results.json
+    entrypoints.json
+    external_inputs.json
+    paths.example.json
+  constraints-observed.txt
+  data/ (60 files)
+  docs/ (5 files)
+    ARCHITECTURE.md
+    DATASETS.md
+    DATA_AND_EXECUTION.md
+    REPRODUCTION_STATUS.md
+    USAGE_ZH.md
+  gearbox_support/ (4 files)
+    __init__.py
+    offline.py
+    paths.py
+    runtime.py
+  internal/ (4 files)
+  outputs/ (785 files)
+  provenance/ (10 files)
+  pyproject.toml
+  reports/ (23 files)
+  requirements-deep.txt
+  requirements.txt
+  results/ (32 files)
+    evidence/
+    rebuilt/
+  scripts/ (2 files)
+  src/ (90 files)
+    kcte_rra_v5/
+    kcte_rra_v6/
+    kcte_rra_v7/
+  tests/ (5 files)
+    __init__.py
+    test_evidence.py
+    test_numerics.py
+    test_runtime.py
+    test_splits.py
+  tools/ (9 files)
+    check_candidate.py
+    import_evidence.py
+    preflight.py
+    prepare_data.py
+    rebuild_legacy_assets.py
+    rebuild_results.py
+    release_audit.py
+    run_experiment.py
+    show_baseline.py

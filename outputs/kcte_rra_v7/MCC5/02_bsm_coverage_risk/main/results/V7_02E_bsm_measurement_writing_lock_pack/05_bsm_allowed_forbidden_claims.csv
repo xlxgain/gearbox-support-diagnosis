@@ -1,0 +1,12 @@
+﻿claim_type,claim,recommended_location
+allowed,BSM quantifies file-level coverage-risk over label-condition concepts.,Method / Results
+allowed,BSM0 files and low-coverage files show higher wrong-rate under baseline small-file sampling.,Results
+allowed,Density-BSM ranks wrong-file risk with AUC above chance under baseline settings.,Results
+allowed,Support buckets provide an interpretable gradient from complete blind spot to thicker support.,Results
+allowed,Negative controls show BSM is not only a random grouping or simple label-only artifact.,Results / Supplement
+allowed,"Speed appears to be a dominant MCC5 condition-fracture axis, with label-speed a strong partial concept.",Discussion with refinement
+forbidden,Do not claim BSM proves causality by itself.,Boundary
+forbidden,Do not claim BSM explains all diagnostic errors.,Boundary
+forbidden,Do not use CBI-intervened rows as the primary evidence for baseline BSM-error association.,Boundary
+forbidden,Do not claim full label-speed-load is universally best on every single metric.,Boundary
+forbidden,Do not describe BSM as a classifier or a training method in this paper.,Boundary

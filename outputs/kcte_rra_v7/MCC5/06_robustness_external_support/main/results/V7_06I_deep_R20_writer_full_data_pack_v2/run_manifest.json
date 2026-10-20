@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "step": "V7_06I_deep_R20_writer_full_data_pack_v2",
+  "created_at": "2026-05-20 23:44:05",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06I_deep_R20_writer_full_data_pack_v2",
+  "source_06a_r20": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+  "r20_rows": 120,
+  "r20_repeats": 20,
+  "r20_architectures": 2,
+  "r20_protocols": 3,
+  "n_status_fail": 0,
+  "n_test_rows_used_max": 0,
+  "n_packs_collected": 7,
+  "n_files_indexed": 338,
+  "n_csv_imported": 251,
+  "sqlite": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06I_deep_R20_writer_full_data_pack_v2\\R20_deep_writer_full_results.sqlite",
+  "source_brief": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06I_deep_R20_writer_full_data_pack_v2\\R20_deep_writer_full_source_brief.md",
+  "bundle": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06I_deep_R20_writer_full_data_pack_v2\\R20_deep_writer_full_data_bundle.zip",
+  "source_packs": {
+    "06A_R20_full_run": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+    "06B_R20_deep_bsm_anatomy": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06B_R20_mcc5_deep_bsm_anatomy_pack",
+    "06C_R20_tail_floor_audit": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit",
+    "06D_R20_writing_lock": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06D_R20_mcc5_deep_writing_lock_pack",
+    "06E_R20_handoff": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack",
+    "06G_R20_consistency_audit": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06G_deep_R20_consistency_audit",
+    "99F_R20_current_paper_state_source_pack": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\99_paper_feasibility_handoff\\main\\results\\V7_99F_current_paper_state_source_pack_R20_deep"
+  }
+}

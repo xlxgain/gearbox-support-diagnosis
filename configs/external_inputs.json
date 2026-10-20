@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "inputs": [
+    {
+      "id": "MCC5_C63",
+      "candidate_expected_path": "data/kcte_rra_v5/MCC5/05_feature_sets/main_gearbox_xyz/C63_no_constant_time.csv",
+      "historical_sha256": "0cbaa5475a097a4b1a1339af551669df6a5b67d83165347855f0bb0051f3e108",
+      "hash_source": "outputs/kcte_rra_v7/MCC5/03_coverage_aware_cbi/main/results/V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel/run_manifest.json",
+      "copied": false,
+      "reason": "Large feature CSV intentionally external",
+      "required_for": "Classical training; never needed just to inspect existing summaries"
+    },
+    {
+      "id": "Aalto_C63",
+      "candidate_expected_path": "data/kcte_rra_v5/Aalto/05_feature_sets/main_acc_top3_v5_00M/C63_no_constant_time.csv",
+      "historical_sha256": "276eb0ecc0ebe1597de8c2a89c9426f9c4412a09b200f9fec195fb845b095373",
+      "hash_source": "outputs/kcte_rra_v7/external_support/main/results/V7_05A_external_crossplatform_cbi_2budget_3clf/Aalto/12_U_select_manifest.json",
+      "copied": false,
+      "reason": "Large feature CSV intentionally external",
+      "required_for": "Classical training; never needed just to inspect existing summaries"
+    },
+    {
+      "id": "Paderborn_C63",
+      "candidate_expected_path": "data/kcte_rra_v5/Paderborn/04_features/paderborn_C63_native_time_wpt_w8192_s8192.csv",
+      "historical_sha256": "f80562fe8ee14a10b03727df94e2f0ffb6acf906b8e6000b1864533f09e3d31f",
+      "hash_source": "outputs/kcte_rra_v7/external_support/main/results/V7_05A_external_crossplatform_cbi_2budget_3clf/Paderborn/12_U_select_manifest.json",
+      "copied": false,
+      "reason": "Large feature CSV intentionally external",
+      "required_for": "Classical training; never needed just to inspect existing summaries"
+    },
+    {
+      "id": "MCC5_tensor_X_raw_windows_float32.npy",
+      "candidate_expected_path": "data/kcte_rra_v5/MCC5/07_deep_tensors/V5_06B_deep_raw_window_tensor_bank/X_raw_windows_float32.npy",
+      "historical_sha256": null,
+      "hash_source": "R20 15_run_manifest records paths; not asserting an unrecorded full-file hash",
+      "copied": false,
+      "reason": "External tensor bank/index; no new tensor generation in phase one",
+      "required_for": "R20 deep training (y_label_id file belongs to upstream bank; R20 may derive labels from index)"
+    },
+    {
+      "id": "MCC5_tensor_tensor_bank_index.csv",
+      "candidate_expected_path": "data/kcte_rra_v5/MCC5/07_deep_tensors/V5_06B_deep_raw_window_tensor_bank/tensor_bank_index.csv",
+      "historical_sha256": null,
+      "hash_source": "R20 15_run_manifest records paths; not asserting an unrecorded full-file hash",
+      "copied": false,
+      "reason": "External tensor bank/index; no new tensor generation in phase one",
+      "required_for": "R20 deep training (y_label_id file belongs to upstream bank; R20 may derive labels from index)"
+    },
+    {
+      "id": "MCC5_tensor_y_label_id_int64.npy",
+      "candidate_expected_path": "data/kcte_rra_v5/MCC5/07_deep_tensors/V5_06B_deep_raw_window_tensor_bank/y_label_id_int64.npy",
+      "historical_sha256": null,
+      "hash_source": "R20 15_run_manifest records paths; not asserting an unrecorded full-file hash",
+      "copied": false,
+      "reason": "External tensor bank/index; no new tensor generation in phase one",
+      "required_for": "R20 deep training (y_label_id file belongs to upstream bank; R20 may derive labels from index)"
+    },
+    {
+      "id": "MCC5_window_index",
+      "candidate_expected_path": "data/kcte_rra_v5/MCC5/03_windows/window_index.csv",
+      "historical_sha256": null,
+      "copied": false,
+      "reason": "Window-level index intentionally external; file-level fixed splits retained",
+      "required_for": "Upstream feature/tensor generation; rebuild and relocate paths only after validation"
+    },
+    {
+      "id": "Aalto_window_index",
+      "candidate_expected_path": "data/kcte_rra_v5/Aalto/03_window_index/window_index.csv",
+      "historical_sha256": null,
+      "copied": false,
+      "reason": "Window-level index intentionally external; file-level fixed splits retained",
+      "required_for": "Upstream feature/tensor generation; rebuild and relocate paths only after validation"
+    },
+    {
+      "id": "Paderborn_window_index",
+      "candidate_expected_path": "data/kcte_rra_v5/Paderborn/03_windows/paderborn_window_index_paderborn_hf3_C63_native_w8192_s8192_SIGNAL_OK.csv",
+      "historical_sha256": null,
+      "copied": false,
+      "reason": "Window-level index intentionally external; file-level fixed splits retained",
+      "required_for": "Upstream feature/tensor generation; rebuild and relocate paths only after validation"
+    }
+  ],
+  "warning": "Historical hashes are evidence for optional future input attachment, not proof that these inputs were revalidated here."
+}

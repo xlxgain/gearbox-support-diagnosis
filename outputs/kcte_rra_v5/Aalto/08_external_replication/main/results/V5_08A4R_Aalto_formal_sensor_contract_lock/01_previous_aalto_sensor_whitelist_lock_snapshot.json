@@ -1,0 +1,44 @@
+{
+  "project": "kcte_rra_v5",
+  "dataset": "Aalto",
+  "step": "V5_08A2R_Aalto_sensor_audit_and_whitelist_no_score",
+  "created_at": "2026-05-10 21:45:30",
+  "status": "PASS",
+  "main_status": "AALTO_SENSOR_AUDIT_AND_WHITELIST_NO_SCORE_READY",
+  "sensor_lock_policy": "use_all_dataset_native_eligible_accelerometer_columns",
+  "important_correction": "No sensor_candidate_score is used. Previous saturated score is deprecated and must not be interpreted as contribution or importance.",
+  "main_signal_columns": [
+    "acc1",
+    "acc2",
+    "acc3",
+    "acc4"
+  ],
+  "main_signal_column_norms": [
+    "acc1",
+    "acc2",
+    "acc3",
+    "acc4"
+  ],
+  "n_main_signal_columns": 4,
+  "selection_basis": [
+    "present in all/readable raw CSV files",
+    "numeric sample values",
+    "non-constant dynamic signal in raw sample",
+    "column role is accelerometer/vibration",
+    "dataset-native sensor family",
+    "not selected by classifier accuracy",
+    "not selected by SHAP",
+    "not selected using test"
+  ],
+  "not_claimed": [
+    "not sensor contribution",
+    "not feature importance",
+    "not 100 percent importance",
+    "not model-performance optimization"
+  ],
+  "source_raw_dir": "${ORIGINAL_ROOT}\\Aalto Gear Failure Dataset 3012Hz",
+  "source_audit_table": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\tables\\V5_08A2R_Aalto_sensor_audit_and_whitelist_no_score\\01_sensor_column_audit_no_score.csv",
+  "n_test_rows_used": 0,
+  "issues": [],
+  "fatal_issues": []
+}

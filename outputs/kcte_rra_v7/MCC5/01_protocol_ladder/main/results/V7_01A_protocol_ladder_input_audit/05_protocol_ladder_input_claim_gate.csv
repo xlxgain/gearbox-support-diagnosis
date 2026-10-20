@@ -1,0 +1,8 @@
+﻿claim,status,detail
+public_signal_feature_contract_used,PASS,01A uses public common signal-feature contract for C63 feature identity/count/order validation.
+formal_input_paths_clean,PASS,0 input path failures.
+file_level_split_integrity,PASS,0 split integrity failures.
+feature_contract_clean,PASS,0 feature contract failures.
+window_to_file_lineage_clean,PASS,inconsistent_file_metadata_rows=0
+test_not_used_for_model_or_selection,PASS,"01A is audit-only; no training, tuning, or selection."
+protocol_ladder_01A_ready_for_01B,PASS,"If PASS, proceed to V7_01B window-random vs strict file-level countercheck."

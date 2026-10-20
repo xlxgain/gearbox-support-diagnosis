@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "ready_for_09B_label_condition_parser_audit": true,
+  "issues": [],
+  "warnings": [],
+  "created_at": "2026-05-11 15:46:17",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09A_Paderborn_contract_audit",
+  "raw_dir": "${ORIGINAL_ROOT}\\Paderborn",
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "label_contract_locked": false,
+  "condition_contract_locked": false,
+  "input_hashes": {
+    "raw_dir": "${ORIGINAL_ROOT}\\Paderborn",
+    "inventory_self_hash_after_write": ""
+  },
+  "outputs": {
+    "inventory": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09A_Paderborn_contract_audit\\01_raw_file_inventory.csv",
+    "summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09A_Paderborn_contract_audit\\01_inventory_summary.csv",
+    "extension_counts": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09A_Paderborn_contract_audit\\02_extension_counts.csv",
+    "top_dir_counts": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09A_Paderborn_contract_audit\\03_top_dir_counts.csv",
+    "bearing_code_counts": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09A_Paderborn_contract_audit\\04_bearing_code_prelim_counts.csv",
+    "label_counts": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09A_Paderborn_contract_audit\\05_label_prelim_counts.csv",
+    "condition_counts": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09A_Paderborn_contract_audit\\07_condition_prelim_counts.csv",
+    "decision": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09A_Paderborn_contract_audit\\02_contract_decision.json"
+  }
+}

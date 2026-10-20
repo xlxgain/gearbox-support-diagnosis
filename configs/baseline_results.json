@@ -1,0 +1,17 @@
+{
+  "scope": "Historical V7 results, copied without recalculation",
+  "tables": [
+    {
+      "id": "mcc5_03B_summary",
+      "path": "outputs/kcte_rra_v7/MCC5/03_coverage_aware_cbi/main/results/V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel/07_paper_metric_summary_with_bsm.csv"
+    },
+    {
+      "id": "aalto_05A_summary",
+      "path": "outputs/kcte_rra_v7/external_support/main/results/V7_05A_external_crossplatform_cbi_2budget_3clf/Aalto/07_paper_metric_summary_with_bsm.csv"
+    },
+    {
+      "id": "paderborn_05A_summary",
+      "path": "outputs/kcte_rra_v7/external_support/main/results/V7_05A_external_crossplatform_cbi_2budget_3clf/Paderborn/07_paper_metric_summary_with_bsm.csv"
+    }
+  ]
+}

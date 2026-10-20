@@ -1,0 +1,19 @@
+﻿claim_source,claim,status,detail,writing_action
+06C_claim_boundary,06C_inputs_clean,PASS,No inherited 06A hard FAIL,allowed in main text with bounded wording
+06C_claim_boundary,blind_spot_and_density_repair_visible,PASS,CBI vs baselines reduces BSM0 and density-risk,allowed in main text with bounded wording
+06C_claim_boundary,breadth_density_tradeoff_visible,PASS,CBI breadth repair coexists with adverse thickness movement,allowed in main text with bounded wording
+06C_claim_boundary,average_reliability_improves_under_cbi,PASS,macro-F1 and wrong-file deltas vs baselines,allowed in main text with bounded wording
+06C_claim_boundary,zero_recall_tail_floor_visible,OBSERVED,label-level zero-recall map,allowed as anatomy/discussion observation; avoid method claim
+06C_claim_boundary,persistent_tail_floor_labels_identified,REVIEW,labels with zero_recall_rate >= 0.8,allowed as anatomy/discussion observation; avoid method claim
+06C_claim_boundary,architecture_capacity_average_gain_visible,PASS,ResNet vs CNN average metric comparison,allowed in main text with bounded wording
+06C_claim_boundary,architecture_does_not_solve_tail_floor,PASS,ResNet rarely eliminates zero-recall when CNN has it,allowed in main text with bounded wording
+06C_claim_boundary,paper_position,PASS,"Use as deep stress anatomy + Discussion evidence, not a new deep method.",allowed in main text with bounded wording
+06B_claim_refinement,deep_protocol_clean,PASS,no FAIL in inherited 06A claim gate,allowed in main text with bounded wording
+06B_claim_refinement,deep_run_complete,PASS,rows=120; expected=120; arch=2; protocols=3; repeats=20,allowed in main text with bounded wording
+06B_claim_refinement,bsm_source_level,PASS,run_level_bsm,allowed in main text with bounded wording
+06B_claim_refinement,blind_spot_repair_under_cbi,PASS,cbi_bsm0_max=0.0; baseline_bsm0_min=0.1552083333333333,allowed in main text with bounded wording
+06B_claim_refinement,density_risk_reduction_under_cbi,PASS,cbi_density_max=0.3136191376533154; baseline_density_min=0.3864837082071416,allowed in main text with bounded wording
+06B_claim_refinement,breadth_density_tradeoff_observed,PASS,CBI can reduce BSM0/density while increasing lowcov or reducing support>=3,allowed in main text with bounded wording
+06B_claim_refinement,average_reliability_improves_under_cbi,PASS,CBI paired deltas should improve macro-F1 and reduce wrong files against baselines,allowed in main text with bounded wording
+06B_claim_refinement,zero_recall_tail_floor_visible,OBSERVED,"G-mean/min-recall tail floor should be interpreted as deep small-file failure mode, not as a CBI leakage issue",allowed as anatomy/discussion observation; avoid method claim
+06B_claim_refinement,paper_verdict,PARTIAL_POSITIVE_STRESS_TEST,Use as raw-signal CNN stress-test anatomy; do not write as neural benchmark or universal robustness proof,use as section-level positioning statement

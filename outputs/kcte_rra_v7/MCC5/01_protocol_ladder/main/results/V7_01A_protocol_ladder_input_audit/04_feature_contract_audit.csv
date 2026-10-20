@@ -1,0 +1,9 @@
+﻿check,status,observed,expected,detail
+public_common_signal_contract_imported,PASS,src.kcte_rra_v7.common.v5_common_signal_feature_contract,src.kcte_rra_v5/common signal-feature contract,Feature columns and contract validation are delegated to public common function.
+public_validate_feature_frame_status,PASS,[],PASS,"Public validate_feature_frame(policy=C63_no_constant_time, exact_order=True)."
+feature_dim_public,PASS,63,63,C63_no_constant_time = 3 sensors × (7 time + 14 WPT) = 63.
+n_nan_public,PASS,0,0,
+n_inf_public,PASS,0,0,
+per_file_windows_mode,PASS,47,47,MCC5 locked window contract expects 47 windows per file.
+n_files,PASS,240,240,
+concept_count_label_speed_load,PASS,48,>0,R3/R4 will preview support fracture over label-speed-load concepts.

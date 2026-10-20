@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "project": "kcte_rra_v5",
+  "dataset": "Aalto",
+  "step": "V5_08A3R_Aalto_trainval_only_sensor_reselection",
+  "created_at": "2026-05-10 22:09:56",
+  "raw_dir": "${ORIGINAL_ROOT}\\Aalto Gear Failure Dataset 3012Hz",
+  "candidate_sensor_columns": [
+    "acc1",
+    "acc2",
+    "acc3",
+    "acc4"
+  ],
+  "candidate_sensor_policy": "dataset-native accelerometer/vibration columns only; torque/encoder/time columns are not main diagnostic sensors",
+  "selection_method": "MCC5 V5-00F analogue: train/val-only audit features; train-only discriminability + train-only LightGBM gain + train-only file-bootstrap stability; validation only sanity/human review.",
+  "window_policy_for_selection": {
+    "window_size": 4096,
+    "step_size": 2048,
+    "overlap_ratio": 0.5,
+    "note": "This is the window construction used for sensor selection. It should be aligned with the later Aalto window contract before formal feature extraction."
+  },
+  "n_raw_files": 425,
+  "n_readable_raw_files": 425,
+  "split_counts_files": {
+    "train_pool": 250,
+    "val": 157,
+    "test": 18
+  },
+  "n_windows_total_selection_index": 117987,
+  "n_train_windows": 65487,
+  "n_val_windows": 49620,
+  "n_test_windows_available_but_not_used": 2880,
+  "n_test_windows_used": 0,
+  "n_feature_rows": 115107,
+  "n_feature_cols": 80,
+  "n_file_audit_fail": 0,
+  "method_weights": {
+    "alpha_discriminability": 0.35,
+    "beta_model_contribution": 0.35,
+    "gamma_stability": 0.3
+  },
+  "top_k": 3,
+  "stability_threshold": 0.7,
+  "formal_topk_sensors": [
+    "acc3",
+    "acc4",
+    "acc1"
+  ],
+  "strict_core_sensors": [
+    "acc3",
+    "acc1"
+  ],
+  "all_dataset_native_accelerometers": [
+    "acc1",
+    "acc2",
+    "acc3",
+    "acc4"
+  ],
+  "recommended_sensors_pending_review": [
+    "acc3",
+    "acc4",
+    "acc1"
+  ],
+  "recommendation_policy": "top-3 by train-only sensor_score; validation only reported for sanity/human review",
+  "human_review_required": false,
+  "score_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\tables\\V5_08A3R_Aalto_trainval_only_sensor_reselection\\05_sensor_selection_scores_trainval_only.csv",
+  "group_val_sanity_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\tables\\V5_08A3R_Aalto_trainval_only_sensor_reselection\\07_sensor_group_val_sanity_metrics.csv",
+  "feature_extraction_done": false,
+  "final_feature_set_created": false,
+  "training_for_paper_result_done": false,
+  "n_test_rows_used": 0,
+  "issues": [],
+  "fatal_issues": []
+}

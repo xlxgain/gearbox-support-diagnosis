@@ -1,0 +1,13 @@
+﻿metric,value
+feature_rows,79485
+window_rows,79485
+feature_window_id_global_unique,79485
+window_window_id_global_unique,79485
+feature_duplicate_window_id_global,0
+window_duplicate_window_id_global,0
+missing_feature_ids_vs_window,0
+extra_feature_ids_vs_window,0
+feature_n_records,2559
+metadata_n_records,2559
+missing_feature_records_vs_metadata,0
+extra_feature_records_vs_metadata,0

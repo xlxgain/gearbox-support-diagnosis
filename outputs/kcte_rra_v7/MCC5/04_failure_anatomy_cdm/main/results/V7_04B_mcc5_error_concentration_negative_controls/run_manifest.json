@@ -1,0 +1,33 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_04B_mcc5_error_concentration_negative_controls",
+  "created_at_utc": "2026-05-17T06:33:09+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "dir_04a": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank",
+  "file_state_path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank\\05_file_state_bank_with_bsm.csv",
+  "file_state_sha256": "2df2d59bd8ae37e3fd56d81fe13c77e9cd7a4ddb87d9aef8d82f3384d343e013",
+  "selected_path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank\\02_selected_assignments_unified.csv",
+  "selected_sha256": "a82891a176296229f8215a72426cfc00f1b150db13ed06b4fa3a088c962fbcd2",
+  "val_support_path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank\\03_val_file_support_bank.csv",
+  "val_support_sha256": "6bad016dd05f9745bc75d7cf53b2f94f6b2e25550bdb4af0638c892c9af04c24",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04B_mcc5_error_concentration_negative_controls",
+  "file_col": "file_name",
+  "n_file_state_rows": 34560,
+  "n_risk_family_rows": 92160,
+  "n_error_risk_rows": 276480,
+  "n_concentration_rows": 705,
+  "n_overrep_rows": 288,
+  "n_explanatory_rows": 288,
+  "n_regression_rows": 8,
+  "n_bootstrap_requested": 100,
+  "claim_status_counts": {
+    "PASS": 5
+  },
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "input_policy": "Reads only current V7_04A MCC5 outputs; no V5/V6 result outputs."
+}

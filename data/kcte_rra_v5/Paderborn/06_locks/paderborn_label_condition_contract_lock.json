@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-11 15:51:27",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09B_Paderborn_label_condition_contract_lock",
+  "metadata_contract_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\01_metadata\\paderborn_metadata_contract.csv",
+  "source_inventory_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09A_Paderborn_contract_audit\\01_raw_file_inventory.csv",
+  "recommended_main_label_column": "label_family4",
+  "recommended_main_condition_column": "condition_id",
+  "recommended_main_concept_column": "concept_main_condition",
+  "available_label_columns": [
+    "label_binary",
+    "label_family4",
+    "label_code32"
+  ],
+  "file_unit": "one .mat measurement record",
+  "file_key_column": "file_key",
+  "raw_signal_file_relative_path_column": "relative_path",
+  "n_records": 2560,
+  "n_label_family4": 4,
+  "n_conditions": 4,
+  "n_main_concepts": 16,
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "issues": [],
+  "warnings": [],
+  "label_policy_reason": "label_family4 gives a conservative 4-class Paderborn external task (healthy / KA / KI / KB families). label_code32 is retained for audit but not recommended as main task because it may become bearing-instance identification. label_binary is retained as a coarse sanity task but is too simple for the main coverage-risk protocol."
+}

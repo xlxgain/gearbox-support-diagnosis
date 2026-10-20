@@ -1,0 +1,9 @@
+﻿claim,status,detail
+public_signal_feature_contract_used,PASS,source=src.kcte_rra_v7.common.v5_common_signal_feature_contract; validation_status=PASS; n_features=63
+public_filelevel_eval_used_for_R2,PASS,source=src.kcte_rra_v7.common.v5_common_filelevel_eval
+R1_window_random_completed,PASS,rows=20 expected=20
+R1_file_leakage_visible,PASS,mean_leakage=1.0
+R2_strict_filelevel_completed,PASS,rows=20
+R2_cliff_from_R1_leaked_file_aggregation_visible,PASS,R2 strict file-level acc minus R1 leaked file-aggregation acc = -0.11614583333333339. This is the main R1/R2 cliff when file-level aggregation makes R1 window scores look optimistic.
+test_not_used_for_training_or_selection,PASS,01B uses only train_pool+val; test rows are excluded from R1/R2 training/evaluation.
+protocol_ladder_01B_ready_for_01C,PASS,"If PASS, proceed to R3/R4 small-file random vs CBI preview."

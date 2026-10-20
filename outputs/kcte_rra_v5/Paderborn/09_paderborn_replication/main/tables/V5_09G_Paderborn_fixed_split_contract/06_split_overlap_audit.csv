@@ -1,0 +1,8 @@
+﻿unit,split_a,split_b,n_overlap
+file_key,train_pool,val,0
+file_key,train_pool,test,0
+file_key,val,test,0
+bearing_code,train_pool,val,0
+bearing_code,train_pool,test,0
+bearing_code,val,test,0
+window_id_global,all,all,0

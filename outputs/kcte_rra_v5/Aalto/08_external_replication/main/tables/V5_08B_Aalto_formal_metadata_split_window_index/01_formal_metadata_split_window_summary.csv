@@ -1,0 +1,2 @@
+﻿status,main_status,n_files,n_label_detail,n_conditions,n_concepts_detail,n_trainpool_files,n_val_files,n_test_files,n_windows,n_trainpool_windows,n_val_windows,n_test_windows,min_windows_per_file,median_windows_per_file,n_test_rows_used
+PASS,AALTO_FORMAL_METADATA_SPLIT_WINDOW_INDEX_READY,425,9,18,162,250,157,18,117987,65385,49722,2880,155,337.0,0

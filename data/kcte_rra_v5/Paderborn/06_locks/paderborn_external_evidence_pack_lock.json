@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-11 16:43:34",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09J_Paderborn_evidence_pack",
+  "paper_role": "second external dataset evidence pack",
+  "test_usage": "not used for selection, tuning, or evaluation in 09I",
+  "main_label": "label_family4",
+  "main_condition": "condition_id",
+  "main_concept": "concept_main_condition",
+  "feature_set": "paderborn_C63_native",
+  "model": "LightGBM",
+  "protocol_result_lock": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_protocol_ladder_C63_LightGBM_result_lock.json",
+  "evidence_pack_lock": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_external_evidence_pack_lock.json",
+  "ready_for_paper_table_or_appendix": true,
+  "training_run": false,
+  "n_test_rows_used": 0,
+  "issues": [],
+  "warnings": []
+}

@@ -1,0 +1,28 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_04D_mcc5_dynamic_file_class_anatomy",
+  "created_at_utc": "2026-05-17T06:45:40+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "dir_04c": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04C_mcc5_multirun_probability_anatomy",
+  "dynamic_path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04C_mcc5_multirun_probability_anatomy\\06_dynamic_file_classes.csv",
+  "dynamic_sha256": "a4bbd176c8f31d2ab5012976164e6ff8bcf19fdc4a51e16f10750b5c07f84817",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04D_mcc5_dynamic_file_class_anatomy",
+  "file_col": "file_name",
+  "n_dynamic_rows": 1296,
+  "n_overview_rows": 189,
+  "n_consensus_rows": 432,
+  "n_trajectory_rows": 144,
+  "n_top_file_rows": 150,
+  "claim_status_counts": {
+    "PASS": 3,
+    "PARTIAL": 1,
+    "REVIEW": 1
+  },
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "input_policy": "Reads only current V7_04C MCC5 outputs; no V5/V6 result outputs."
+}

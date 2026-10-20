@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-10 18:26:17",
+  "project": "kcte_rra_v5",
+  "dataset": "MCC5",
+  "step": "V5_06A_deep_support_contract_audit",
+  "main_status": "DEEP_SUPPORT_CONTRACT_AUDIT_READY",
+  "deep_training_ready": true,
+  "n_jobs_requested": 14,
+  "n_test_rows_used": 0,
+  "n_test_files_used_for_selection": 0,
+  "n_test_predictions_used_for_selection": 0,
+  "raw_manifest_found": true,
+  "window_index_found": true,
+  "AF2_assignments_found": true,
+  "fixed_split_found": true,
+  "issues": [],
+  "fatal_issues": [],
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\06_deep_support\\main\\results\\V5_06A_deep_support_contract_audit",
+  "inputs": [
+    {
+      "name": "fixed_split",
+      "path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\02_splits\\fixed_split_assignments.csv",
+      "exists": true,
+      "sha256": "ccd177b637b4093abbb539eb8bedca9b2160132c7540292e4b603085c7ce373b"
+    },
+    {
+      "name": "AF2_assignments",
+      "path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\03_coverage_aware_control\\main\\results\\V5_03E10_AF2_main_candidate_lock\\01_AF2_selected_subset_assignments.csv",
+      "exists": true,
+      "sha256": "35d275e2afaaefd19d267dc236548aa8f643e31b45cb2c79f9b572de1c9717e5"
+    },
+    {
+      "name": "AF2_prediction_bank_reference",
+      "path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\03_coverage_aware_control\\main\\results\\V5_03E10_AF2_main_candidate_lock\\10_AF2_file_prediction_bank.csv",
+      "exists": true,
+      "sha256": "6a28585fdca357cdd710781268d5d80780df77078cdce69f7e61f7bed612731d"
+    },
+    {
+      "name": "raw_manifest",
+      "path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\00_raw\\raw_manifest.csv",
+      "exists": true,
+      "sha256": "d9c275b20dd9ff4a0bb6c4fa9d0c960d6ddba942578229c68820adba070e8d46"
+    },
+    {
+      "name": "window_index",
+      "path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\03_windows\\window_file_audit.csv",
+      "exists": true,
+      "sha256": "b7bac699e23739f86aef910fef1c9de213d28e21d0afb4bb0ab8115c7c63da93"
+    },
+    {
+      "name": "C63_feature_reference_only",
+      "path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\05_feature_sets\\main_gearbox_xyz\\C63_no_constant_time.csv",
+      "exists": true,
+      "sha256": "0cbaa5475a097a4b1a1339af551669df6a5b67d83165347855f0bb0051f3e108"
+    },
+    {
+      "name": "C63_feature_names_reference_only",
+      "path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\05_feature_sets\\main_gearbox_xyz\\C63_no_constant_time_feature_names.json",
+      "exists": true,
+      "sha256": "2e1ca3ddb853ff7950f07d5a4a096ba0772a2cdbc2664b1031942787f508f74c"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "gear_pitting": 0,
+  "gear_wear": 1,
+  "health": 2,
+  "miss_teeth": 3,
+  "teeth_break": 4,
+  "teeth_break_and_bearing_inner": 5,
+  "teeth_break_and_bearing_outer": 6,
+  "teeth_crack": 7
+}

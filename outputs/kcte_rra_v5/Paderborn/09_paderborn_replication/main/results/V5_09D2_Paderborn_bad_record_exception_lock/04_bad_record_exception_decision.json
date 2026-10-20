@@ -1,0 +1,44 @@
+{
+  "status": "PASS_WITH_REVIEW",
+  "created_at": "2026-05-11 16:11:25",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09D2_Paderborn_bad_record_exception_lock",
+  "source_09d_status": "REVIEW_REQUIRED",
+  "exception_policy": {
+    "max_bad_records": 1,
+    "max_bad_rate": 0.001,
+    "requires_no_removed_concepts": true,
+    "requires_all_remaining_records_signal_ok": true
+  },
+  "n_records_before": 2560,
+  "n_records_signal_ok": 2559,
+  "n_records_excluded": 1,
+  "bad_record_rate": 0.000390625,
+  "removed_concepts": [],
+  "metadata_filtered_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\01_metadata\\paderborn_metadata_contract_filtered_signal_ok.csv",
+  "window_index_signal_ok_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\03_windows\\paderborn_window_index_paderborn_hf3_C63_native_w8192_s8192_SIGNAL_OK.csv",
+  "bad_record_exception_lock_json": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_bad_record_exception_lock.json",
+  "signal_window_contract_lock_signal_ok_json": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_signal_window_contract_lock_SIGNAL_OK.json",
+  "ready_for_09E_feature_extraction": true,
+  "n_window_rows_after_filter": 79485,
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "issues": [],
+  "warnings": [
+    "At least one label_main × condition_id cell lost records due to bad-record exclusion."
+  ],
+  "bad_records": [
+    {
+      "record_id": "KA08\\N15_M01_F10_KA08_2.mat",
+      "file_key": "KA08\\N15_M01_F10_KA08_2.mat",
+      "relative_path": "KA08\\N15_M01_F10_KA08_2.mat",
+      "bearing_code": "KA08",
+      "label_main": "KA_damage_family",
+      "condition_id": "N15__M01__F10",
+      "issue": "loadmat_failed:TypeError('Expecting matrix here')"
+    }
+  ]
+}

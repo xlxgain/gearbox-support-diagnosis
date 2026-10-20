@@ -1,0 +1,5 @@
+﻿evidence_block,metric,primary_value,contrast,interpretation
+Error concentration,AUC density risk,0.6778,label_only=0.4932; condition=0.5610; placebo=0.5047,Full LSL-BSM explains wrong-file concentration better than negative controls.
+Dynamic probability anatomy,"mean Δp_correct, p_rescued, p_regressed",0.0512,p_rescued=0.1606; p_regressed=0.1095,CBI shifts multi-run correctness probability positively and monitors regressions.
+Thin-support refinement,rescued thin_improved_any / persistent unresolved,0.5716,persistent_unresolved=0.5901; Δthin_refined=0.2314,CBI mainly refines thin support; persistent errors remain under-thickened.
+Boundary diagnosis,diagnosis counts,"{""support_thickness_deficit_dominant"": 6, ""limited_representation_gap_in_covered_residual"": 3}",mean persistent right support=1.1550,"MCC5 should be written as support-thickness-first, not representation-dominant."

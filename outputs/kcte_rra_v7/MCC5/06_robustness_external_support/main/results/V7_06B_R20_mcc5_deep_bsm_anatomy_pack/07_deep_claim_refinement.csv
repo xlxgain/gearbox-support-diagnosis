@@ -1,0 +1,10 @@
+﻿claim,status,detail,value
+deep_protocol_clean,PASS,no FAIL in inherited 06A claim gate,1
+deep_run_complete,PASS,rows=120; expected=120; arch=2; protocols=3; repeats=20,120
+bsm_source_level,PASS,run_level_bsm,run_level_bsm
+blind_spot_repair_under_cbi,PASS,cbi_bsm0_max=0.0; baseline_bsm0_min=0.1552083333333333,0.0
+density_risk_reduction_under_cbi,PASS,cbi_density_max=0.3136191376533154; baseline_density_min=0.3864837082071416,0.3136191376533154
+breadth_density_tradeoff_observed,PASS,CBI can reduce BSM0/density while increasing lowcov or reducing support>=3,1
+average_reliability_improves_under_cbi,PASS,CBI paired deltas should improve macro-F1 and reduce wrong files against baselines,1
+zero_recall_tail_floor_visible,OBSERVED,"G-mean/min-recall tail floor should be interpreted as deep small-file failure mode, not as a CBI leakage issue",1
+paper_verdict,PARTIAL_POSITIVE_STRESS_TEST,Use as raw-signal CNN stress-test anatomy; do not write as neural benchmark or universal robustness proof,PARTIAL_POSITIVE

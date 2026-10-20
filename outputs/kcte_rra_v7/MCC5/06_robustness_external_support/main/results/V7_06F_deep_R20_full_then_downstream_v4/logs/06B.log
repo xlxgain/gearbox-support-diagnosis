@@ -1,0 +1,15 @@
+COMMAND: ${ORIGINAL_ROOT}\.venv\Scripts\python.exe ${ORIGINAL_ROOT}\src\kcte_rra_v7\MCC5\06_robustness_external_support\_r20_patched\v7_06F_R20_patched_v7_06B_mcc5_deep_bsm_anatomy_pack.py --root ${ORIGINAL_ROOT} --source_dir ${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934 --output_dir ${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06B_R20_mcc5_deep_bsm_anatomy_pack --overwrite
+CWD: ${ORIGINAL_ROOT}
+
+status=PASS
+step=V7_06B_R20_mcc5_deep_bsm_anatomy_pack
+verdict=PARTIAL_POSITIVE_STRESS_TEST
+source_dir=${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934
+output_dir=${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06B_R20_mcc5_deep_bsm_anatomy_pack
+bsm_source_level=run_level_bsm
+metric_rows=120
+prediction_rows=5760
+claim_refinement=${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06B_R20_mcc5_deep_bsm_anatomy_pack\07_deep_claim_refinement.csv
+hashes=${ORIGINAL_ROOT}\outputs\kcte_rra_v7\MCC5\06_robustness_external_support\main\results\V7_06B_R20_mcc5_deep_bsm_anatomy_pack\output_hashes.csv
+
+RETURN_CODE=0

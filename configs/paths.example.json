@@ -1,0 +1,19 @@
+{
+  "schema_version": 2,
+  "candidate_root": ".",
+  "runtime_output_root": "runs",
+  "external_raw_data": {
+    "MCC5": null,
+    "Aalto": null,
+    "Paderborn": null
+  },
+  "external_feature_csv": {
+    "MCC5": null,
+    "Aalto": null,
+    "Paderborn": null
+  },
+  "external_mcc5_tensor_bank": null,
+  "aalto_baseline_sensors": ["acc3", "acc4", "acc1"],
+  "default_plan_only": true,
+  "note": "Consumed by public wrappers. Large inputs may be external; output is always a new runs/<tag> directory in this checkout. Only --execute starts a run. Do not execute old manifest commands against their original workspace."
+}

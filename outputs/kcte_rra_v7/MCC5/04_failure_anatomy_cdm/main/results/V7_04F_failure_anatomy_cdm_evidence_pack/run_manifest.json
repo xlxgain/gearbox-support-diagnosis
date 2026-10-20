@@ -1,0 +1,26 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_04F_failure_anatomy_cdm_evidence_pack",
+  "created_at_utc": "2026-05-17T07:31:11+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "dir_04b": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04B_mcc5_error_concentration_negative_controls",
+  "dir_04c": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04C_mcc5_multirun_probability_anatomy",
+  "dir_04d2": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04D2_mcc5_thin_support_refinement_audit",
+  "dir_04e": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04E_mcc5_limited_feature_residual_thickness_boundary_audit",
+  "dir_external_05d": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05D_external_paper_ready_summary_pack",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04F_failure_anatomy_cdm_evidence_pack",
+  "n_module_summary_rows": 4,
+  "n_core_claims": 6,
+  "n_cdm_layers": 3,
+  "n_cross_dataset_rows": 3,
+  "claim_status_counts": {
+    "PASS": 5
+  },
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "input_policy": "Reads only current V7 04B/04C/04D2/04E outputs and optional current V7 05D external summary; no V5/V6 result outputs."
+}

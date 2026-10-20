@@ -1,0 +1,4 @@
+﻿effective_split,n_records
+test,479
+train_pool,1600
+val,480

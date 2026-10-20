@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-09 16:13:01",
+  "project": "kcte_rra_v5",
+  "step": "V5-00C_metadata",
+  "dataset": "MCC5",
+  "root": "${ORIGINAL_ROOT}",
+  "input_raw_manifest": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\00_raw\\raw_manifest.csv",
+  "data_dir": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\01_metadata",
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\00_data_contract\\main\\results\\V5_00C_metadata",
+  "n_files": 240,
+  "expected_n_files": 240,
+  "n_unknown_labels": 0,
+  "n_unknown_condition_type": 0,
+  "n_unknown_speed": 0,
+  "n_unknown_load": 0,
+  "n_label_speed_load": 48,
+  "n_label_speed_load_severity": 120,
+  "label_counts": {
+    "gear_pitting": 36,
+    "gear_wear": 36,
+    "health": 12,
+    "miss_teeth": 12,
+    "teeth_break": 36,
+    "teeth_break_and_bearing_inner": 36,
+    "teeth_break_and_bearing_outer": 36,
+    "teeth_crack": 36
+  },
+  "condition_counts": {
+    "speed_circulation": 120,
+    "torque_circulation": 120
+  },
+  "speed_counts": {
+    "1000rpm": 80,
+    "2000rpm": 80,
+    "3000rpm": 80
+  },
+  "load_counts": {
+    "10Nm": 120,
+    "20Nm": 120
+  },
+  "severity_counts": {
+    "H": 72,
+    "L": 72,
+    "M": 72,
+    "health": 12,
+    "unknown": 12
+  },
+  "issues": []
+}

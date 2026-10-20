@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "project": "kcte_rra_v5",
+  "dataset": "MCC5",
+  "step": "V5-00F_trainval_only_sensor_selection",
+  "created_at": "2026-05-09 17:43:21",
+  "input_window_index": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\03_windows\\window_index.csv",
+  "input_window_index_sha256": "a3961b942dcd446baad3d365422fad507751b47293f03e9400d6095bf28df1af",
+  "n_test_windows_available_but_not_used": 2256,
+  "n_test_windows_used": 0,
+  "strict_core_sensors": [
+    "gearbox_vibration_y",
+    "gearbox_vibration_x"
+  ],
+  "strict_core_rule": "rank <= 3 and stability >= 0.7",
+  "formal_top3_sensors": [
+    "gearbox_vibration_y",
+    "gearbox_vibration_x",
+    "gearbox_vibration_z"
+  ],
+  "formal_top3_rule": "top-3 by train-only sensor_score ranking; validation only for sanity audit",
+  "formal_group_name": "gearbox_xyz",
+  "formal_expected_sensors": [
+    "gearbox_vibration_x",
+    "gearbox_vibration_y",
+    "gearbox_vibration_z"
+  ],
+  "formal_matches_gearbox_xyz": true,
+  "no_test_rule": "No test windows are read into sensor scoring, bootstrap, validation sanity metrics, or lock decision.",
+  "paper_use": {
+    "strict_core_sensors": "说明最稳定核心通道。",
+    "formal_top3_sensors": "用于正式 F75/time-WPT 特征管线。",
+    "external_dataset_rule": "外部数据集必须独立做 train/val-only channel contract，不硬套 MCC5 通道名。"
+  }
+}

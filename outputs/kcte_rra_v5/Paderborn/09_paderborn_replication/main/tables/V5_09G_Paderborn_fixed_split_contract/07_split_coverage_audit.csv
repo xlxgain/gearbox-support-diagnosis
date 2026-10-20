@@ -1,0 +1,4 @@
+﻿effective_split,n_records,n_bearing_codes,n_label_main,n_conditions,n_concept_main_condition,missing_labels,missing_conditions,missing_concepts
+test,479,6,4,4,16,,,
+train_pool,1600,20,4,4,16,,,
+val,480,6,4,4,16,,,

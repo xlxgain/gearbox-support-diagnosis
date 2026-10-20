@@ -1,0 +1,9 @@
+paper_item,source_binding,status,verified_numbered_replica,available_evidence,needed
+Table 3,UNCONFIRMED_FINAL_CAPTION,NUMBERING_UNCONFIRMED,False,reports/numerical_artifacts.csv; historical module table_figure registries,Final manuscript caption and source binding
+Table 4,UNCONFIRMED_FINAL_CAPTION,NUMBERING_UNCONFIRMED,False,reports/numerical_artifacts.csv; historical module table_figure registries,Final manuscript caption and source binding
+Table 5,UNCONFIRMED_FINAL_CAPTION,NUMBERING_UNCONFIRMED,False,reports/numerical_artifacts.csv; historical module table_figure registries,Final manuscript caption and source binding
+Table 6,UNCONFIRMED_FINAL_CAPTION,NUMBERING_UNCONFIRMED,False,reports/numerical_artifacts.csv; historical module table_figure registries,Final manuscript caption and source binding
+Figure 3,UNCONFIRMED_FINAL_CAPTION,NUMBERING_UNCONFIRMED,False,reports/numerical_artifacts.csv; historical module table_figure registries,Final manuscript caption and source binding
+Figure 4,UNCONFIRMED_FINAL_CAPTION,NUMBERING_UNCONFIRMED,False,reports/numerical_artifacts.csv; historical module table_figure registries,Final manuscript caption and source binding
+Figure 5,UNCONFIRMED_FINAL_CAPTION,NUMBERING_UNCONFIRMED,False,reports/numerical_artifacts.csv; historical module table_figure registries,Final manuscript caption and source binding
+Figure 6,06J FULL nearest-neighbor / R20 setting discrepancy,BLOCKED_KNOWN_ISSUE,False,06J FULL/AUDIT lightweight outputs; no FULL 09 embedding summary,Resolve FULL summary provenance and 06J/R20 differences; no SMOKE substitution

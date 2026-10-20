@@ -1,0 +1,47 @@
+[
+  {
+    "source_relative": "outputs/kcte_rra_v7/MCC5/03_coverage_aware_cbi/main/results/V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel/filelevel_eval/08_filelevel_eval_file_predictions.csv",
+    "source_sha256": "343324b30d3d62aaef44a62f4a0c5fe6404e7fdb8fcabadb414353cbf46a7d3c",
+    "candidate_relative": "results/evidence/mcc5_03B_file_predictions.csv.gz",
+    "candidate_sha256": "206cad6edd7e1b1de5481be9243377e5e789c443556434bad60716b4282d9f41",
+    "rows": 34560,
+    "columns": [
+      "file_key",
+      "effective_split",
+      "seed",
+      "repeat_id",
+      "selector",
+      "classifier",
+      "budget",
+      "fraction",
+      "y_true_eval",
+      "y_pred_eval"
+    ],
+    "transformation": "CSV column projection + deterministic gzip; no numeric recomputation"
+  },
+  {
+    "source_relative": "outputs/kcte_rra_v7/MCC5/04_failure_anatomy_cdm/main/results/V7_04D2_mcc5_thin_support_refinement_audit/01_thin_support_refinement_bank.csv",
+    "source_sha256": "78c4361e74e8223eabb2de64db5b8434f402ae11f7723d69a38c6262a7158521",
+    "candidate_relative": "results/evidence/mcc5_paired_support.csv.gz",
+    "candidate_sha256": "4fbe21f857eb6a876d5216719d89cd8ed64baeb20541cae005eb4a915dbcc66c",
+    "rows": 8640,
+    "columns": [
+      "classifier",
+      "fraction",
+      "budget",
+      "repeat_id",
+      "seed",
+      "file_name",
+      "y_true",
+      "left_y_pred",
+      "right_y_pred",
+      "transition_state",
+      "left_support",
+      "right_support",
+      "left_density_risk",
+      "right_density_risk",
+      "thin_unresolved_no_improvement"
+    ],
+    "transformation": "CSV column projection + deterministic gzip; no numeric recomputation"
+  }
+]

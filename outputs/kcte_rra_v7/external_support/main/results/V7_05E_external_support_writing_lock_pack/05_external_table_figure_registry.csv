@@ -1,0 +1,8 @@
+﻿item_id,source_file,recommended_location,purpose
+Table_EXT_1,01_external_regime_role_table.csv,Main text,Dataset-native role table: MCC5/Aalto/Paderborn regimes and allowed claims.
+Table_EXT_2,02_external_trend_support_table.csv,Main text / Supplement,"Trend-level external support: ΔBSM0, Δdensity-risk, Δmacro-F1, ΔG-mean, boundary notes."
+Table_EXT_3,03_external_support_claim_lock.csv,Internal writing lock,Allowed claim strength and boundaries.
+Table_EXT_S1,evidence_files/05D/01_external_stage_compact_table.csv,Supplement,Full external stage compact table.
+Table_EXT_S2,evidence_files/05C/*,Supplement,Paderborn saturation-boundary audit artifacts.
+Figure_EXT_1,role + trend tables,Main text,External regime-aware evidence matrix.
+Figure_EXT_2,Paderborn 05C audit artifacts if visualized,Supplement / Discussion,Coverage saturation and residual feature/domain-boundary illustration.

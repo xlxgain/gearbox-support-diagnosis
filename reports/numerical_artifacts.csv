@@ -1,0 +1,20 @@
+artifact,status,verified_scope,report
+MCC5 file predictions -> 720 run metrics,PASS,Arithmetic from saved evidence; no fitting,results/rebuilt/verification.json
+MCC5 20-repeat means and sample SD,PASS,Arithmetic from saved evidence; no fitting,results/rebuilt/verification.json
+Aalto saved run metrics -> 20-repeat summary (not prediction re-evaluation),PASS,Arithmetic from saved evidence; no fitting,results/rebuilt/verification.json
+Paderborn saved run metrics -> 20-repeat summary (not prediction re-evaluation),PASS,Arithmetic from saved evidence; no fitting,results/rebuilt/verification.json
+R20 FULL file predictions -> 120 run metrics,PASS,Arithmetic from saved evidence; no fitting,results/rebuilt/verification.json
+R20 FULL means and recorded sample SD,PASS,Arithmetic from saved evidence; no fitting,results/rebuilt/verification.json
+Paired error states: nine groups of 960 file-run observations,PASS,Arithmetic from saved evidence; no fitting,results/rebuilt/verification.json
+8640 paired support observations -> exp(-support) density risk,PASS,Arithmetic from saved evidence; no fitting,results/rebuilt/verification.json
+R20 selected files + metadata -> BSM (60 selections),PASS,Arithmetic from saved evidence; no fitting,results/rebuilt/verification.json
+cbi/01_table_cbi_samebudget_main.csv,PASS,Original statistics script rerun; table numerically compared,results/rebuilt/cbi/verification.json
+cbi/02_table_cbi_vs_label_uniform_delta.csv,PASS,Original statistics script rerun; table numerically compared,results/rebuilt/cbi/verification.json
+cbi/03_table_cbi_vs_all_baselines_delta.csv,PASS,Original statistics script rerun; table numerically compared,results/rebuilt/cbi/verification.json
+cbi/04_table_budget_response_cbi_lucf.csv,PASS,Original statistics script rerun; table numerically compared,results/rebuilt/cbi/verification.json
+cbi/05_table_cbi_claim_gate.csv,PASS,Original statistics script rerun; table numerically compared,results/rebuilt/cbi/verification.json
+cbi/07_paired_delta_by_run.csv,PASS,Original statistics script rerun; table numerically compared,results/rebuilt/cbi/verification.json
+external/01_external_stage_compact_table.csv,PASS,Original statistics script rerun; table numerically compared,results/rebuilt/external/verification.json
+external/02_external_paper_table.csv,PASS,Original statistics script rerun; table numerically compared,results/rebuilt/external/verification.json
+external/03_external_dataset_role_summary.csv,PASS,Original statistics script rerun; table numerically compared,results/rebuilt/external/verification.json
+external/04_external_combined_claim_gate.csv,PASS,Original statistics script rerun; table numerically compared,results/rebuilt/external/verification.json

@@ -1,0 +1,7 @@
+﻿check,status,observed,expected,detail
+split_count_train_pool,PASS,144,144,
+split_count_val,PASS,48,48,
+split_count_test,PASS,48,48,
+unknown_split_labels,PASS,,"train_pool,val,test only",
+file_split_no_overlap,PASS,0,0,Each file should have exactly one split.
+test_not_for_selection_or_training,PASS,0,0,"01A reads test metadata only for split integrity. It does not train, tune, or select files."

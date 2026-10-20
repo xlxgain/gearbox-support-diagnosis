@@ -1,0 +1,10 @@
+{
+  "wheel_build_passed": true,
+  "editable_target_install_return_code": 0,
+  "outside_root_installed_import_return_code": 0,
+  "deps_installed": false,
+  "original_environment_modified": false,
+  "fresh_environment_validation": false,
+  "final_source_wheel_build_return_code": 0,
+  "current_requirements_including_tabulate_built": true
+}

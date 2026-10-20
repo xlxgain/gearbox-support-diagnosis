@@ -1,0 +1,4 @@
+﻿dataset,claim,status,evidence,caveat
+Paderborn,CBI-LUCF improves file-level reliability over label-uniform random at equal budget,PARTIAL,Δmacro-F1=-0.018 to 0.007; ΔG-mean=-0.029 to 0.015; Δfile_acc=-0.023 to 0.013,External datasets are cross-platform support; do not overclaim SOTA.
+Paderborn,CBI-LUCF reduces BSM blind/density risk over label-uniform random,PARTIAL,BSM0 reduction=0.000 to 0.000; density-risk reduction=0.000 to 0.000,BSM0/density-risk are lower-is-better; positive improvement means baseline minus CBI.
+Paderborn,CBI-LUCF does not rely on label-count sacrifice,PASS,label-count-range improvement=0.000 to 0.000,"If REVIEW, inspect per-label recall before writing strong no-sacrifice claim."

@@ -1,0 +1,7 @@
+{
+  "strict_core_sensors": [
+    "gearbox_vibration_y",
+    "gearbox_vibration_x"
+  ],
+  "rule": "rank <= 3 and stability >= 0.7"
+}

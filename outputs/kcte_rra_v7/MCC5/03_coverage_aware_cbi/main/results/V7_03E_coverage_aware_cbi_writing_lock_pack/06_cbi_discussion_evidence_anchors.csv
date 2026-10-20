@@ -1,0 +1,6 @@
+﻿anchor_id,discussion_point,evidence_source,status
+CBI-D1,CBI tests whether BSM-measured risk is controllable under fixed budget.,03C same-budget main table.,supported
+CBI-D2,CBI gains are not merely class balancing.,03C label-uniform control table.,supported
+CBI-D3,Expanded baselines create a refined boundary: CBI is generally favorable but not a universal sampler.,03D partial-condition baseline patch.,supported/refined
+CBI-D4,No-target-leak / U_select boundary is central to interpretability.,03D U_select manifest and no-target-leak audit.,protocol_boundary
+CBI-D5,"CBI reduces one measurable coverage-risk source, but residual errors require Failure Anatomy/CDM.",Bridge to 04 module.,bridge

@@ -1,0 +1,3 @@
+﻿protocol,fraction,n_rows,n_unique_files,n_repeats
+AF2_mixed_weight_alpha0p5_eta0p25,0.2,870,139,30
+AF2_mixed_weight_alpha0p5_eta0p25,0.4,1740,144,30

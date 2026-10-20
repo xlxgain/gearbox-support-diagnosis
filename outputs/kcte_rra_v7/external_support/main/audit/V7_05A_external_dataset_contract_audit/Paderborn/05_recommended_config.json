@@ -1,0 +1,128 @@
+{
+  "dataset": "Paderborn",
+  "status": "PASS",
+  "feature_status": "PASS_CANONICAL_63",
+  "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\04_features\\paderborn_C63_native_time_wpt_w8192_s8192.csv",
+  "feature_csv_sha256": "f80562fe8ee14a10b03727df94e2f0ffb6acf906b8e6000b1864533f09e3d31f",
+  "split_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\02_splits\\paderborn_fixed_split_assignments.csv",
+  "split_csv_sha256": "fce5df11fdd56363826b93fcc6f285c7f9c938af4c6e75c72250c6df2e6961d8",
+  "split_source": "split_csv",
+  "split_merge_key": "record_id",
+  "recommended_file_col": "record_id",
+  "recommended_label_col": "label_family4",
+  "recommended_split_col": "effective_split",
+  "recommended_condition_cols": [
+    "condition_id"
+  ],
+  "recommended_feature_cols_count": 63,
+  "recommended_feature_cols_preview": [
+    "phase_current_1__time__skewness",
+    "phase_current_1__time__kurtosis",
+    "phase_current_1__time__peak_to_peak",
+    "phase_current_1__time__crest_factor",
+    "phase_current_1__time__impulse_factor",
+    "phase_current_1__time__clearance_factor",
+    "phase_current_1__time__waveform_factor",
+    "phase_current_1__wpt__wpt_band_0_energy_ratio",
+    "phase_current_1__wpt__wpt_band_1_energy_ratio",
+    "phase_current_1__wpt__wpt_band_2_energy_ratio"
+  ],
+  "n_rows": 79485,
+  "n_columns": 92,
+  "n_files": 2559,
+  "n_labels": 4,
+  "n_conditions": {
+    "condition_id": 4
+  },
+  "split_values": [
+    "test",
+    "train_pool",
+    "val"
+  ],
+  "train_pool_files": 1600,
+  "val_files": 480,
+  "candidate_top5": [
+    {
+      "file_col": "record_id",
+      "n_rows": 79485,
+      "n_file_groups": 2559,
+      "unique_ratio": 0.03219475372711832,
+      "median_rows_per_file": 31.0,
+      "max_rows_per_file": 36,
+      "stable": true,
+      "unstable_cols": "",
+      "max_nunique_by_stable_col": "{\"label_family4\": 1, \"effective_split\": 1, \"condition_id\": 1}",
+      "bad_group_examples": "",
+      "known_bad_name": false,
+      "split_values_seen": "test,train_pool,val",
+      "score": 1275.9
+    },
+    {
+      "file_col": "relative_path",
+      "n_rows": 79485,
+      "n_file_groups": 2559,
+      "unique_ratio": 0.03219475372711832,
+      "median_rows_per_file": 31.0,
+      "max_rows_per_file": 36,
+      "stable": true,
+      "unstable_cols": "",
+      "max_nunique_by_stable_col": "{\"label_family4\": 1, \"effective_split\": 1, \"condition_id\": 1}",
+      "bad_group_examples": "",
+      "known_bad_name": false,
+      "split_values_seen": "test,train_pool,val",
+      "score": 1275.9
+    },
+    {
+      "file_col": "file_key",
+      "n_rows": 79485,
+      "n_file_groups": 2559,
+      "unique_ratio": 0.03219475372711832,
+      "median_rows_per_file": 31.0,
+      "max_rows_per_file": 36,
+      "stable": true,
+      "unstable_cols": "",
+      "max_nunique_by_stable_col": "{\"label_family4\": 1, \"effective_split\": 1, \"condition_id\": 1}",
+      "bad_group_examples": "",
+      "known_bad_name": false,
+      "split_values_seen": "test,train_pool,val",
+      "score": 1275.9
+    },
+    {
+      "file_col": "signal_length",
+      "n_rows": 79485,
+      "n_file_groups": 394,
+      "unique_ratio": 0.004956910108825564,
+      "median_rows_per_file": 31.0,
+      "max_rows_per_file": 32302,
+      "stable": false,
+      "unstable_cols": "label_family4,effective_split,condition_id",
+      "max_nunique_by_stable_col": "{\"label_family4\": 4, \"effective_split\": 3, \"condition_id\": 4}",
+      "bad_group_examples": "255996;255997;255998;255999;256000;256001;256002;256003;256004;256005;256006;256007;256008;256009;256010;256013;256018;256070;256072;256073",
+      "known_bad_name": false,
+      "split_values_seen": "test,train_pool,val",
+      "score": -40.6
+    },
+    {
+      "file_col": "window_id_in_record",
+      "n_rows": 79485,
+      "n_file_groups": 36,
+      "unique_ratio": 0.0004529156444612191,
+      "median_rows_per_file": 2559.0,
+      "max_rows_per_file": 2559,
+      "stable": false,
+      "unstable_cols": "label_family4,effective_split,condition_id",
+      "max_nunique_by_stable_col": "{\"label_family4\": 4, \"effective_split\": 3, \"condition_id\": 4}",
+      "bad_group_examples": "0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19",
+      "known_bad_name": false,
+      "split_values_seen": "test,train_pool,val",
+      "score": -96.4
+    }
+  ],
+  "paths": {
+    "candidate_file_col_stability": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05A_external_dataset_contract_audit\\Paderborn\\01_candidate_file_col_stability.csv",
+    "split_profile": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05A_external_dataset_contract_audit\\Paderborn\\02_split_profile.csv",
+    "label_condition_profile": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05A_external_dataset_contract_audit\\Paderborn\\03_label_condition_profile.csv",
+    "column_inventory": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05A_external_dataset_contract_audit\\Paderborn\\04_column_inventory.csv",
+    "recommended_config": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05A_external_dataset_contract_audit\\Paderborn\\05_recommended_config.json"
+  }
+}

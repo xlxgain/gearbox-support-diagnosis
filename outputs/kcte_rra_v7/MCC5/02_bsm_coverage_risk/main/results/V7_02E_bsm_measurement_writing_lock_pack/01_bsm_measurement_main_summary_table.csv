@@ -1,0 +1,5 @@
+﻿evidence_block,fraction,budget,n_rows,overall_wrong_rate,bsm0_wrong_gap,lowcov_le1_wrong_gap,spearman_support_vs_wrong,density_auc_predict_wrong,main_message
+baseline_bsm_error_association,0.2,29,8640,0.516 ± 0.018,0.466 ± 0.025,0.404 ± 0.032,-0.476 ± 0.027,0.748 ± 0.015,BSM0 / low coverage / density risk are associated with higher file-level wrong rate under baseline small-file sampling.
+baseline_bsm_error_association,0.4,58,8640,0.338 ± 0.022,0.415 ± 0.040,0.241 ± 0.060,-0.341 ± 0.043,0.696 ± 0.026,BSM0 / low coverage / density risk are associated with higher file-level wrong rate under baseline small-file sampling.
+baseline_bsm_error_association,0.6,86,8640,0.252 ± 0.030,0.362 ± 0.095,0.190 ± 0.059,-0.248 ± 0.066,0.659 ± 0.042,BSM0 / low coverage / density risk are associated with higher file-level wrong rate under baseline small-file sampling.
+orthogonal_interaction,all,,5,,,,,0.790 ± 0.056,Controls plus BSM improve wrong-file prediction relative to controls alone; BSM carries non-redundant risk information.

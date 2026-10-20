@@ -1,0 +1,9 @@
+﻿raw_id_col,source_id_col,match_rate
+file_key,file_name,1.0
+file_key,relative_path,1.0
+file_name,file_name,1.0
+file_name,relative_path,1.0
+relative_path,file_name,1.0
+relative_path,relative_path,1.0
+source_path,file_name,0.0
+source_path,relative_path,0.0

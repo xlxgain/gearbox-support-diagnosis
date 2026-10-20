@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "feature_csv_sha256": "0cbaa5475a097a4b1a1339af551669df6a5b67d83165347855f0bb0051f3e108",
+  "split_csv_sha256": "ccd177b637b4093abbb539eb8bedca9b2160132c7540292e4b603085c7ce373b",
+  "n_feature_cols": 63,
+  "n_train_pool_files": 144,
+  "n_val_files": 48,
+  "fractions": [
+    0.2
+  ],
+  "selectors": [
+    "cbi_lucf_v1",
+    "label_uniform_random"
+  ],
+  "classifiers": [
+    "LightGBM"
+  ],
+  "repeats": 1,
+  "seed_base": 20260514,
+  "parallel_jobs": 1,
+  "inner_n_jobs": 1,
+  "backend": "loky",
+  "n_tasks": 2,
+  "n_metric_runs": 2,
+  "n_test_rows_used": 0,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "scope": "One restricted real-data smoke; never a substitute for historical FULL",
+  "return_code": 0,
+  "run_output": "runs/mcc5-real-smoke-01",
+  "original_outputs_modified": false,
+  "matched_historical_run_rows": 2,
+  "max_metric_difference_from_historical_same_seed": 0.0,
+  "comparison_status": "PASS"
+}

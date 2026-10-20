@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "step": "V7_02E_bsm_measurement_writing_lock_pack",
+  "script_version": "fixed_orthogonal_cv_filename_alias",
+  "created_at": "2026-05-17 20:36:34",
+  "project_root": "${ORIGINAL_ROOT}",
+  "dataset": "MCC5",
+  "run_namespace": "kcte_rra_v7",
+  "source_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02D_mcc5_bsm_evidence_pack",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack",
+  "paper_position": "BSM measurement layer; not a classifier and not causal proof by itself.",
+  "paper_verdict": "LOCKED_FOR_WRITING",
+  "n_missing_key_files": 0,
+  "n_optional_missing_files": 0,
+  "n_claim_lock_rows": 10,
+  "n_fatal_claim_rows": 0,
+  "source_manifest_status": "PASS",
+  "orthogonal_table_source_file": "06_table_orthogonal_cv_summary.csv",
+  "allowed_summary": [
+    "BSM quantifies file-level support fracture.",
+    "BSM0 and lowcov files have higher wrong-rate under baseline small-file sampling.",
+    "Density-risk ranks file-level wrong risk above chance.",
+    "Negative controls show BSM is not merely random grouping or simple class imbalance."
+  ],
+  "forbidden_summary": [
+    "No causal proof claim.",
+    "No classifier/training-method claim.",
+    "No claim that BSM explains all errors.",
+    "No universal full label-speed-load dominance claim."
+  ],
+  "outputs": {
+    "master_index": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\00_bsm_evidence_master_index.csv",
+    "main_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\01_bsm_measurement_main_summary_table.csv",
+    "support_gradient": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\02_bsm_support_bucket_gradient_table.csv",
+    "negative_controls": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\03_bsm_negative_control_table.csv",
+    "claim_lock": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\04_bsm_claim_lock.csv",
+    "allowed_forbidden": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\05_bsm_allowed_forbidden_claims.csv",
+    "registry": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\06_bsm_table_figure_registry.csv",
+    "anchors": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\07_bsm_discussion_evidence_anchors.csv",
+    "paragraphs": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\08_bsm_writing_paragraphs.md",
+    "source_brief": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\09_bsm_measurement_source_brief.md",
+    "manifest": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02E_bsm_measurement_writing_lock_pack\\10_bsm_measurement_writing_lock_manifest.json"
+  },
+  "next_step_if_pass": "Refresh V7_99A and update final registry; then create CBI / Failure Anatomy / External support writing locks."
+}

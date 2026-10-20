@@ -1,0 +1,14 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_05C_fix_paderborn_claim_gate_wording",
+  "created_at_utc": "2026-05-17T06:05:37+00:00",
+  "status": "PASS",
+  "audit_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05C_paderborn_saturation_boundary_audit",
+  "operation": "wording refinement only; no metric recomputation",
+  "original_claim_gate_sha256": "f4e1c0601280f2299a088868d2ee341cdcdfba41e595a89514b08047583fca61",
+  "refined_claim_gate_sha256": "ee96902d598a4436b855eaaa96e26967f9b6a0341fa031a188c773df731d52e1",
+  "status_counts": {
+    "PASS": 5,
+    "PASS_WITH_REFINED_INTERPRETATION": 1
+  }
+}

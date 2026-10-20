@@ -1,0 +1,13 @@
+﻿metric,value
+n_rows,79485.0
+expected_n_windows,79485.0
+n_features,63.0
+n_nan,0.0
+n_inf,0.0
+n_records,2559.0
+n_label_main,4.0
+n_conditions,4.0
+n_concept_main_condition,16.0
+per_record_windows_min,30.0
+per_record_windows_median,31.0
+per_record_windows_max,36.0

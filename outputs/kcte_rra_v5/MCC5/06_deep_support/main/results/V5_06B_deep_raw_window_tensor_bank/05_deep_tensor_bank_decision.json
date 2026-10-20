@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "main_status": "DEEP_RAW_WINDOW_TENSOR_BANK_READY",
+  "project": "kcte_rra_v5",
+  "dataset": "MCC5",
+  "step": "V5_06B_deep_raw_window_tensor_bank",
+  "created_at": "2026-05-10 18:41:07",
+  "tensor_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\07_deep_tensors\\V5_06B_deep_raw_window_tensor_bank\\X_raw_windows_float32.npy",
+  "y_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\07_deep_tensors\\V5_06B_deep_raw_window_tensor_bank\\y_label_id_int64.npy",
+  "index_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\07_deep_tensors\\V5_06B_deep_raw_window_tensor_bank\\tensor_bank_index.csv",
+  "shape": [
+    9024,
+    3,
+    8192
+  ],
+  "n_files": 192,
+  "n_test_files_in_bank": 0,
+  "n_test_rows_used_for_selection": 0,
+  "n_test_predictions_used_for_selection": 0,
+  "n_test_correctness_used_for_selection": 0,
+  "issues": [
+    "dropped_window_index_metadata_conflicts=fixed_split;label_8class;speed_condition;load_condition;condition_type;severity"
+  ],
+  "file_issues_count": 0,
+  "fatal_issues": []
+}

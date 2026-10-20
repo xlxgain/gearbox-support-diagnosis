@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-11 16:21:15",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09E_Paderborn_C63_native_time_WPT_feature_extraction",
+  "feature_contract_id": "paderborn_C63_native_time_wpt_w8192_s8192_v1",
+  "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\04_features\\paderborn_C63_native_time_wpt_w8192_s8192.csv",
+  "feature_names_json": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\05_feature_sets\\F_paderborn_C63_native_feature_names.json",
+  "n_features": 63,
+  "n_rows": 79485,
+  "n_failed_record_tasks": 0,
+  "channels": [
+    {
+      "channel_name": "phase_current_1",
+      "mat_path": "Y[1].Data",
+      "role": "high_frequency_current"
+    },
+    {
+      "channel_name": "phase_current_2",
+      "mat_path": "Y[2].Data",
+      "role": "high_frequency_current"
+    },
+    {
+      "channel_name": "vibration_1",
+      "mat_path": "Y[6].Data",
+      "role": "high_frequency_vibration"
+    }
+  ],
+  "window_size": 8192,
+  "step_size": 8192,
+  "source_metadata_signal_ok": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\01_metadata\\paderborn_metadata_contract_filtered_signal_ok.csv",
+  "source_window_index_signal_ok": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\03_windows\\paderborn_window_index_paderborn_hf3_C63_native_w8192_s8192_SIGNAL_OK.csv",
+  "source_signal_window_lock_signal_ok": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_signal_window_contract_lock_SIGNAL_OK.json",
+  "source_bad_record_exception_lock": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_bad_record_exception_lock.json",
+  "ready_for_09F_feature_contract_audit": true,
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "split_created": false,
+  "issues": [],
+  "warnings": [],
+  "input_hashes": {
+    "metadata_signal_ok": "b6f33e5f46d7d023db412e560f5b41da8a375462efab21d9b3c640e8193d9252",
+    "window_index_signal_ok": "10b50d2f916e13449f292a74273f4416aebd40db14b69d87262d5be151f64177",
+    "signal_window_lock_signal_ok": "93487ff60f2a6978d13f60414969a7d2d79f2c8f8ab8d62d84fcbd823fd8b361",
+    "bad_record_exception_lock": "f5b15bed019ef5401fb49db9adb87f0e209def388d59f388fcd9108c43267028"
+  },
+  "data_output_hashes": {
+    "feature_csv": "f80562fe8ee14a10b03727df94e2f0ffb6acf906b8e6000b1864533f09e3d31f",
+    "feature_names_json": "a79c2df557ae5d490360c7bae60e260f53492c74135f1ae3982b2ab1309ade74",
+    "feature_lock_json": "2e6e028b7502559326577a47720125460fb1aeda7c4a8d1336a7f25169f5cb0f"
+  },
+  "result_outputs": {
+    "record_extraction_audit": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09E_Paderborn_C63_native_time_WPT_feature_extraction\\01_record_feature_extraction_audit.csv",
+    "feature_extraction_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09E_Paderborn_C63_native_time_WPT_feature_extraction\\01_feature_extraction_summary.csv",
+    "feature_label_condition_counts": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09E_Paderborn_C63_native_time_WPT_feature_extraction\\02_feature_label_condition_counts.csv",
+    "decision": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09E_Paderborn_C63_native_time_WPT_feature_extraction\\02_feature_contract_decision.json"
+  }
+}

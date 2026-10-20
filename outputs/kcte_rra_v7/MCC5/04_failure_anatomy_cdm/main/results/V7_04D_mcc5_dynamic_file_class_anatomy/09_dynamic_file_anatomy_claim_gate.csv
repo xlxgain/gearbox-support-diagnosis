@@ -1,0 +1,6 @@
+﻿claim,status,evidence,caveat
+Dynamic file classes are available for label-uniform to CBI,PASS,rescue-like rows=37; regressed-like rows=16,"Rows are classifier-budget-file class records, not unique physical files."
+Rescue-like files are more associated with blind/thin left support than stable-correct files,PARTIAL,blind/thin rate rescue-like=1.000; stable-correct=1.000,"This supports risk-aligned rescue enrichment, not deterministic repair."
+Persistent wrong files include covered-support residuals,REVIEW,persistent covered_ge3 rate=0.041; blind/thin rate=1.000,Covered persistent residuals motivate 04E feature-space support-gap audit.
+Regressed-like cases are explicitly monitored and limited,PASS,mean regressed-like rate=0.0370,"Even if limited, regressions should be reported separately."
+Classifier-consensus anatomy is available,PASS,files with ≥2/3 rescue-like classifier consensus=7; persistent-like consensus=24,Consensus file counts aggregate over budgets; use detailed table for per-budget statements.

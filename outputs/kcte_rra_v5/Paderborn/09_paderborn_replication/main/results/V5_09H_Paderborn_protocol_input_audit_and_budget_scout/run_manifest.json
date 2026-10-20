@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-11 16:33:16",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09H_Paderborn_protocol_input_audit_and_budget_scout",
+  "protocol_input_policy": {
+    "selection_pool": "train_pool",
+    "eval_target": "val",
+    "test_holdout": "unused_in_selector_or_budget_scout",
+    "label_column": "label_main",
+    "condition_column": "condition_id",
+    "concept_column": "concept_main_condition",
+    "feature_set": "paderborn_C63_native",
+    "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\04_features\\paderborn_C63_native_time_wpt_w8192_s8192.csv",
+    "feature_names_json": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\05_feature_sets\\F_paderborn_C63_native_feature_names.json",
+    "record_split_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\02_splits\\paderborn_fixed_split_assignments.csv",
+    "window_split_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\02_splits\\paderborn_window_split_assignments.csv"
+  },
+  "candidate_fractions": [
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.4
+  ],
+  "candidate_budgets": [
+    40,
+    80,
+    160,
+    320,
+    640
+  ],
+  "budget_scout_repeats": 100,
+  "budget_recommendation": {
+    "recommended_budget": 80,
+    "recommended_fraction": 0.05,
+    "random_bsm0_file_rate_mean": 0.06583333333333333,
+    "reason": "Largest candidate budget with random BSM0 in [0.05, 0.30], balancing coverage-fracture visibility and classifier stability."
+  },
+  "ready_for_09I_paderborn_protocol_ladder": true,
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "model_tuning_run": false,
+  "test_used_for_selection": false,
+  "issues": [],
+  "warnings": [],
+  "input_hashes": {
+    "feature_csv": "f80562fe8ee14a10b03727df94e2f0ffb6acf906b8e6000b1864533f09e3d31f",
+    "feature_names_json": "a79c2df557ae5d490360c7bae60e260f53492c74135f1ae3982b2ab1309ade74",
+    "feature_audit_lock": "aa083726615a40b57bdd9a60d3588b9b4d13c5086d8911a679a617fe35077366",
+    "record_split_csv": "fce5df11fdd56363826b93fcc6f285c7f9c938af4c6e75c72250c6df2e6961d8",
+    "window_split_csv": "3d4ac643b5eab865c4bc787ef0cd68de1f019495b383ea0ebca71d48fef0667f",
+    "split_lock": "aac375c884af7f8057fc7ec7e137afc561de1fc47b0cae73783ff4d50f0a2dc0"
+  },
+  "output_hashes": {
+    "protocol_input_contract_lock": "1faa60734d756ee5248919be9828f1a92447708ba02bd08310a9c0da5be51140"
+  }
+}

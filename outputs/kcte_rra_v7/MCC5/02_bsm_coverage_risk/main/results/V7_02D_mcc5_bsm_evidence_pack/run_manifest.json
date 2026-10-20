@@ -1,0 +1,33 @@
+{
+  "project": "kcte_rra_v7",
+  "dataset": "MCC5",
+  "step": "V7_02D_mcc5_bsm_evidence_pack",
+  "created_at_utc": "2026-05-17T03:26:31+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "source_02a_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02A_mcc5_bsm_error_association_from_03B",
+  "source_02b_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02B_mcc5_bsm_negative_controls_from_03B",
+  "source_02c_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02C_mcc5_bsm_orthogonal_interaction_from_02A",
+  "source_hashes": {
+    "02A_association": "0dceb9bf6f3eba8d0e094f3982aa00ccaa0c61560cd0dc783d2362f392d79786",
+    "02A_bucket": "cb886bc2b9e053fac0748be46cc3d7dd9a7508b3abe974798c4308ba521a5a73",
+    "02B_ranking": "5063b60bef8fe5535681c5b080da7ecc0d609c8c4f61dad88d22c1beedfd09a0",
+    "02B_delta": "8ac6a9be096ce94a1d1a2025f421ae1f8bbd44a8b2944acc39523e957d94fc61",
+    "02C_cv_summary": "47a36fb342a0d922210f3b05fe474fd4e16c3b805cf431eb5fa43c7b6618e7d5"
+  },
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\02_bsm_coverage_risk\\main\\results\\V7_02D_mcc5_bsm_evidence_pack",
+  "n_table_a_rows": 3,
+  "n_bucket_rows": 12,
+  "n_negative_control_rows": 6,
+  "n_cv_rows": 6,
+  "claim_gate_status_counts": {
+    "PASS": 5,
+    "PASS_WITH_REFINEMENT": 1
+  },
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "claim_role": "paper-ready BSM evidence pack"
+}

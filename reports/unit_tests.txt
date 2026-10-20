@@ -1,0 +1,24 @@
+test_compact_evidence_identity (test_evidence.EvidenceTests.test_compact_evidence_identity) ... ok
+test_r20_is_full_and_twenty_repeats (test_evidence.EvidenceTests.test_r20_is_full_and_twenty_repeats) ... ok
+test_label_inconsistency_rejected (test_numerics.FileEvaluationTests.test_label_inconsistency_rejected) ... ok
+test_probability_mean_uses_file_unit (test_numerics.FileEvaluationTests.test_probability_mean_uses_file_unit) ... ok
+test_budget_quotas_and_determinism (test_numerics.SelectionTests.test_budget_quotas_and_determinism) ... ok
+test_cbi_covers_six_reachable_concepts (test_numerics.SelectionTests.test_cbi_covers_six_reachable_concepts) ... ok
+test_impossible_budget_rejected (test_numerics.SelectionTests.test_impossible_budget_rejected) ... ok
+test_oracle_source_and_basename_rejected (test_numerics.SelectionTests.test_oracle_source_and_basename_rejected) ... ok
+test_val_test_and_missing_split_rejected (test_numerics.SelectionTests.test_val_test_and_missing_split_rejected) ... ok
+test_counts_are_independent_files_not_windows (test_numerics.SupportTests.test_counts_are_independent_files_not_windows) ... ok
+test_selected_reference_not_full_pool (test_numerics.SupportTests.test_selected_reference_not_full_pool) ... ok
+test_full_selector_override_is_rejected_before_input_read (test_runtime.RuntimeTests.test_full_selector_override_is_rejected_before_input_read) ... ok
+test_no_default_training_without_inputs (test_runtime.RuntimeTests.test_no_default_training_without_inputs) ... ok
+test_output_escape_and_reuse_rejected (test_runtime.RuntimeTests.test_output_escape_and_reuse_rejected) ... ok
+test_path_transform_leaves_numeric_algorithm_untouched (test_runtime.RuntimeTests.test_path_transform_leaves_numeric_algorithm_untouched) ... ok
+test_symlink_run_root_rejected_before_creation (test_runtime.RuntimeTests.test_symlink_run_root_rejected_before_creation) ... ok
+test_windows_and_posix_paths (test_runtime.RuntimeTests.test_windows_and_posix_paths) ... ok
+test_aalto_contract_remains_original (test_splits.SplitTests.test_aalto_contract_remains_original) ... ok
+test_file_splits_disjoint_and_counts (test_splits.SplitTests.test_file_splits_disjoint_and_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.632s
+
+OK

@@ -1,0 +1,28 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_04D2_mcc5_thin_support_refinement_audit",
+  "created_at_utc": "2026-05-17T07:21:39+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "dir_04d1": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04D1_mcc5_right_support_residual_audit",
+  "route_path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04D1_mcc5_right_support_residual_audit\\01_transition_left_right_support_bank.csv",
+  "route_sha256": "81f2ca48dd7a478e016b5c4bd35844f15eb0cb4e2525ccca74ac75e38753824e",
+  "dyn_route_path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04D1_mcc5_right_support_residual_audit\\07_dynamic_class_right_support_bank.csv",
+  "dyn_route_sha256": "825e36c62adec755583350f817336134e781d11c4577e458cf28e99925df2af8",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04D2_mcc5_thin_support_refinement_audit",
+  "file_col": "file_name",
+  "n_focus_rows": 8640,
+  "n_state_summary_rows": 36,
+  "n_step_distribution_rows": 245,
+  "n_comparison_rows": 9,
+  "n_concept_rows": 1145,
+  "claim_status_counts": {
+    "PASS": 5
+  },
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "input_policy": "Reads only current V7_04D1 MCC5 outputs; no V5/V6 result outputs."
+}

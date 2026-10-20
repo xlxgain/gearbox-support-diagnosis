@@ -1,0 +1,35 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_05B_external_framework_evaluation_pack",
+  "created_at_utc": "2026-05-17T05:23:28+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "source_05a_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05A_external_crossplatform_cbi_2budget_3clf",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\results\\V7_05B_external_framework_evaluation_pack",
+  "datasets": [
+    "Aalto",
+    "Paderborn"
+  ],
+  "source_hashes": {
+    "Aalto_window_prediction_bank": "85812af434a2cbed0f309382212d2161b4b1e821cdc2e533683ed2ed7b753b15",
+    "Aalto_metric_by_run_with_bsm": "62598c678b95d9f7ba5064927c102438967ceca1900ad7f33d1190fcc0882b13",
+    "Paderborn_window_prediction_bank": "818ca32d43bea5f39d71e05199f584f2eebbb4f3c138399d17f013d545261fdb",
+    "Paderborn_metric_by_run_with_bsm": "e71078de5a3e80faf5f1ac219d33af40e14f811f218ea425c9b330ee73376307"
+  },
+  "n_window_run_rows": 720,
+  "n_file_run_rows": 720,
+  "n_stage_rows": 108,
+  "n_delta_rows": 24,
+  "claim_gate_status_counts": {
+    "PASS": 7,
+    "PARTIAL": 2,
+    "DIRECTIONAL": 2,
+    "REVIEW": 1
+  },
+  "role": "external framework-level evaluation pack: window/file/small-sample/repaired scoring",
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false
+}

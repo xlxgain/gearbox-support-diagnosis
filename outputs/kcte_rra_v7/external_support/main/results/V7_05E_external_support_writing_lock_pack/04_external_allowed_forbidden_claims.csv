@@ -1,0 +1,13 @@
+﻿claim_type,claim,recommended_location
+allowed,"External datasets are used for regime-aware support, not pooled benchmarking.",Results / Robustness
+allowed,Aalto is an external class/health-prior or coverage-repair stress case.,Robustness
+allowed,Paderborn is a coverage-saturation / domain-boundary negative-control case.,Robustness
+allowed,Use 40% budget as cleaner external anchor; 20% can be reported as extreme compression.,Supplement / caveat
+allowed,Paderborn flat CBI response is evidence of specificity when BSM risk is already near saturated.,Discussion
+allowed,External support should be presented as trend-level support across dataset-native concept mappings.,Results
+forbidden,Do not flatten Aalto and Paderborn into a single average external accuracy table.,Boundary
+forbidden,Do not claim universal cross-platform generalization.,Boundary
+forbidden,Do not call Paderborn a CBI failure case.,Boundary
+forbidden,Do not claim Aalto alone proves external universality.,Boundary
+forbidden,Do not use old failed AF2/Aalto or old V6 outputs as current evidence.,Boundary
+forbidden,Do not compare external results as a SOTA benchmark without dataset-native contract context.,Boundary

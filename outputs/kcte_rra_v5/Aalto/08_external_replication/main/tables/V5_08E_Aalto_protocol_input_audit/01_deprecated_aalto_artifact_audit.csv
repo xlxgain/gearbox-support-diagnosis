@@ -1,0 +1,7 @@
+﻿path,exists,kind,blocking,reason
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\04_features\main_acc_top3_time_wpt,False,missing,False,deprecated Aalto artifact must not remain as possible protocol input
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\05_feature_sets\main_acc_top3_time_wpt,False,missing,False,deprecated Aalto artifact must not remain as possible protocol input
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\06_locks\aalto_trainval_feature_set_lock.json,False,missing,False,deprecated Aalto artifact must not remain as possible protocol input
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\06_locks\aalto_feature_set_policy_lock.json,False,missing,False,deprecated Aalto artifact must not remain as possible protocol input
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\06_locks\aalto_sensor_whitelist_lock.json,False,missing,False,deprecated Aalto artifact must not remain as possible protocol input
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\06_locks\aalto_window_contract_lock.json,False,missing,False,deprecated Aalto artifact must not remain as possible protocol input

@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "git_eligible_files": 1043,
+  "git_eligible_bytes": 61168959,
+  "largest_files": [
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/06_robustness_external_support/main/results/V7_06J_mcc5_thin_support_utilization_audit_R20_FULL/05_paired_thin_support_response_long.csv",
+      "bytes": 1926744
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/04_failure_anatomy_cdm/main/results/V7_04E_mcc5_limited_feature_residual_thickness_boundary_audit/02_selector_feature_gap_bank.csv",
+      "bytes": 1859794
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/06_robustness_external_support/main/results/V7_06J_mcc5_thin_support_utilization_audit_R20_FULL/02_deep_file_probabilities_by_run.csv",
+      "bytes": 1819221
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/01_protocol_ladder/main/results/V7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi/04_file_predictions.csv",
+      "bytes": 1778658
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/03_coverage_aware_cbi/main/results/V7_03A_mcc5_cbi_lucf_3clf_3budget/filelevel_eval/05_filelevel_eval_wrong_files.csv",
+      "bytes": 1492912
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/01_protocol_ladder/main/results/V7_01C_protocol_ladder_r3_r4_smallfile_random_vs_cbi/01_selected_files_by_run.csv",
+      "bytes": 1346916
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/02_bsm_coverage_risk/main/results/V7_02C_mcc5_bsm_orthogonal_interaction_from_02A/01_stratified_support_gradient.csv",
+      "bytes": 1320621
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/03_coverage_aware_cbi/main/results/V7_03A_mcc5_cbi_lucf_3clf_3budget/01_cbi_lucf_selected_assignments.csv",
+      "bytes": 1293867
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/04_failure_anatomy_cdm/main/results/V7_04E_mcc5_limited_feature_residual_thickness_boundary_audit/03_left_right_feature_gap_wide.csv",
+      "bytes": 1218830
+    },
+    {
+      "path": "outputs/kcte_rra_v7/MCC5/02_bsm_coverage_risk/main/results/V7_02A_mcc5_bsm_error_association_from_03B/05_bsm_error_stratified_interaction.csv",
+      "bytes": 1162794
+    }
+  ],
+  "findings": [],
+  "syntax_errors": [],
+  "source_mapping_mismatches": [],
+  "git_remotes": [],
+  "not_asserted": [
+    "Dataset redistribution approval",
+    "License grant",
+    "Final manuscript numbering",
+    "Complete training reproducibility",
+    "Unexecuted hosted CI status"
+  ]
+}

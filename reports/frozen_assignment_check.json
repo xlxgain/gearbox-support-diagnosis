@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "dataset": "MCC5",
+      "assignment_columns_unchanged": [
+        "file_id",
+        "file_name",
+        "relative_path",
+        "label_8class",
+        "speed_condition",
+        "load_condition",
+        "fixed_split"
+      ],
+      "rows": 240,
+      "status": "PASS"
+    },
+    {
+      "dataset": "Aalto",
+      "assignment_columns_unchanged": [
+        "file_id",
+        "file_name",
+        "relative_path",
+        "label_detail",
+        "condition_id",
+        "fixed_split"
+      ],
+      "rows": 425,
+      "status": "PASS"
+    },
+    {
+      "dataset": "Paderborn",
+      "assignment_columns_unchanged": [
+        "record_id",
+        "file_id",
+        "relative_path",
+        "file_name",
+        "bearing_code",
+        "label_family4",
+        "condition_id",
+        "effective_split"
+      ],
+      "rows": 2559,
+      "status": "PASS"
+    }
+  ],
+  "absolute_path_fields_redacted": true
+}

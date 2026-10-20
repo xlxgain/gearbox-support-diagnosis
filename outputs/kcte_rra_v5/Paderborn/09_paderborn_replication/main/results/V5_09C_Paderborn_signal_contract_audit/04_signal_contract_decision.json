@@ -1,0 +1,26 @@
+{
+  "status": "PASS_WITH_REVIEW",
+  "created_at": "2026-05-11 15:57:25",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09C_Paderborn_signal_contract_audit",
+  "n_metadata_records": 2560,
+  "n_sampled_records": 160,
+  "n_signal_candidate_rows": 1280,
+  "n_failed_sample_files": 0,
+  "recommended_signal_paths": [
+    "N15_M07_F04_KI16_1.X[1].Data",
+    "N15_M07_F04_KI16_1.Y[1].Data",
+    "N15_M07_F04_KI16_1.Y[2].Data"
+  ],
+  "recommendation_reason": "No named vibration/current path was detected; top stable numeric signal paths were selected for review.",
+  "ready_for_09D_window_feature_contract": true,
+  "issues": [],
+  "warnings": [],
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "source_metadata_contract": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\01_metadata\\paderborn_metadata_contract.csv",
+  "source_label_condition_lock": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_label_condition_contract_lock.json"
+}

@@ -1,0 +1,12 @@
+﻿metric,value
+n_csv_files,425
+n_readable_csv,425
+n_unreadable_csv,0
+n_label_binary_parse,2
+n_label_detail_parse,5
+n_severity_parse,3
+n_speed_parse,6
+n_load_parse,3
+n_condition_parse,18
+n_concept_binary_parse,36
+n_concept_detail_parse,90

@@ -1,0 +1,61 @@
+{
+  "project": "kcte_rra_v7",
+  "dataset": "MCC5",
+  "step": "V7_03B_mcc5_samebudget_selector_3clf_3budget",
+  "created_at_utc": "2026-05-17T02:13:42+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\05_feature_sets\\main_gearbox_xyz\\C63_no_constant_time.csv",
+  "feature_csv_sha256": "0cbaa5475a097a4b1a1339af551669df6a5b67d83165347855f0bb0051f3e108",
+  "split_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\02_splits\\fixed_split_assignments.csv",
+  "split_csv_sha256": "ccd177b637b4093abbb539eb8bedca9b2160132c7540292e4b603085c7ce373b",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03B_mcc5_samebudget_selector_3clf_3budget",
+  "file_col_raw": "file_name",
+  "label_col": "label_8class",
+  "split_col_raw": "effective_split",
+  "feature_set_name": "C63_no_constant_time",
+  "n_feature_cols": 63,
+  "n_train_pool_files": 144,
+  "n_val_files": 48,
+  "fractions": [
+    0.2
+  ],
+  "selectors": [
+    "random_budget",
+    "label_uniform_random"
+  ],
+  "classifiers": [
+    "LightGBM"
+  ],
+  "repeats": 1,
+  "seed_base": 20260514,
+  "n_jobs": 16,
+  "n_prediction_rows": 4512,
+  "n_metric_runs": 2,
+  "n_paper_summary_rows": 2,
+  "four_scores": [
+    "file_acc",
+    "file_macro_f1",
+    "file_balanced_acc",
+    "file_gmean"
+  ],
+  "bsm_metrics_reported": [
+    "bsm0_rate",
+    "support0_reachable_rate",
+    "support1_rate",
+    "support2_rate",
+    "support_ge3_rate",
+    "lowcov_le1_rate",
+    "lowcov_le2_rate",
+    "mean_support_count",
+    "density_risk_a1p0",
+    "label_count_range"
+  ],
+  "same_budget_control": true,
+  "n_test_rows_used": 0,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "uses_old_outputs_or_experiments": false,
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0"
+}

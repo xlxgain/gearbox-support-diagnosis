@@ -1,0 +1,47 @@
+﻿source_module,claim,status,detail,paper_use
+06A,tensor_contract_clean,PASS,tensor shape and metadata row contract,protocol gate / run cleanliness
+06A,split_integrity_clean,PASS,file-level split disjoint,protocol gate / run cleanliness
+06A,no_v6_imports,PASS,selector=src.kcte_rra_v7.common.v5_common_cbi_selectors; bsm=src.kcte_rra_v7.common.bsm_metrics,protocol gate / run cleanliness
+06A,selected_files_equal_training_files,PASS,CNN train_loader filtered exactly to selected_files,protocol gate / run cleanliness
+06A,file_level_metrics_present,PASS,formal file-level metrics must be non-empty and non-NaN,protocol gate / run cleanliness
+06A,no_test_rows_used,PASS,test rows are not used in training/eval loop,protocol gate / run cleanliness
+06A,bsm_computed_on_selected_subset,PASS,"BSM reference is current selected_files, not full train_pool",protocol gate / run cleanliness
+06A,common_bsm_used,PASS,public BSM function used,protocol gate / run cleanliness
+06A,raw_signal_coverage_risk_pattern_visible,PARTIAL,CBI risk not uniformly lower than available baselines,protocol gate / run cleanliness
+06A,not_architecture_benchmark,PASS,"script labels CNN/ResNet as raw-signal stress test, not SOTA/model contribution",protocol gate / run cleanliness
+06B,deep_protocol_clean,PASS,no FAIL in inherited 06A claim gate,deep stress anatomy claim refinement
+06B,deep_run_complete,PASS,rows=120; expected=120; arch=2; protocols=3; repeats=20,deep stress anatomy claim refinement
+06B,bsm_source_level,PASS,run_level_bsm,deep stress anatomy claim refinement
+06B,blind_spot_repair_under_cbi,PASS,cbi_bsm0_max=0.0; baseline_bsm0_min=0.1552083333333333,deep stress anatomy claim refinement
+06B,density_risk_reduction_under_cbi,PASS,cbi_density_max=0.3136191376533154; baseline_density_min=0.3864837082071416,deep stress anatomy claim refinement
+06B,breadth_density_tradeoff_observed,PASS,CBI can reduce BSM0/density while increasing lowcov or reducing support>=3,deep stress anatomy claim refinement
+06B,average_reliability_improves_under_cbi,PASS,CBI paired deltas should improve macro-F1 and reduce wrong files against baselines,deep stress anatomy claim refinement
+06B,zero_recall_tail_floor_visible,OBSERVED,"G-mean/min-recall tail floor should be interpreted as deep small-file failure mode, not as a CBI leakage issue",deep stress anatomy claim refinement
+06B,paper_verdict,PARTIAL_POSITIVE_STRESS_TEST,Use as raw-signal CNN stress-test anatomy; do not write as neural benchmark or universal robustness proof,deep stress anatomy claim refinement
+06C,06C_inputs_clean,PASS,No inherited 06A hard FAIL,discussion claim boundary
+06C,blind_spot_and_density_repair_visible,PASS,CBI vs baselines reduces BSM0 and density-risk,discussion claim boundary
+06C,breadth_density_tradeoff_visible,PASS,CBI breadth repair coexists with adverse thickness movement,discussion claim boundary
+06C,average_reliability_improves_under_cbi,PASS,macro-F1 and wrong-file deltas vs baselines,discussion claim boundary
+06C,zero_recall_tail_floor_visible,OBSERVED,label-level zero-recall map,discussion claim boundary
+06C,persistent_tail_floor_labels_identified,REVIEW,labels with zero_recall_rate >= 0.8,discussion claim boundary
+06C,architecture_capacity_average_gain_visible,PASS,ResNet vs CNN average metric comparison,discussion claim boundary
+06C,architecture_does_not_solve_tail_floor,PASS,ResNet rarely eliminates zero-recall when CNN has it,discussion claim boundary
+06C,paper_position,PASS,"Use as deep stress anatomy + Discussion evidence, not a new deep method.",discussion claim boundary
+06D,06C_inputs_clean,PASS,No inherited 06A hard FAIL,writing lock
+06D,blind_spot_and_density_repair_visible,PASS,CBI vs baselines reduces BSM0 and density-risk,writing lock
+06D,breadth_density_tradeoff_visible,PASS,CBI breadth repair coexists with adverse thickness movement,writing lock
+06D,average_reliability_improves_under_cbi,PASS,macro-F1 and wrong-file deltas vs baselines,writing lock
+06D,zero_recall_tail_floor_visible,OBSERVED,label-level zero-recall map,writing lock
+06D,persistent_tail_floor_labels_identified,REVIEW,labels with zero_recall_rate >= 0.8,writing lock
+06D,architecture_capacity_average_gain_visible,PASS,ResNet vs CNN average metric comparison,writing lock
+06D,architecture_does_not_solve_tail_floor,PASS,ResNet rarely eliminates zero-recall when CNN has it,writing lock
+06D,paper_position,PASS,"Use as deep stress anatomy + Discussion evidence, not a new deep method.",writing lock
+06D,deep_protocol_clean,PASS,no FAIL in inherited 06A claim gate,writing lock
+06D,deep_run_complete,PASS,rows=120; expected=120; arch=2; protocols=3; repeats=20,writing lock
+06D,bsm_source_level,PASS,run_level_bsm,writing lock
+06D,blind_spot_repair_under_cbi,PASS,cbi_bsm0_max=0.0; baseline_bsm0_min=0.1552083333333333,writing lock
+06D,density_risk_reduction_under_cbi,PASS,cbi_density_max=0.3136191376533154; baseline_density_min=0.3864837082071416,writing lock
+06D,breadth_density_tradeoff_observed,PASS,CBI can reduce BSM0/density while increasing lowcov or reducing support>=3,writing lock
+06D,average_reliability_improves_under_cbi,PASS,CBI paired deltas should improve macro-F1 and reduce wrong files against baselines,writing lock
+06D,zero_recall_tail_floor_visible,OBSERVED,"G-mean/min-recall tail floor should be interpreted as deep small-file failure mode, not as a CBI leakage issue",writing lock
+06D,paper_verdict,PARTIAL_POSITIVE_STRESS_TEST,Use as raw-signal CNN stress-test anatomy; do not write as neural benchmark or universal robustness proof,writing lock

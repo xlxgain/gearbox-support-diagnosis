@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "step": "V7_06D_R20_mcc5_deep_writing_lock_pack",
+  "created_at": "2026-05-20 22:52:40",
+  "project_root": "${ORIGINAL_ROOT}",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06D_R20_mcc5_deep_writing_lock_pack",
+  "source_dirs": {
+    "06A": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+    "06B": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06B_R20_mcc5_deep_bsm_anatomy_pack",
+    "06C": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit"
+  },
+  "input_shapes": {
+    "metrics": [
+      120,
+      41
+    ],
+    "summary": [
+      6,
+      37
+    ],
+    "claim_gate_06a": [
+      10,
+      4
+    ],
+    "tradeoff": [
+      4,
+      18
+    ],
+    "zero_run": [
+      120,
+      10
+    ],
+    "arch_interaction": [
+      3,
+      23
+    ],
+    "claim_refinement": [
+      9,
+      4
+    ],
+    "stress_map": [
+      48,
+      19
+    ],
+    "discussion_anchors": [
+      5,
+      6
+    ],
+    "claim_boundary": [
+      9,
+      3
+    ]
+  },
+  "paper_position": "Deep stress anatomy + Discussion evidence anchor; not a new deep method.",
+  "paper_verdict": "PARTIAL_POSITIVE_STRESS_TEST_LOCKED_FOR_WRITING",
+  "allowed_summary": [
+    "CBI removes complete blind spots and reduces density-risk under raw-signal neural models.",
+    "Average file-level metrics improve under CBI for TinyCNN and TinyResNet.",
+    "Fixed-budget breadth-density trade-off remains visible.",
+    "Zero-recall tail floors remain; G-mean/min-recall are not solved.",
+    "BSM-guided supervision is an outlook only, not validated in this paper."
+  ],
+  "forbidden_summary": [
+    "No new deep-learning method claim.",
+    "No SOTA neural benchmark claim.",
+    "No claim that CBI fully solves zero-recall or tail-class collapse.",
+    "No claim that BSM-guided GAN/PINN/group-DRO has been implemented or validated."
+  ]
+}

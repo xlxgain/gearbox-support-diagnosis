@@ -1,0 +1,72 @@
+{
+  "project": "kcte_rra_v7",
+  "dataset": "MCC5",
+  "step": "V7_03D_mcc5_partial_condition_baseline_patch",
+  "created_at_utc": "2026-05-17T03:54:58+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\05_feature_sets\\main_gearbox_xyz\\C63_no_constant_time.csv",
+  "feature_csv_sha256": "0cbaa5475a097a4b1a1339af551669df6a5b67d83165347855f0bb0051f3e108",
+  "split_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\02_splits\\fixed_split_assignments.csv",
+  "split_csv_sha256": "ccd177b637b4093abbb539eb8bedca9b2160132c7540292e4b603085c7ce373b",
+  "old_03b_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel",
+  "old_03b_metric_by_run": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel\\06_metric_by_run_with_bsm.csv",
+  "old_03b_metric_by_run_sha256": "54cfaaf4fc102c49622a2bbd6a980e7d968f85a0b7ca8d9e1c6ea4c23ce4e145",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03D_mcc5_partial_condition_baseline_patch",
+  "file_col_raw": "file_name",
+  "label_col": "label_8class",
+  "split_col_raw": "effective_split",
+  "feature_set_name": "C63_no_constant_time",
+  "n_feature_cols": 63,
+  "n_train_pool_files": 144,
+  "n_val_files": 48,
+  "patch_selectors": [
+    "label_speed_balanced_random",
+    "label_load_balanced_random"
+  ],
+  "expanded_baselines": [
+    "random_budget",
+    "label_uniform_random",
+    "condition_balanced_random",
+    "label_speed_balanced_random",
+    "label_load_balanced_random"
+  ],
+  "classifiers": [
+    "LightGBM",
+    "SVM_RBF",
+    "LogisticRegression"
+  ],
+  "fractions": [
+    0.2,
+    0.4,
+    0.6
+  ],
+  "budgets": {
+    "0.2": 29,
+    "0.4": 58,
+    "0.6": 86
+  },
+  "repeats": 20,
+  "seed_base": 20260514,
+  "parallel_jobs": 12,
+  "inner_n_jobs": 1,
+  "n_patch_tasks": 360,
+  "n_patch_prediction_rows": 812160,
+  "n_patch_metric_runs": 360,
+  "n_combined_metric_runs": 1080,
+  "n_combined_summary_rows": 54,
+  "claim_gate_status_counts": {
+    "PASS": 3,
+    "PARTIAL": 2
+  },
+  "same_budget_control": true,
+  "training_run": true,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "previous_03b_used_for_training": false,
+  "previous_03b_used_read_only_for_posthoc_combination": true,
+  "python": "3.13.13 (tags/v3.13.13:01104ce, Apr  7 2026, 19:25:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.22631-SP0"
+}

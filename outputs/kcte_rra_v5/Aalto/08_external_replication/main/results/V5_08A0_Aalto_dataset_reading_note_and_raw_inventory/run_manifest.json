@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "main_status": "AALTO_RESTART_RAW_INVENTORY_READY",
+  "created_at": "2026-05-10 21:31:01",
+  "project": "kcte_rra_v5",
+  "dataset": "Aalto",
+  "step": "V5_08A0_Aalto_dataset_reading_note_and_raw_inventory",
+  "raw_dir": "${ORIGINAL_ROOT}\\Aalto Gear Failure Dataset 3012Hz",
+  "n_csv_files": 425,
+  "n_readable_csv": 425,
+  "n_label_binary_parse": 2,
+  "n_label_detail_parse": 5,
+  "n_condition_parse": 18,
+  "n_concept_detail_parse": 90,
+  "n_candidate_signal_columns": 12,
+  "inventory_only": true,
+  "sensor_lock_created": false,
+  "window_contract_created": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "training_run": false,
+  "data_moved": false,
+  "n_test_rows_used": 0,
+  "issues": [],
+  "fatal_issues": [],
+  "args": {
+    "root": ".",
+    "raw_dir": "",
+    "n_jobs": 14,
+    "sample_rows": 256,
+    "hash_files": false,
+    "overwrite": true
+  },
+  "search_candidates": [
+    {
+      "path": "${ORIGINAL_ROOT}\\Aalto Gear Failure Dataset 3012Hz",
+      "score": 3,
+      "n_csv": 425
+    }
+  ],
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\results\\V5_08A0_Aalto_dataset_reading_note_and_raw_inventory",
+  "table_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\tables\\V5_08A0_Aalto_dataset_reading_note_and_raw_inventory",
+  "log_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\logs\\V5_08A0_Aalto_dataset_reading_note_and_raw_inventory"
+}

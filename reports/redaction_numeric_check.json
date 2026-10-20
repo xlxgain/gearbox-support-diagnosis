@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "csv_files_checked": 120,
+  "numeric_cells_checked": 27005,
+  "all_historical_python_byte_identical": true,
+  "method": "Compare numeric CSV cells against private phase-one snapshot; no numeric editing"
+}

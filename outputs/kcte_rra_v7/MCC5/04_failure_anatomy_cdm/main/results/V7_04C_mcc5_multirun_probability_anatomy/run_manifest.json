@@ -1,0 +1,30 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_04C_mcc5_multirun_probability_anatomy",
+  "created_at_utc": "2026-05-17T06:37:54+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "dir_04a": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank",
+  "dir_04b": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04B_mcc5_error_concentration_negative_controls",
+  "file_state_path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank\\05_file_state_bank_with_bsm.csv",
+  "file_state_sha256": "2df2d59bd8ae37e3fd56d81fe13c77e9cd7a4ddb87d9aef8d82f3384d343e013",
+  "transition_bank_path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank\\07_transition_bank_primary.csv",
+  "transition_bank_sha256": "66860461d2777c2bf6da85bc05824f3b7b97b6e355860ac6aa1ba12382a08b41",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04C_mcc5_multirun_probability_anatomy",
+  "file_col": "file_name",
+  "n_file_state_rows": 34560,
+  "n_file_probability_rows": 1728,
+  "n_selector_probability_wide_rows": 432,
+  "n_file_transition_probability_rows": 1296,
+  "n_dynamic_rows": 1296,
+  "n_event_regression_rows": 9,
+  "claim_status_counts": {
+    "PASS": 5
+  },
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "input_policy": "Reads only current V7_04A MCC5 outputs; no V5/V6 result outputs."
+}

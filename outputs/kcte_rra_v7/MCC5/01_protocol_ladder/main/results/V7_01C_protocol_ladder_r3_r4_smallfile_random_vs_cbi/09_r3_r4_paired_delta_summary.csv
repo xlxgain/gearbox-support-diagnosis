@@ -1,0 +1,3 @@
+﻿challenger_protocol,baseline_protocol,budget,fraction,n_pairs,delta_file_acc_mean,delta_file_acc_n_positive,delta_file_acc_n_negative,delta_file_macro_f1_mean,delta_file_macro_f1_n_positive,delta_file_macro_f1_n_negative,delta_file_balanced_acc_mean,delta_file_balanced_acc_n_positive,delta_file_balanced_acc_n_negative,delta_file_gmean_mean,delta_file_gmean_n_positive,delta_file_gmean_n_negative,delta_n_wrong_files_mean,delta_n_wrong_files_n_positive,delta_n_wrong_files_n_negative
+cbi_lucf_v1,label_uniform_random,58,0.4,20,0.054166666666666655,15,4,0.045441845897051,15,5,0.04999999999999998,15,5,0.04810888337649537,14,6,-2.6,4,15
+cbi_lucf_v1,random_budget,58,0.4,20,0.125,18,1,0.14803790781586834,17,3,0.17619047619047618,20,0,0.3161278962345744,19,1,-6.0,1,18

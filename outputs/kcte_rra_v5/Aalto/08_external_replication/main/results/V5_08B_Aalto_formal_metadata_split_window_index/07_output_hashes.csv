@@ -1,0 +1,7 @@
+﻿path,exists,size_bytes,sha256
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\00_raw_manifest\raw_manifest.csv,True,242566,7f29405bdb9f3bb2b34669b5654fc5ec0460e851918012d26f9e00ca4be32a75
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\01_metadata\metadata.csv,True,242566,7f29405bdb9f3bb2b34669b5654fc5ec0460e851918012d26f9e00ca4be32a75
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\02_splits\fixed_split_assignments.csv,True,79658,530522db71b57a5d5a4f9e7343aa5c97fc6a8271c4404c3669bfbe32d60d5fd3
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\03_window_index\window_index.csv,True,62755867,a5dfc24c4be01cd44477a5347939cf60875fb9b85822a765f5768bac0473907e
+${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\06_locks\aalto_formal_data_index_lock.json,True,1520,0971d6ade71f6f5010547f79da309c0369ac8698c5516054d85c4a7ad8585dbb
+${ORIGINAL_ROOT}\outputs\kcte_rra_v5\Aalto\08_external_replication\main\results\V5_08B_Aalto_formal_metadata_split_window_index\run_manifest.json,True,2010,0359c640fa44b0a64e930b9a5aacbac42bb5c22a505f23e1f2fb2121a2580cbb

@@ -1,0 +1,3 @@
+﻿role,path,exists,size_bytes,sha256,status,old_output_forbidden_hits,allowed_rawlocked_v5_data,note
+formal_rawlocked_C63_no_constant_time_feature_csv,${ORIGINAL_ROOT}\data\kcte_rra_v5\MCC5\05_feature_sets\main_gearbox_xyz\C63_no_constant_time.csv,True,21409092,0cbaa5475a097a4b1a1339af551669df6a5b67d83165347855f0bb0051f3e108,PASS,,True,Allowed raw-locked V5 data source; not old result output.
+formal_fixed_split_assignments_csv,${ORIGINAL_ROOT}\data\kcte_rra_v5\MCC5\02_splits\fixed_split_assignments.csv,True,118414,ccd177b637b4093abbb539eb8bedca9b2160132c7540292e4b603085c7ce373b,PASS,,True,Allowed raw-locked V5 data source; not old result output.

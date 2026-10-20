@@ -1,0 +1,6 @@
+﻿claim,status,evidence,caveat
+CBI changes multi-run file correctness probability over label-uniform,PASS,mean Δp_correct=0.0512; mean p_rescued=0.1606; mean p_regressed=0.1095,"This is a probability anatomy result, not a single-run rescued-file story."
+CBI rescue probability is enriched in blind/thin left-support regions,PASS,mean p_rescued blind/thin=0.1696; support_ge3=0.0630,"If PARTIAL at higher budgets, interpret as risk already repaired or residual becoming covered-but-hard."
+Left-selector density risk is associated with dynamic transition probabilities,PASS,mean Spearman density~p_rescued=0.0663; density~p_persistent_wrong=0.1649,Association can weaken after CBI repair or at larger budgets.
+Risk variables add label-controlled explanatory signal for stable rescue events,PASS,ΔAUC=0.2488; Δlogloss_improvement=0.1111; coef_density=-0.2375,This supports error-structure alignment; it is not a causal proof.
+Stable regressions are monitored as a safety counterweight,PASS,mean stable-regressed event rate=0.0023,Report regressions separately; do not hide trade-offs.

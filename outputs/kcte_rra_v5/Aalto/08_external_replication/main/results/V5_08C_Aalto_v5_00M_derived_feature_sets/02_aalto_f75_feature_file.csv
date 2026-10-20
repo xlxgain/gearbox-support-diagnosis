@@ -1,0 +1,2 @@
+﻿feature_family,feature_path,output_copy,n_features,sha256
+F75_Aalto_main_acc_top3_v5_00M_clean,${ORIGINAL_ROOT}\data\kcte_rra_v5\Aalto\04_features\main_acc_top3_v5_00M_time_wpt\F75_Aalto_main_acc_top3_v5_00M_clean.csv,${ORIGINAL_ROOT}\outputs\kcte_rra_v5\Aalto\08_external_replication\main\results\V5_08C_Aalto_v5_00M_derived_feature_sets\features\F75_Aalto_main_acc_top3_v5_00M_clean.csv,75,4c94dc1c0429652a0f89abbaa8308aca20e37bba067026dbb574ee75961f9b43

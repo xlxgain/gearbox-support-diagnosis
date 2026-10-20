@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "step": "V7_03E_coverage_aware_cbi_writing_lock_pack",
+  "created_at": "2026-05-17 20:40:58",
+  "project_root": "${ORIGINAL_ROOT}",
+  "dataset": "MCC5",
+  "run_namespace": "kcte_rra_v7",
+  "source_03c": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03C_mcc5_coverage_aware_cbi_evidence_pack",
+  "source_03d": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03D_mcc5_partial_condition_baseline_patch",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack",
+  "paper_position": "CBI as same-budget controlled intervention; not classifier/SOTA sampler.",
+  "paper_verdict": "LOCKED_FOR_WRITING",
+  "n_missing_key_files": 0,
+  "n_claim_lock_rows": 17,
+  "n_fail_claim_rows": 0,
+  "u_select_manifest_status": "",
+  "no_target_leak_audit_present": true,
+  "allowed_summary": [
+    "CBI is a same-budget controlled intervention.",
+    "CBI improves over label-uniform under the same budget.",
+    "CBI reduces BSM0 and density-risk.",
+    "Expanded partial-condition baselines support refined non-reducibility claims.",
+    "Formal selection does not use validation/test accuracy or target concept membership."
+  ],
+  "forbidden_summary": [
+    "No deployable optimal sampler claim.",
+    "No classifier/SOTA claim.",
+    "No target-aware oracle claim.",
+    "No universal superiority over every expanded baseline metric.",
+    "No claim that CBI explains all residual errors."
+  ],
+  "outputs": {
+    "master_index": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack\\00_cbi_evidence_master_index.csv",
+    "main_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack\\01_cbi_intervention_main_summary_table.csv",
+    "delta_table": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack\\02_cbi_delta_against_baselines_table.csv",
+    "claim_lock": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack\\03_cbi_claim_lock.csv",
+    "allowed_forbidden": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack\\04_cbi_allowed_forbidden_claims.csv",
+    "registry": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack\\05_cbi_table_figure_registry.csv",
+    "anchors": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack\\06_cbi_discussion_evidence_anchors.csv",
+    "paragraphs": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack\\07_cbi_writing_paragraphs.md",
+    "source_brief": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack\\08_cbi_intervention_source_brief.md",
+    "manifest": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03E_coverage_aware_cbi_writing_lock_pack\\09_cbi_intervention_writing_lock_manifest.json"
+  },
+  "next_step_if_pass": "Refresh V7_99A and update final registry; then create Failure Anatomy/CDM writing lock."
+}

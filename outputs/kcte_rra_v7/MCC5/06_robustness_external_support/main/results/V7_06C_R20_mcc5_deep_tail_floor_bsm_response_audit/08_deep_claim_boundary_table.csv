@@ -1,0 +1,10 @@
+﻿claim,status,detail
+06C_inputs_clean,PASS,No inherited 06A hard FAIL
+blind_spot_and_density_repair_visible,PASS,CBI vs baselines reduces BSM0 and density-risk
+breadth_density_tradeoff_visible,PASS,CBI breadth repair coexists with adverse thickness movement
+average_reliability_improves_under_cbi,PASS,macro-F1 and wrong-file deltas vs baselines
+zero_recall_tail_floor_visible,OBSERVED,label-level zero-recall map
+persistent_tail_floor_labels_identified,REVIEW,labels with zero_recall_rate >= 0.8
+architecture_capacity_average_gain_visible,PASS,ResNet vs CNN average metric comparison
+architecture_does_not_solve_tail_floor,PASS,ResNet rarely eliminates zero-recall when CNN has it
+paper_position,PASS,"Use as deep stress anatomy + Discussion evidence, not a new deep method."

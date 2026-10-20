@@ -1,0 +1,121 @@
+﻿architecture,protocol,repeat_id,n_eval_files,n_true_classes,n_pred_classes,zero_recall_labels,n_zero_recall_classes,pred_distribution
+tiny_cnn,cbi_lucf_v1,0,48,8,7,"health,miss_teeth",2,teeth_break:11; teeth_crack:10; gear_pitting:8; teeth_break_and_bearing_outer:7; teeth_break_and_bearing_inner:6; gear_wear:3; miss_teeth:3
+tiny_cnn,cbi_lucf_v1,1,48,8,8,health,1,gear_wear:14; gear_pitting:9; teeth_break_and_bearing_inner:9; teeth_crack:4; miss_teeth:4; teeth_break:3; teeth_break_and_bearing_outer:3; health:2
+tiny_cnn,cbi_lucf_v1,2,48,8,7,miss_teeth,1,health:11; teeth_crack:10; teeth_break_and_bearing_inner:9; gear_pitting:8; gear_wear:4; teeth_break_and_bearing_outer:4; teeth_break:2
+tiny_cnn,cbi_lucf_v1,3,48,8,8,,0,gear_pitting:9; health:8; miss_teeth:7; teeth_crack:6; teeth_break_and_bearing_inner:6; teeth_break_and_bearing_outer:6; gear_wear:3; teeth_break:3
+tiny_cnn,cbi_lucf_v1,4,48,8,8,health,1,teeth_crack:11; teeth_break_and_bearing_outer:10; gear_pitting:7; miss_teeth:7; gear_wear:4; teeth_break_and_bearing_inner:4; teeth_break:3; health:2
+tiny_cnn,cbi_lucf_v1,5,48,8,8,"gear_wear,health,miss_teeth",3,gear_pitting:9; miss_teeth:9; teeth_break:8; teeth_break_and_bearing_inner:6; teeth_break_and_bearing_outer:6; health:5; teeth_crack:4; gear_wear:1
+tiny_cnn,cbi_lucf_v1,6,48,8,8,health,1,gear_wear:13; gear_pitting:10; miss_teeth:7; teeth_break_and_bearing_outer:6; teeth_break_and_bearing_inner:5; teeth_crack:4; teeth_break:2; health:1
+tiny_cnn,cbi_lucf_v1,7,48,8,8,,0,teeth_break:12; teeth_crack:9; gear_pitting:8; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:6; health:3; miss_teeth:2; gear_wear:1
+tiny_cnn,cbi_lucf_v1,8,48,8,7,health,1,miss_teeth:11; gear_pitting:9; teeth_crack:9; teeth_break_and_bearing_outer:7; gear_wear:6; teeth_break_and_bearing_inner:5; teeth_break:1
+tiny_cnn,cbi_lucf_v1,9,48,8,8,miss_teeth,1,teeth_crack:11; gear_pitting:9; health:7; teeth_break_and_bearing_inner:6; teeth_break_and_bearing_outer:6; gear_wear:4; miss_teeth:3; teeth_break:2
+tiny_cnn,cbi_lucf_v1,10,48,8,8,health,1,gear_pitting:8; teeth_crack:8; teeth_break_and_bearing_outer:8; miss_teeth:6; gear_wear:6; teeth_break:6; teeth_break_and_bearing_inner:5; health:1
+tiny_cnn,cbi_lucf_v1,11,48,8,7,"miss_teeth,teeth_break",2,gear_pitting:10; gear_wear:10; health:8; teeth_break_and_bearing_inner:6; teeth_crack:5; teeth_break_and_bearing_outer:5; miss_teeth:4
+tiny_cnn,cbi_lucf_v1,12,48,8,7,"health,miss_teeth",2,teeth_crack:15; teeth_break_and_bearing_inner:10; gear_wear:6; teeth_break_and_bearing_outer:6; gear_pitting:5; teeth_break:4; health:2
+tiny_cnn,cbi_lucf_v1,13,48,8,8,gear_wear,1,teeth_crack:10; gear_pitting:8; teeth_break_and_bearing_inner:8; miss_teeth:7; teeth_break:5; teeth_break_and_bearing_outer:5; health:3; gear_wear:2
+tiny_cnn,cbi_lucf_v1,14,48,8,8,health,1,teeth_crack:11; gear_pitting:10; miss_teeth:7; teeth_break:6; teeth_break_and_bearing_outer:6; teeth_break_and_bearing_inner:5; gear_wear:2; health:1
+tiny_cnn,cbi_lucf_v1,15,48,8,8,,0,miss_teeth:10; teeth_break_and_bearing_inner:8; gear_pitting:7; health:6; teeth_break_and_bearing_outer:6; gear_wear:5; teeth_crack:5; teeth_break:1
+tiny_cnn,cbi_lucf_v1,16,48,8,8,"gear_wear,miss_teeth",2,teeth_break:12; teeth_break_and_bearing_inner:8; gear_pitting:7; health:7; teeth_break_and_bearing_outer:6; miss_teeth:4; teeth_crack:3; gear_wear:1
+tiny_cnn,cbi_lucf_v1,17,48,8,8,,0,gear_wear:12; teeth_break_and_bearing_inner:10; gear_pitting:7; teeth_crack:7; teeth_break_and_bearing_outer:5; teeth_break:3; miss_teeth:3; health:1
+tiny_cnn,cbi_lucf_v1,18,48,8,8,"health,miss_teeth",2,teeth_break:11; teeth_break_and_bearing_inner:9; gear_pitting:8; teeth_crack:7; miss_teeth:6; teeth_break_and_bearing_outer:4; health:2; gear_wear:1
+tiny_cnn,cbi_lucf_v1,19,48,8,8,,0,teeth_break:10; gear_pitting:7; teeth_break_and_bearing_outer:7; gear_wear:7; teeth_break_and_bearing_inner:7; miss_teeth:6; health:2; teeth_crack:2
+tiny_cnn,label_uniform_random,0,48,8,7,health,1,teeth_crack:13; gear_pitting:10; teeth_break_and_bearing_outer:8; gear_wear:7; miss_teeth:5; teeth_break_and_bearing_inner:3; teeth_break:2
+tiny_cnn,label_uniform_random,1,48,8,7,miss_teeth,1,teeth_break_and_bearing_inner:11; teeth_crack:10; gear_pitting:7; health:7; gear_wear:6; teeth_break:4; teeth_break_and_bearing_outer:3
+tiny_cnn,label_uniform_random,2,48,8,8,health,1,gear_pitting:12; miss_teeth:12; gear_wear:10; teeth_break_and_bearing_outer:6; teeth_break_and_bearing_inner:3; teeth_break:2; health:2; teeth_crack:1
+tiny_cnn,label_uniform_random,3,48,8,7,"health,miss_teeth",2,teeth_crack:14; gear_pitting:9; teeth_break_and_bearing_inner:8; gear_wear:7; teeth_break:5; teeth_break_and_bearing_outer:4; health:1
+tiny_cnn,label_uniform_random,4,48,8,8,"health,miss_teeth",2,gear_wear:9; teeth_break_and_bearing_outer:9; miss_teeth:8; teeth_break_and_bearing_inner:6; gear_pitting:6; health:6; teeth_break:2; teeth_crack:2
+tiny_cnn,label_uniform_random,5,48,8,8,miss_teeth,1,gear_wear:11; gear_pitting:10; teeth_break_and_bearing_inner:8; miss_teeth:6; teeth_crack:6; teeth_break_and_bearing_outer:3; health:2; teeth_break:2
+tiny_cnn,label_uniform_random,6,48,8,7,miss_teeth,1,teeth_break_and_bearing_inner:9; health:9; gear_pitting:8; teeth_crack:8; gear_wear:7; teeth_break_and_bearing_outer:4; teeth_break:3
+tiny_cnn,label_uniform_random,7,48,8,8,health,1,gear_pitting:12; teeth_crack:9; miss_teeth:7; teeth_break_and_bearing_outer:5; gear_wear:4; teeth_break:4; teeth_break_and_bearing_inner:4; health:3
+tiny_cnn,label_uniform_random,8,48,8,8,miss_teeth,1,teeth_crack:11; teeth_break_and_bearing_inner:8; teeth_break_and_bearing_outer:7; gear_wear:7; gear_pitting:6; health:6; teeth_break:2; miss_teeth:1
+tiny_cnn,label_uniform_random,9,48,8,8,"health,miss_teeth",2,teeth_break_and_bearing_outer:8; gear_pitting:8; teeth_break:8; miss_teeth:8; gear_wear:8; teeth_break_and_bearing_inner:5; teeth_crack:2; health:1
+tiny_cnn,label_uniform_random,10,48,8,7,"gear_wear,miss_teeth",2,health:11; gear_pitting:9; teeth_crack:8; teeth_break_and_bearing_inner:6; teeth_break_and_bearing_outer:6; teeth_break:5; miss_teeth:3
+tiny_cnn,label_uniform_random,11,48,8,7,"gear_wear,health",2,miss_teeth:12; gear_pitting:11; teeth_break_and_bearing_inner:10; teeth_crack:9; gear_wear:3; teeth_break:2; teeth_break_and_bearing_outer:1
+tiny_cnn,label_uniform_random,12,48,8,8,gear_wear,1,health:13; gear_pitting:11; miss_teeth:6; teeth_break_and_bearing_outer:6; teeth_break:5; teeth_break_and_bearing_inner:4; teeth_crack:2; gear_wear:1
+tiny_cnn,label_uniform_random,13,48,8,7,health,1,miss_teeth:11; gear_pitting:10; gear_wear:10; teeth_break_and_bearing_inner:6; teeth_break_and_bearing_outer:6; teeth_crack:3; teeth_break:2
+tiny_cnn,label_uniform_random,14,48,8,8,health,1,gear_pitting:11; teeth_break:10; teeth_break_and_bearing_inner:7; gear_wear:6; miss_teeth:6; teeth_crack:3; teeth_break_and_bearing_outer:3; health:2
+tiny_cnn,label_uniform_random,15,48,8,8,miss_teeth,1,teeth_crack:11; gear_pitting:9; teeth_break_and_bearing_inner:8; health:8; gear_wear:4; teeth_break_and_bearing_outer:4; teeth_break:3; miss_teeth:1
+tiny_cnn,label_uniform_random,16,48,8,8,"health,miss_teeth",2,gear_wear:14; teeth_break_and_bearing_inner:8; teeth_break_and_bearing_outer:8; teeth_crack:7; teeth_break:5; gear_pitting:4; miss_teeth:1; health:1
+tiny_cnn,label_uniform_random,17,48,8,8,"gear_wear,health",2,teeth_crack:11; teeth_break_and_bearing_outer:9; gear_wear:8; gear_pitting:6; teeth_break_and_bearing_inner:6; miss_teeth:4; teeth_break:3; health:1
+tiny_cnn,label_uniform_random,18,48,8,7,miss_teeth,1,teeth_break:10; teeth_break_and_bearing_outer:9; teeth_break_and_bearing_inner:7; health:7; teeth_crack:6; gear_pitting:5; gear_wear:4
+tiny_cnn,label_uniform_random,19,48,8,7,"gear_wear,health",2,gear_pitting:10; teeth_break:10; miss_teeth:9; teeth_break_and_bearing_inner:7; teeth_crack:4; gear_wear:4; teeth_break_and_bearing_outer:4
+tiny_cnn,random_budget,0,48,8,8,miss_teeth,1,teeth_break:10; gear_pitting:9; gear_wear:8; teeth_break_and_bearing_inner:6; health:6; teeth_break_and_bearing_outer:6; teeth_crack:2; miss_teeth:1
+tiny_cnn,random_budget,1,48,8,8,health,1,miss_teeth:9; gear_wear:9; teeth_break_and_bearing_outer:8; gear_pitting:6; teeth_break:5; teeth_break_and_bearing_inner:5; teeth_crack:3; health:3
+tiny_cnn,random_budget,2,48,8,8,miss_teeth,1,teeth_break_and_bearing_outer:11; gear_wear:9; health:7; gear_pitting:6; teeth_crack:6; teeth_break_and_bearing_inner:4; teeth_break:4; miss_teeth:1
+tiny_cnn,random_budget,3,48,8,7,health,1,teeth_crack:12; teeth_break_and_bearing_outer:10; miss_teeth:8; teeth_break_and_bearing_inner:6; gear_pitting:5; teeth_break:4; gear_wear:3
+tiny_cnn,random_budget,4,48,8,8,,0,teeth_break_and_bearing_inner:11; health:10; teeth_crack:6; gear_pitting:5; teeth_break_and_bearing_outer:5; miss_teeth:4; gear_wear:4; teeth_break:3
+tiny_cnn,random_budget,5,48,8,7,"gear_wear,health",2,teeth_crack:11; miss_teeth:11; gear_pitting:8; teeth_break_and_bearing_outer:7; teeth_break_and_bearing_inner:5; health:4; teeth_break:2
+tiny_cnn,random_budget,6,48,8,8,,0,gear_pitting:13; miss_teeth:8; gear_wear:7; health:6; teeth_break_and_bearing_outer:5; teeth_break:4; teeth_break_and_bearing_inner:3; teeth_crack:2
+tiny_cnn,random_budget,7,48,8,7,"gear_wear,health,teeth_break",3,miss_teeth:13; teeth_crack:10; gear_pitting:8; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:6; health:3; gear_wear:1
+tiny_cnn,random_budget,8,48,8,6,"health,teeth_crack",2,teeth_break:14; miss_teeth:9; teeth_break_and_bearing_outer:8; gear_pitting:6; teeth_break_and_bearing_inner:6; gear_wear:5
+tiny_cnn,random_budget,9,48,8,7,"health,miss_teeth",2,teeth_break:11; teeth_break_and_bearing_inner:8; gear_wear:8; gear_pitting:7; teeth_break_and_bearing_outer:6; health:4; teeth_crack:4
+tiny_cnn,random_budget,10,48,8,7,"gear_wear,health",2,teeth_crack:11; teeth_break_and_bearing_inner:9; teeth_break_and_bearing_outer:8; miss_teeth:7; teeth_break:6; gear_pitting:4; gear_wear:3
+tiny_cnn,random_budget,11,48,8,8,miss_teeth,1,gear_pitting:9; teeth_crack:9; teeth_break_and_bearing_outer:9; health:7; teeth_break:7; teeth_break_and_bearing_inner:3; gear_wear:2; miss_teeth:2
+tiny_cnn,random_budget,12,48,8,7,"health,miss_teeth",2,gear_wear:11; teeth_crack:9; teeth_break_and_bearing_inner:8; gear_pitting:7; teeth_break_and_bearing_outer:6; teeth_break:4; miss_teeth:3
+tiny_cnn,random_budget,13,48,8,8,"gear_wear,health",2,teeth_crack:9; teeth_break:9; gear_pitting:8; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:6; gear_wear:4; miss_teeth:4; health:1
+tiny_cnn,random_budget,14,48,8,7,"gear_wear,health,miss_teeth",3,teeth_break:13; teeth_break_and_bearing_inner:9; teeth_crack:9; gear_pitting:6; teeth_break_and_bearing_outer:6; gear_wear:3; health:2
+tiny_cnn,random_budget,15,48,8,8,miss_teeth,1,gear_wear:10; health:9; teeth_break_and_bearing_outer:8; teeth_break_and_bearing_inner:7; gear_pitting:6; teeth_break:6; miss_teeth:1; teeth_crack:1
+tiny_cnn,random_budget,16,48,8,8,health,1,miss_teeth:9; teeth_break_and_bearing_inner:8; teeth_break_and_bearing_outer:8; teeth_break:7; teeth_crack:5; health:5; gear_pitting:4; gear_wear:2
+tiny_cnn,random_budget,17,48,8,8,miss_teeth,1,teeth_break:10; teeth_crack:9; teeth_break_and_bearing_inner:7; gear_pitting:7; teeth_break_and_bearing_outer:7; gear_wear:4; miss_teeth:2; health:2
+tiny_cnn,random_budget,18,48,8,6,"health,miss_teeth",2,gear_wear:12; teeth_crack:10; teeth_break_and_bearing_inner:9; gear_pitting:6; teeth_break_and_bearing_outer:6; teeth_break:5
+tiny_cnn,random_budget,19,48,8,8,gear_wear,1,teeth_crack:12; teeth_break_and_bearing_inner:10; miss_teeth:8; gear_pitting:7; teeth_break_and_bearing_outer:4; health:4; gear_wear:2; teeth_break:1
+tiny_resnet,cbi_lucf_v1,0,48,8,7,miss_teeth,1,teeth_crack:12; teeth_break_and_bearing_outer:9; gear_pitting:8; health:7; gear_wear:4; teeth_break_and_bearing_inner:4; teeth_break:4
+tiny_resnet,cbi_lucf_v1,1,48,8,8,health,1,teeth_break:13; teeth_break_and_bearing_inner:9; gear_wear:8; gear_pitting:6; teeth_break_and_bearing_outer:4; miss_teeth:3; teeth_crack:3; health:2
+tiny_resnet,cbi_lucf_v1,2,48,8,7,health,1,miss_teeth:11; teeth_crack:9; teeth_break_and_bearing_outer:7; teeth_break_and_bearing_inner:7; gear_pitting:6; gear_wear:5; teeth_break:3
+tiny_resnet,cbi_lucf_v1,3,48,8,7,health,1,gear_wear:14; teeth_break_and_bearing_inner:8; gear_pitting:7; teeth_crack:6; teeth_break_and_bearing_outer:6; miss_teeth:4; teeth_break:3
+tiny_resnet,cbi_lucf_v1,4,48,8,8,miss_teeth,1,health:11; teeth_break_and_bearing_outer:9; gear_pitting:8; gear_wear:6; teeth_crack:5; teeth_break:4; teeth_break_and_bearing_inner:4; miss_teeth:1
+tiny_resnet,cbi_lucf_v1,5,48,8,8,miss_teeth,1,teeth_crack:14; health:9; gear_pitting:8; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:6; teeth_break:2; miss_teeth:1; gear_wear:1
+tiny_resnet,cbi_lucf_v1,6,48,8,7,miss_teeth,1,teeth_crack:12; health:11; teeth_break_and_bearing_outer:8; gear_pitting:7; teeth_break_and_bearing_inner:6; gear_wear:2; teeth_break:2
+tiny_resnet,cbi_lucf_v1,7,48,8,8,miss_teeth,1,gear_wear:13; teeth_break:9; teeth_break_and_bearing_inner:8; gear_pitting:7; teeth_break_and_bearing_outer:6; miss_teeth:3; health:1; teeth_crack:1
+tiny_resnet,cbi_lucf_v1,8,48,8,7,miss_teeth,1,teeth_break_and_bearing_inner:9; gear_pitting:8; health:8; gear_wear:8; teeth_break:8; teeth_break_and_bearing_outer:4; teeth_crack:3
+tiny_resnet,cbi_lucf_v1,9,48,8,7,health,1,teeth_crack:14; teeth_break_and_bearing_inner:9; gear_pitting:8; teeth_break:7; miss_teeth:5; teeth_break_and_bearing_outer:4; gear_wear:1
+tiny_resnet,cbi_lucf_v1,10,48,8,8,health,1,teeth_break_and_bearing_outer:9; gear_wear:9; miss_teeth:9; gear_pitting:7; teeth_break:6; teeth_break_and_bearing_inner:5; teeth_crack:2; health:1
+tiny_resnet,cbi_lucf_v1,11,48,8,8,miss_teeth,1,gear_wear:9; teeth_break:8; gear_pitting:7; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:7; teeth_crack:6; health:3; miss_teeth:1
+tiny_resnet,cbi_lucf_v1,12,48,8,8,miss_teeth,1,gear_pitting:9; teeth_crack:9; gear_wear:7; teeth_break_and_bearing_inner:6; teeth_break_and_bearing_outer:6; health:5; teeth_break:3; miss_teeth:3
+tiny_resnet,cbi_lucf_v1,13,48,8,7,miss_teeth,1,gear_wear:13; teeth_break_and_bearing_inner:10; teeth_crack:8; teeth_break_and_bearing_outer:6; gear_pitting:5; teeth_break:4; health:2
+tiny_resnet,cbi_lucf_v1,14,48,8,8,,0,gear_wear:14; gear_pitting:11; health:7; teeth_break_and_bearing_inner:5; teeth_break_and_bearing_outer:5; teeth_crack:3; miss_teeth:2; teeth_break:1
+tiny_resnet,cbi_lucf_v1,15,48,8,8,gear_wear,1,miss_teeth:9; gear_pitting:8; teeth_break:8; teeth_break_and_bearing_inner:8; teeth_crack:6; teeth_break_and_bearing_outer:5; health:2; gear_wear:2
+tiny_resnet,cbi_lucf_v1,16,48,8,8,health,1,teeth_crack:10; gear_pitting:8; teeth_break_and_bearing_inner:8; gear_wear:7; teeth_break_and_bearing_outer:5; teeth_break:4; health:3; miss_teeth:3
+tiny_resnet,cbi_lucf_v1,17,48,8,7,"health,teeth_break",2,gear_wear:13; miss_teeth:10; gear_pitting:9; teeth_break_and_bearing_inner:6; teeth_break_and_bearing_outer:6; teeth_crack:3; teeth_break:1
+tiny_resnet,cbi_lucf_v1,18,48,8,7,miss_teeth,1,gear_wear:16; gear_pitting:8; teeth_crack:6; teeth_break_and_bearing_inner:6; teeth_break_and_bearing_outer:6; teeth_break:3; health:3
+tiny_resnet,cbi_lucf_v1,19,48,8,8,health,1,teeth_break:12; gear_pitting:9; teeth_break_and_bearing_inner:8; gear_wear:5; teeth_crack:5; teeth_break_and_bearing_outer:4; miss_teeth:3; health:2
+tiny_resnet,label_uniform_random,0,48,8,8,health,1,gear_wear:9; gear_pitting:8; teeth_crack:8; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:6; teeth_break:5; miss_teeth:4; health:1
+tiny_resnet,label_uniform_random,1,48,8,8,health,1,gear_pitting:10; miss_teeth:8; gear_wear:6; teeth_break_and_bearing_outer:6; health:5; teeth_break_and_bearing_inner:5; teeth_break:4; teeth_crack:4
+tiny_resnet,label_uniform_random,2,48,8,7,"health,miss_teeth,teeth_break",3,gear_wear:12; gear_pitting:11; teeth_crack:9; teeth_break_and_bearing_inner:6; health:5; teeth_break_and_bearing_outer:4; miss_teeth:1
+tiny_resnet,label_uniform_random,3,48,8,7,miss_teeth,1,gear_wear:10; teeth_break_and_bearing_outer:9; health:9; gear_pitting:7; teeth_crack:7; teeth_break_and_bearing_inner:5; teeth_break:1
+tiny_resnet,label_uniform_random,4,48,8,8,health,1,teeth_break_and_bearing_inner:10; gear_wear:9; miss_teeth:8; teeth_break_and_bearing_outer:6; gear_pitting:5; health:5; teeth_break:3; teeth_crack:2
+tiny_resnet,label_uniform_random,5,48,8,8,health,1,gear_wear:11; teeth_break_and_bearing_inner:10; gear_pitting:6; teeth_crack:6; miss_teeth:6; teeth_break_and_bearing_outer:5; teeth_break:2; health:2
+tiny_resnet,label_uniform_random,6,48,8,8,"health,miss_teeth",2,teeth_break:10; gear_wear:9; teeth_break_and_bearing_inner:8; miss_teeth:7; teeth_break_and_bearing_outer:6; gear_pitting:5; health:2; teeth_crack:1
+tiny_resnet,label_uniform_random,7,48,8,8,miss_teeth,1,teeth_break_and_bearing_inner:9; gear_pitting:8; teeth_break:8; health:7; miss_teeth:5; teeth_crack:4; teeth_break_and_bearing_outer:4; gear_wear:3
+tiny_resnet,label_uniform_random,8,48,8,8,health,1,gear_wear:10; gear_pitting:8; teeth_break_and_bearing_outer:7; teeth_break:6; teeth_break_and_bearing_inner:6; health:5; teeth_crack:4; miss_teeth:2
+tiny_resnet,label_uniform_random,9,48,8,7,miss_teeth,1,health:12; gear_pitting:9; gear_wear:8; teeth_break_and_bearing_inner:6; teeth_break_and_bearing_outer:6; teeth_break:5; teeth_crack:2
+tiny_resnet,label_uniform_random,10,48,8,7,"health,miss_teeth",2,gear_pitting:10; teeth_crack:10; teeth_break:8; gear_wear:8; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:4; health:1
+tiny_resnet,label_uniform_random,11,48,8,8,"health,miss_teeth",2,teeth_break_and_bearing_inner:9; health:9; teeth_break:8; gear_pitting:6; teeth_break_and_bearing_outer:6; teeth_crack:5; gear_wear:3; miss_teeth:2
+tiny_resnet,label_uniform_random,12,48,8,8,miss_teeth,1,gear_pitting:11; gear_wear:10; teeth_crack:7; teeth_break_and_bearing_inner:7; health:5; teeth_break:3; teeth_break_and_bearing_outer:3; miss_teeth:2
+tiny_resnet,label_uniform_random,13,48,8,8,health,1,teeth_break:14; gear_pitting:9; teeth_break_and_bearing_inner:7; gear_wear:6; teeth_break_and_bearing_outer:5; miss_teeth:3; teeth_crack:3; health:1
+tiny_resnet,label_uniform_random,14,48,8,8,"health,miss_teeth",2,teeth_break_and_bearing_inner:10; gear_pitting:8; health:8; teeth_crack:6; miss_teeth:6; gear_wear:4; teeth_break:4; teeth_break_and_bearing_outer:2
+tiny_resnet,label_uniform_random,15,48,8,8,"health,miss_teeth",2,teeth_crack:11; gear_pitting:7; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:7; miss_teeth:5; teeth_break:5; gear_wear:4; health:2
+tiny_resnet,label_uniform_random,16,48,8,8,"health,miss_teeth",2,teeth_break_and_bearing_outer:10; miss_teeth:7; teeth_crack:7; gear_wear:6; teeth_break:6; teeth_break_and_bearing_inner:6; gear_pitting:5; health:1
+tiny_resnet,label_uniform_random,17,48,8,8,,0,gear_wear:10; teeth_break:10; gear_pitting:9; teeth_break_and_bearing_inner:9; health:3; teeth_break_and_bearing_outer:3; teeth_crack:2; miss_teeth:2
+tiny_resnet,label_uniform_random,18,48,8,8,,0,miss_teeth:10; teeth_break_and_bearing_outer:9; gear_pitting:8; teeth_break:6; health:4; teeth_break_and_bearing_inner:4; teeth_crack:4; gear_wear:3
+tiny_resnet,label_uniform_random,19,48,8,8,health,1,miss_teeth:10; gear_pitting:9; teeth_break:8; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:5; gear_wear:4; teeth_crack:3; health:2
+tiny_resnet,random_budget,0,48,8,8,"health,miss_teeth",2,teeth_break_and_bearing_inner:9; gear_wear:9; teeth_crack:8; gear_pitting:6; teeth_break:6; teeth_break_and_bearing_outer:6; health:3; miss_teeth:1
+tiny_resnet,random_budget,1,48,8,8,health,1,gear_wear:10; teeth_break_and_bearing_outer:8; miss_teeth:8; gear_pitting:6; teeth_break_and_bearing_inner:6; teeth_break:4; teeth_crack:3; health:3
+tiny_resnet,random_budget,2,48,8,8,"gear_wear,miss_teeth",2,teeth_break_and_bearing_inner:12; health:9; gear_pitting:5; miss_teeth:5; gear_wear:5; teeth_break:4; teeth_crack:4; teeth_break_and_bearing_outer:4
+tiny_resnet,random_budget,3,48,8,8,"gear_wear,health,miss_teeth",3,teeth_break:11; teeth_break_and_bearing_outer:9; gear_pitting:7; health:6; teeth_crack:5; teeth_break_and_bearing_inner:5; miss_teeth:4; gear_wear:1
+tiny_resnet,random_budget,4,48,8,7,miss_teeth,1,health:13; gear_pitting:9; teeth_break_and_bearing_outer:7; gear_wear:6; teeth_break_and_bearing_inner:5; teeth_crack:5; teeth_break:3
+tiny_resnet,random_budget,5,48,8,8,,0,teeth_break:12; teeth_break_and_bearing_outer:10; teeth_crack:8; gear_pitting:6; teeth_break_and_bearing_inner:5; health:5; gear_wear:1; miss_teeth:1
+tiny_resnet,random_budget,6,48,8,8,health,1,teeth_break_and_bearing_inner:11; gear_wear:9; teeth_break:8; miss_teeth:6; gear_pitting:5; teeth_break_and_bearing_outer:5; teeth_crack:3; health:1
+tiny_resnet,random_budget,7,48,8,8,health,1,gear_pitting:11; miss_teeth:10; teeth_break:8; teeth_break_and_bearing_inner:6; gear_wear:5; teeth_break_and_bearing_outer:4; teeth_crack:3; health:1
+tiny_resnet,random_budget,8,48,8,8,"gear_wear,health",2,gear_pitting:8; teeth_break:8; miss_teeth:7; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:6; teeth_crack:5; health:4; gear_wear:3
+tiny_resnet,random_budget,9,48,8,7,"health,miss_teeth",2,gear_wear:10; teeth_break:10; teeth_break_and_bearing_inner:8; gear_pitting:7; teeth_break_and_bearing_outer:7; health:3; teeth_crack:3
+tiny_resnet,random_budget,10,48,8,8,miss_teeth,1,teeth_crack:10; gear_pitting:7; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:7; gear_wear:6; teeth_break:5; health:4; miss_teeth:2
+tiny_resnet,random_budget,11,48,8,8,"health,miss_teeth",2,gear_wear:13; teeth_break_and_bearing_outer:10; gear_pitting:7; teeth_crack:7; teeth_break_and_bearing_inner:4; teeth_break:4; health:2; miss_teeth:1
+tiny_resnet,random_budget,12,48,8,7,"gear_wear,health",2,teeth_break:10; gear_pitting:7; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:7; teeth_crack:6; miss_teeth:6; gear_wear:5
+tiny_resnet,random_budget,13,48,8,8,"health,miss_teeth",2,gear_wear:9; teeth_break:9; gear_pitting:8; teeth_break_and_bearing_outer:7; teeth_break_and_bearing_inner:6; teeth_crack:5; health:3; miss_teeth:1
+tiny_resnet,random_budget,14,48,8,8,"health,miss_teeth",2,teeth_crack:11; teeth_break_and_bearing_outer:8; teeth_break_and_bearing_inner:8; teeth_break:8; gear_pitting:5; gear_wear:5; health:2; miss_teeth:1
+tiny_resnet,random_budget,15,48,8,8,"health,miss_teeth",2,teeth_crack:11; gear_pitting:9; teeth_break_and_bearing_outer:7; teeth_break:6; gear_wear:5; teeth_break_and_bearing_inner:5; health:4; miss_teeth:1
+tiny_resnet,random_budget,16,48,8,8,health,1,teeth_break_and_bearing_inner:14; miss_teeth:7; teeth_break:7; health:6; gear_pitting:5; teeth_break_and_bearing_outer:4; teeth_crack:3; gear_wear:2
+tiny_resnet,random_budget,17,48,8,8,miss_teeth,1,gear_wear:12; teeth_break:9; teeth_break_and_bearing_inner:8; gear_pitting:7; teeth_break_and_bearing_outer:6; miss_teeth:3; teeth_crack:2; health:1
+tiny_resnet,random_budget,18,48,8,8,,0,miss_teeth:10; teeth_break:8; gear_pitting:7; teeth_break_and_bearing_inner:7; teeth_break_and_bearing_outer:7; health:5; teeth_crack:3; gear_wear:1
+tiny_resnet,random_budget,19,48,8,8,miss_teeth,1,gear_pitting:9; gear_wear:8; teeth_break:8; teeth_break_and_bearing_inner:7; health:6; teeth_break_and_bearing_outer:5; teeth_crack:4; miss_teeth:1

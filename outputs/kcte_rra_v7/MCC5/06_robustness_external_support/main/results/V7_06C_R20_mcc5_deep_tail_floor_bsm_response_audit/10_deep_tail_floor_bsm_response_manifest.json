@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "step": "V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit",
+  "created_at": "2026-05-20 22:52:40",
+  "project_root": "${ORIGINAL_ROOT}",
+  "source_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit",
+  "n_predictions": 5760,
+  "n_architectures": 2,
+  "n_protocols": 3,
+  "n_repeats": 20,
+  "n_label_zero_recall_rows": 48,
+  "n_concept_rows": 5040,
+  "paper_position": "deep stress anatomy and Discussion evidence only; not a new deep learning method",
+  "source_paths": {
+    "file_meta": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934\\04_file_meta_used.csv",
+    "selected": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934\\05_selected_files_by_protocol_seed.csv",
+    "bsm": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934\\06_bsm_by_protocol_seed.csv",
+    "metrics": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934\\08_filelevel_metrics_by_run.csv",
+    "pred": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934\\10_file_predictions_by_run.csv",
+    "summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934\\13_deep_bsm_reliability_summary.csv",
+    "claim_gate": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934\\16_deep_claim_gate.csv"
+  }
+}

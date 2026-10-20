@@ -1,0 +1,3 @@
+﻿path,context,status,detail
+${ORIGINAL_ROOT}\data\kcte_rra_v5\MCC5\05_feature_sets\main_gearbox_xyz\C63_no_constant_time.csv,protocol_ladder_feature_csv,PASS,
+${ORIGINAL_ROOT}\data\kcte_rra_v5\MCC5\02_splits\fixed_split_assignments.csv,protocol_ladder_split_csv,PASS,

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-09 16:06:27",
+  "project": "kcte_rra_v5",
+  "step": "V5-00B_raw_manifest",
+  "dataset": "MCC5",
+  "root": "${ORIGINAL_ROOT}",
+  "raw_dir": "${ORIGINAL_ROOT}\\MCC5-THU gearbox fault diagnosis datasets",
+  "data_dir": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\00_raw",
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\00_data_contract\\main\\results\\V5_00B_raw_manifest",
+  "n_jobs": 16,
+  "expected_n_csv": 240,
+  "n_csv": 240,
+  "n_readable_csv": 240,
+  "n_unreadable_csv": 0,
+  "n_unique_sha256": 240,
+  "n_duplicate_sha256": 0,
+  "n_expected_main_columns_ok": 239,
+  "column_count_summary": {
+    "13": 1,
+    "8": 239
+  },
+  "issues": []
+}

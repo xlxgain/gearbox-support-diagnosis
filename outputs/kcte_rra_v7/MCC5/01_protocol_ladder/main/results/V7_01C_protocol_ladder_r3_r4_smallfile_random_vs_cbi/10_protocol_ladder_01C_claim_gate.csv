@@ -1,0 +1,10 @@
+﻿claim,status,detail
+public_signal_feature_contract_used,PASS,source=src.kcte_rra_v7.common.v5_common_signal_feature_contract; validation=PASS; n_features=63
+public_cbi_selectors_used,PASS,"source=src.kcte_rra_v7.common.v5_common_cbi_selectors; protocols=['random_budget', 'label_uniform_random', 'cbi_lucf_v1']; u_source=train_pool"
+public_filelevel_eval_used,PASS,source=src.kcte_rra_v7.common.v5_common_filelevel_eval; metrics_rows=60
+public_bsm_selected_subset_used,PASS,source=src.kcte_rra_v7.common.bsm_metrics; reference_meta=selected_files; target_meta=val_files
+run_count_complete,PASS,actual protocol-repeat groups=60; expected=60
+selected_files_equal_training_files,PASS,bad_rows=0
+test_not_used_for_training_selection_or_bsm_target,PASS,test_files_excluded=48; test_rows_used=0
+R4_cbi_reduces_bsm0_vs_R3_random,PASS,mean_bsm0_cbi=0.0; mean_bsm0_random=0.22708333333333336
+protocol_ladder_01C_ready_for_lock,PASS,"If PASS, proceed to 01D protocol-ladder writing/evidence lock."

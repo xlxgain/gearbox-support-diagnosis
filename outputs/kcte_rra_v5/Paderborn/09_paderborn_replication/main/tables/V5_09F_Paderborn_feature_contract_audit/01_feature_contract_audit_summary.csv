@@ -1,0 +1,15 @@
+﻿metric,value
+n_rows,79485
+expected_n_windows,79485
+n_features,63
+n_records,2559
+n_label_main,4
+n_conditions,4
+n_concept_main_condition,16
+n_nan_total,0
+n_inf_total,0
+n_near_constant_features,2
+bad_records_excluded_by_09D2,1
+n_test_rows_used,0
+training_run,False
+split_created,False

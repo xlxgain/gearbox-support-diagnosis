@@ -1,0 +1,106 @@
+{
+  "phase": "Executable wrapper available; per-entry validation scope below",
+  "entries": [
+    {
+      "id": "mcc5_03B",
+      "script": "src/kcte_rra_v7/mcc5/03_coverage_aware_cbi/v7_03B_mcc5_samebudget_selector_3clf_3budget_parallel.py",
+      "role": "Primary same-budget classical experiment",
+      "manifest": "outputs/kcte_rra_v7/MCC5/03_coverage_aware_cbi/main/results/V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel/run_manifest.json",
+      "parameters": {
+        "fractions": [
+          0.2,
+          0.4,
+          0.6
+        ],
+        "selectors": [
+          "random_budget",
+          "label_uniform_random",
+          "condition_balanced_random",
+          "cbi_lucf_v1"
+        ],
+        "classifiers": [
+          "LightGBM",
+          "SVM_RBF",
+          "LogisticRegression"
+        ],
+        "repeats": 20,
+        "seed_base": 20260514,
+        "parallel_jobs": 12,
+        "inner_n_jobs": 1,
+        "backend": "loky"
+      },
+      "state": "REAL_SMOKE_PASS only; full training not rerun",
+      "wrapper": "tools/run_experiment.py mcc5"
+    },
+    {
+      "id": "external_05A",
+      "script": "src/kcte_rra_v7/external/v7_05A_external_crossplatform_cbi_2budget_3clf.py",
+      "role": "Aalto and Paderborn external support; Aalto old sensor baseline preserved",
+      "manifest": "outputs/kcte_rra_v7/external_support/main/results/V7_05A_external_crossplatform_cbi_2budget_3clf/run_manifest.json",
+      "parameters": {
+        "fractions": [
+          0.2,
+          0.4
+        ],
+        "classifiers": [
+          "LightGBM",
+          "SVM_RBF",
+          "LogisticRegression"
+        ],
+        "selector_mode": "minimal",
+        "repeats": 20,
+        "seed_base": 20260514,
+        "parallel_jobs": 10,
+        "inner_n_jobs": 1
+      },
+      "state": "Wrapper/input checks present; saved summaries and 05D offline rerun verified; external fitting not run",
+      "wrapper": "tools/run_experiment.py external"
+    },
+    {
+      "id": "mcc5_R20_FULL",
+      "script": "src/kcte_rra_v7/mcc5/06_robustness_external_support/_r20_patched/v7_06F_R20_patched_v7_06A_mcc5_rawsignal_deep_stress.py",
+      "role": "Actually executed R20 FULL source, not unpatched 06A or SMOKE",
+      "manifest": "outputs/kcte_rra_v7/MCC5/06_robustness_external_support/main/results/V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934/15_run_manifest.json",
+      "parameters": {
+        "mode": "full",
+        "protocols": [
+          "random_budget",
+          "label_uniform_random",
+          "cbi_lucf_v1"
+        ],
+        "architectures": [
+          "tiny_cnn",
+          "tiny_resnet"
+        ],
+        "fraction": 0.4,
+        "budget": 58,
+        "repeats": 20,
+        "epochs": 8,
+        "patience": 3,
+        "early_metric": "val_file_macro_f1",
+        "max_windows_per_file": 0
+      },
+      "state": "Wrapper present; offline metrics verified; deep fitting not run",
+      "wrapper": "tools/run_experiment.py deep"
+    },
+    {
+      "id": "mcc5_R20_orchestration",
+      "script": "src/kcte_rra_v7/mcc5/06_robustness_external_support/v7_06F_deep_R20_full_then_downstream_v4.py",
+      "role": "Successful historical FULL then patched downstream chain",
+      "manifest": "outputs/kcte_rra_v7/MCC5/06_robustness_external_support/main/results/V7_06F_deep_R20_full_then_downstream_v4/V7_06F_deep_R20_full_then_downstream_v4_manifest.json",
+      "state": "historical command evidence only; do not execute phase one"
+    },
+    {
+      "id": "mcc5_04E",
+      "script": "src/kcte_rra_v7/mcc5/04_failure_anatomy_cdm/v7_04E_mcc5_limited_feature_residual_thickness_boundary_audit.py",
+      "role": "Preserved residual/nearest-neighbor audit; pending standardization issue",
+      "state": "quarantined by documentation; no correction claimed"
+    },
+    {
+      "id": "mcc5_06J",
+      "script": "src/kcte_rra_v7/mcc5/06_robustness_external_support/v7_06J_mcc5_thin_support_utilization_audit_v3.py",
+      "role": "Independent utilization audit, not interchangeable with R20 original training",
+      "state": "pending settings and FULL separability provenance; no training authorized"
+    }
+  ]
+}

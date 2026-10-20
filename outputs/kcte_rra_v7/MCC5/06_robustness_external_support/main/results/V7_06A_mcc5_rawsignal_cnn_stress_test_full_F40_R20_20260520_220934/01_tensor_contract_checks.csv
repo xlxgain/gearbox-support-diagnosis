@@ -1,0 +1,6 @@
+﻿check,status,detail,value
+x_ndim,PASS,"X must be (n_windows,n_channels,window_length)","(9024, 3, 8192)"
+x_meta_row_count,PASS,X windows must match metadata rows,"{'x_windows': 9024, 'meta_rows': 9024}"
+x_channels,PASS,MCC5 expected 3 gearbox channels,3
+tensor_row_valid_unique,PASS,tensor_row must be valid and unique,
+required_columns,PASS,required metadata columns,

@@ -1,0 +1,9 @@
+﻿claim,status,evidence,writing_boundary
+"R20 06A is a real full run, not smoke.",PASS,rows=120; repeats=20; arch=2; protocols=3.,"If this fails, do not promote R20."
+R20 06A has no failed run rows.,PASS,n_status_fail=0.,All run rows should be PASS.
+R20 06A does not use test rows.,PASS,n_test_rows_used_max=0.,"Deep remains validation/file-level stress evidence, not test-tuned evidence."
+R20 preserves CBI support-risk repair signal.,PASS,"OK=8/8; metrics=['bsm0', 'density'].","This is the main deep robustness claim. If REVIEW, write more cautiously."
+R20 preserves average reliability response sufficiently for stress-test wording.,PASS,OK=16/16.,"Do not require every neural metric to improve; deep is stress anatomy, not benchmark."
+R20 remains a tail-floor boundary analysis rather than a solved-tail claim.,PASS,"tail_rows=8; status_counts={'OK': 4, 'REVIEW': 4}.","Even if some tail metrics improve, do not claim zero-recall or weak-class failure is solved."
+R20 deep writing claim lock has no FAIL rows.,PASS,n_fail_claim_rows=0.,"If FAIL exists, inspect 06D before promotion."
+R20 has the same scientific role as R10.,PASS,"R20 increases repeats from 10 to 20, but the module remains raw-signal TinyCNN/TinyResNet stress-test evidence.",Do not upgrade wording to SOTA neural benchmark or new deep method.

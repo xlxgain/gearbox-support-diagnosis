@@ -1,0 +1,65 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "created_at": "2026-05-11 16:08:44",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09D_Paderborn_signal_window_contract_lock",
+  "signal_profile_id": "paderborn_hf3_C63_native",
+  "signal_profile_key": "hf3_C63",
+  "channels": [
+    {
+      "channel_name": "phase_current_1",
+      "mat_path": "Y[1].Data",
+      "role": "high_frequency_current"
+    },
+    {
+      "channel_name": "phase_current_2",
+      "mat_path": "Y[2].Data",
+      "role": "high_frequency_current"
+    },
+    {
+      "channel_name": "vibration_1",
+      "mat_path": "Y[6].Data",
+      "role": "high_frequency_vibration"
+    }
+  ],
+  "feature_contract": "C63_native = 3 channels x 21 raw-derived compact time-WPT features",
+  "profile_reason": "Uses the three stable high-frequency diagnostic channels confirmed by 09C2. This preserves the 3-channel C63 feature contract used by the V5 main/external pipeline.",
+  "window_size": 8192,
+  "step_size": 8192,
+  "drop_last": true,
+  "window_index_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\03_windows\\paderborn_window_index_paderborn_hf3_C63_native_w8192_s8192.csv",
+  "n_records": 2560,
+  "n_records_all_channels_present": 2559,
+  "n_window_rows": 79485,
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "ready_for_09E_feature_extraction": false,
+  "issues": [
+    "1 records have missing/bad selected channels."
+  ],
+  "warnings": [],
+  "source_metadata_contract": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\01_metadata\\paderborn_metadata_contract.csv",
+  "source_label_condition_lock": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_label_condition_contract_lock.json",
+  "source_09C2_signal_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09C2_Paderborn_signal_contract_audit_normalized\\01_normalized_signal_candidate_path_summary.csv",
+  "input_hashes": {
+    "metadata_contract_csv": "c746e0d0cf5bc01bcac44d0eca236ecacb1fca7d560dff3ceb92bc4aba06c335",
+    "label_condition_lock_json": "1a044d9387952c101b1eccb25dd6a8148fbddde4a3c08b90f3b4d63d848ca293",
+    "09C2_signal_summary_csv": "33016b6915c604c8caf2aa2e3595df6567fea8d574cfa53f32a847217723c2fe"
+  },
+  "data_outputs": {
+    "window_index_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\03_windows\\paderborn_window_index_paderborn_hf3_C63_native_w8192_s8192.csv",
+    "signal_window_lock_json": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_signal_window_contract_lock.json",
+    "window_index_sha256": "10b50d2f916e13449f292a74273f4416aebd40db14b69d87262d5be151f64177",
+    "signal_window_lock_sha256": "e14e92400e00b18930b23ab5b8561bbde8a9b071459fc77a289edef1a372f400"
+  },
+  "result_outputs": {
+    "signal_channel_audit": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09D_Paderborn_signal_window_contract_lock\\01_signal_channel_audit_by_record.csv",
+    "window_index_copy": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09D_Paderborn_signal_window_contract_lock\\02_window_index_copy.csv",
+    "bad_record_audit": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09D_Paderborn_signal_window_contract_lock\\03_bad_or_unreadable_record_audit.csv",
+    "summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09D_Paderborn_signal_window_contract_lock\\01_signal_window_contract_summary.csv",
+    "decision": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09D_Paderborn_signal_window_contract_lock\\04_signal_window_contract_decision.json"
+  }
+}

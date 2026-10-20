@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "step": "V7_06G_deep_R20_consistency_audit",
+  "created_at": "2026-05-20 23:07:14",
+  "project_root": "${ORIGINAL_ROOT}",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06G_deep_R20_consistency_audit",
+  "r20_06a": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+  "r20_06b": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06B_R20_mcc5_deep_bsm_anatomy_pack",
+  "r20_06c": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit",
+  "r20_06d": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06D_R20_mcc5_deep_writing_lock_pack",
+  "r20_06e": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack",
+  "r10_06d": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06D_mcc5_deep_writing_lock_pack",
+  "r20_06a_info": {
+    "path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+    "name": "V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+    "has_required_files": true,
+    "missing": [],
+    "n_rows": 120,
+    "n_repeats": 20,
+    "min_repeat": 0,
+    "max_repeat": 19,
+    "n_arch": 2,
+    "n_protocols": 3,
+    "n_status_fail": 0,
+    "n_test_rows_used_max": 0,
+    "mtime": 1779288756.6633584
+  },
+  "n_fail_items": 0,
+  "n_review_items": 0,
+  "outputs": {
+    "source_brief": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06G_deep_R20_consistency_audit\\08_R20_deep_consistency_source_brief.md",
+    "claim_audit": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06G_deep_R20_consistency_audit\\03_R20_deep_claim_audit.csv",
+    "discussion_intro_anchor": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06G_deep_R20_consistency_audit\\04_R20_deep_discussion_intro_anchor.csv",
+    "comparison": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06G_deep_R20_consistency_audit\\01_R20_vs_R10_main_table_comparison.csv",
+    "deltas": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06G_deep_R20_consistency_audit\\02_R20_CBI_directional_deltas.csv"
+  },
+  "next_if_pass": "Promote R20 deep to global handoff: refresh 99A/99D/99F after making M6 source point to R20 06E.",
+  "boundary": "R20 resolves repeat-count consistency; it does not make deep a SOTA benchmark or new neural method."
+}

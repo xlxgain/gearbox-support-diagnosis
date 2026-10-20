@@ -1,0 +1,7 @@
+﻿item_id,source_file,recommended_location,purpose
+Table_CBI_1,01_cbi_intervention_main_summary_table.csv,Main text,Same-budget CBI metric and BSM response.
+Table_CBI_2,02_cbi_delta_against_baselines_table.csv,Main text / Supplement,"CBI deltas versus label-uniform, random, condition-balanced, and partial-condition baselines."
+Table_CBI_3,03_cbi_claim_lock.csv,Internal writing lock,Allowed claim strength and boundaries.
+Figure_CBI_1,03C fig_CBI1_metric_delta_vs_label_uniform.png,Main text,Metric deltas against label-uniform.
+Figure_CBI_2,03C fig_CBI2_bsm_risk_reduction.png,Main text,BSM risk reduction.
+Figure_CBI_3,03D fig_CBI4/CBI5,Supplement,Expanded partial-condition baseline deltas.

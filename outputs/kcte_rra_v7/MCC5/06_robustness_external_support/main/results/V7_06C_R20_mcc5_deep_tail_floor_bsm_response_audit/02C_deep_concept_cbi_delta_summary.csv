@@ -1,0 +1,17 @@
+﻿architecture,baseline_protocol,repair_type,n_concept_run_pairs,mean_delta_correct_rate,median_delta_correct_rate,positive_delta_rate,mean_delta_support
+tiny_cnn,label_uniform_random,blind_to_covered,129,0.32170542635658916,0.0,0.37209302325581395,1.2325581395348837
+tiny_cnn,label_uniform_random,other,429,0.05244755244755245,0.0,0.19114219114219114,0.0
+tiny_cnn,label_uniform_random,support_thinned,199,-0.11055276381909548,0.0,0.11055276381909548,-1.2160804020100502
+tiny_cnn,label_uniform_random,thin_thickened,83,0.13253012048192772,0.0,0.2891566265060241,1.0
+tiny_cnn,random_budget,blind_to_covered,194,0.22164948453608246,0.0,0.31958762886597936,1.1649484536082475
+tiny_cnn,random_budget,other,274,0.06569343065693431,0.0,0.1897810218978102,0.0
+tiny_cnn,random_budget,support_thinned,291,-0.06701030927835051,0.0,0.12371134020618557,-1.2852233676975946
+tiny_cnn,random_budget,thin_thickened,81,0.2037037037037037,0.0,0.32098765432098764,1.0
+tiny_resnet,label_uniform_random,blind_to_covered,129,0.3062015503875969,0.0,0.3643410852713178,1.2325581395348837
+tiny_resnet,label_uniform_random,other,429,0.03496503496503497,0.0,0.19347319347319347,0.0
+tiny_resnet,label_uniform_random,support_thinned,199,-0.11557788944723618,0.0,0.1306532663316583,-1.2160804020100502
+tiny_resnet,label_uniform_random,thin_thickened,83,0.20481927710843373,0.0,0.3373493975903614,1.0
+tiny_resnet,random_budget,blind_to_covered,194,0.28350515463917525,0.0,0.3402061855670103,1.1649484536082475
+tiny_resnet,random_budget,other,274,-0.0018248175182481751,0.0,0.1897810218978102,0.0
+tiny_resnet,random_budget,support_thinned,291,-0.0429553264604811,0.0,0.15120274914089346,-1.2852233676975946
+tiny_resnet,random_budget,thin_thickened,81,0.11728395061728394,0.0,0.24691358024691357,1.0

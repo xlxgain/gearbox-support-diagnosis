@@ -1,0 +1,31 @@
+{
+  "project": "kcte_rra_v7",
+  "dataset": "MCC5",
+  "step": "V7_03A_append_bsm_to_3clf_3budget_summary",
+  "created_at_utc": "2026-05-17T01:41:58+00:00",
+  "status": "PASS",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03A_mcc5_cbi_lucf_3clf_3budget",
+  "metrics_by_run": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03A_mcc5_cbi_lucf_3clf_3budget\\filelevel_eval\\05_filelevel_eval_metrics_by_run.csv",
+  "metrics_by_run_sha256": "02b90b3c4aeec19c5dc321a333a9c9a4293afd6a4739f714191ae86aeaf5c3cf",
+  "support_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03A_mcc5_cbi_lucf_3clf_3budget\\02_cbi_lucf_support_summary.csv",
+  "support_summary_sha256": "e4d2e1eb85517a3069c203c8b32bf6e6dc8bd417eb80fde8ab83cf939bbacbbb",
+  "n_metric_rows": 180,
+  "n_bsm_rows": 60,
+  "n_paper_summary_rows": 9,
+  "bsm_metrics_added": [
+    "bsm0_rate",
+    "support0_reachable_rate",
+    "support1_rate",
+    "support2_rate",
+    "support_ge3_rate",
+    "lowcov_le1_rate",
+    "lowcov_le2_rate",
+    "mean_support_count",
+    "density_risk_a1p0",
+    "label_count_range"
+  ],
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false
+}

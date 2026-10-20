@@ -1,0 +1,57 @@
+{
+  "status": "PASS",
+  "main_status": "AALTO_FORMAL_METADATA_SPLIT_WINDOW_INDEX_READY",
+  "created_at": "2026-05-10 22:20:22",
+  "project": "kcte_rra_v5",
+  "dataset": "Aalto",
+  "step": "V5_08B_Aalto_formal_metadata_split_window_index",
+  "raw_dir": "${ORIGINAL_ROOT}\\Aalto Gear Failure Dataset 3012Hz",
+  "main_sensors": [
+    "acc3",
+    "acc4",
+    "acc1"
+  ],
+  "sensor_lock_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\06_locks\\aalto_formal_sensor_contract_lock.json",
+  "window_lock_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\06_locks\\aalto_formal_window_contract_lock.json",
+  "sampling_rate_hz": 3012.0,
+  "window_size": 4096,
+  "step_size": 2048,
+  "n_files": 425,
+  "n_readable_files": 425,
+  "n_label_binary": 2,
+  "n_label_detail": 9,
+  "n_conditions": 18,
+  "n_concepts_detail": 162,
+  "split_counts_files": {
+    "train_pool": 250,
+    "val": 157,
+    "test": 18
+  },
+  "split_counts_windows": {
+    "train_pool": 65385,
+    "val": 49722,
+    "test": 2880
+  },
+  "n_windows": 117987,
+  "min_windows_per_file": 155,
+  "median_windows_per_file": 337.0,
+  "window_random_baseline_assignment_created": false,
+  "ordinary_file_level_split_created": true,
+  "metadata_created": true,
+  "window_index_created": true,
+  "feature_extraction_done": false,
+  "final_feature_set_created": false,
+  "training_for_paper_result_done": false,
+  "n_test_rows_used": 0,
+  "issues": [],
+  "fatal_issues": [],
+  "args": {
+    "root": ".",
+    "raw_dir": "",
+    "n_jobs": 14,
+    "create_window_random_baseline_index": false,
+    "overwrite": true
+  },
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\results\\V5_08B_Aalto_formal_metadata_split_window_index",
+  "table_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\tables\\V5_08B_Aalto_formal_metadata_split_window_index"
+}

@@ -1,0 +1,13 @@
+﻿fraction,budget,support_bucket,wrong_rate,n_rows_total,interpretation
+0.2,29,support0,0.761 ± 0.015,4107,Complete blind spot
+0.2,29,support1,0.329 ± 0.015,3657,One-file support
+0.2,29,support2,0.163 ± 0.025,804,Two-file support
+0.2,29,support_ge3,0.057 ± 0.098,72,Thicker support
+0.4,58,support0,0.673 ± 0.027,1680,Complete blind spot
+0.4,58,support1,0.324 ± 0.041,3678,One-file support
+0.4,58,support2,0.212 ± 0.032,2499,Two-file support
+0.4,58,support_ge3,0.121 ± 0.044,783,Thicker support
+0.6,86,support0,0.586 ± 0.092,630,Complete blind spot
+0.6,86,support1,0.314 ± 0.029,2406,One-file support
+0.6,86,support2,0.230 ± 0.039,3012,Two-file support
+0.6,86,support_ge3,0.135 ± 0.036,2592,Thicker support

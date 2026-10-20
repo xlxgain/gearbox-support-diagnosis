@@ -1,0 +1,13 @@
+{
+  "status": "HISTORICAL_STYLE_WARNINGS_PRESERVED",
+  "return_code": 2,
+  "warnings": 5,
+  "scope": "CRLF treated as line ending; original historical source bytes preserved",
+  "examples": [
+    "outputs/kcte_rra_v7/MCC5/03_coverage_aware_cbi/main/results/V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel/README.md:7: trailing whitespace.",
+    "outputs/kcte_rra_v7/MCC5/04_failure_anatomy_cdm/main/results/V7_04A_mcc5_failure_anatomy_file_state_bank/README.md:11: trailing whitespace.",
+    "src/kcte_rra_v5/06_deep_support/v5_06B_deep_raw_window_tensor_bank.py:354: trailing whitespace.",
+    "src/kcte_rra_v5/09_paderborn_replication/v5_09A_paderborn_contract_audit.py:556: new blank line at EOF.",
+    "src/kcte_rra_v7/mcc5/03_coverage_aware_cbi/v7_03B_mcc5_samebudget_selector_3clf_3budget_parallel.py:486: trailing whitespace."
+  ]
+}

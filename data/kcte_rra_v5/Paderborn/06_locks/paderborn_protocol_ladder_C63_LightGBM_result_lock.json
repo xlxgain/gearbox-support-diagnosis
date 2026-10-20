@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-11 16:38:38",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09I_Paderborn_protocol_ladder_C63_LightGBM",
+  "model": "LightGBM",
+  "feature_set": "paderborn_C63_native",
+  "class_weight": "balanced",
+  "selection_pool": "train_pool",
+  "eval_target": "val",
+  "test_holdout": "unused",
+  "budget": 80,
+  "repeats": 30,
+  "n_metric_rows": 92,
+  "protocols": [
+    "label_guarded_random",
+    "quota_uniform_complete_first",
+    "small_sample_random",
+    "strict_file_level_trainpool_to_val",
+    "window_random_unsafe_trainval"
+  ],
+  "n_test_rows_used": 0,
+  "training_run": true,
+  "test_used_for_training_selection_or_tuning": false,
+  "ready_for_09J_evidence_pack": true,
+  "issues": [],
+  "warnings": []
+}

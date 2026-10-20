@@ -1,0 +1,33 @@
+{
+  "status": "PASS_WITH_REVIEW",
+  "ready_for_09H_protocol_input_audit": true,
+  "issues": [],
+  "warnings": [
+    "Split is bearing-code-disjoint; record ratios may differ from exact 60/20/20."
+  ],
+  "created_at": "2026-05-11 16:26:46",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09G_Paderborn_fixed_split_contract",
+  "split_seed": 20260511,
+  "split_unit": "bearing_code",
+  "effective_splits": [
+    "train_pool",
+    "val",
+    "test"
+  ],
+  "n_records": 2559,
+  "n_windows": 79485,
+  "n_bearing_codes": 32,
+  "n_label_main": 4,
+  "n_conditions": 4,
+  "n_concept_main_condition": 16,
+  "training_run": false,
+  "feature_values_used": false,
+  "n_test_rows_used_for_model_selection": 0,
+  "source_metadata_signal_ok": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\01_metadata\\paderborn_metadata_contract_filtered_signal_ok.csv",
+  "source_window_index_signal_ok": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\03_windows\\paderborn_window_index_paderborn_hf3_C63_native_w8192_s8192_SIGNAL_OK.csv",
+  "source_feature_audit_lock": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_C63_native_feature_contract_audit_lock.json",
+  "source_feature_lock": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_C63_native_feature_contract_lock.json",
+  "source_signal_window_lock": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_signal_window_contract_lock_SIGNAL_OK.json"
+}

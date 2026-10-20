@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "main_status": "AALTO_MAIN_EXTERNAL_FEATURE_CONTRACT_READY",
+  "created_at": "2026-05-11 12:29:52",
+  "project": "kcte_rra_v5",
+  "dataset": "Aalto",
+  "step": "V5_08D_Aalto_main_external_feature_contract_lock",
+  "contract_type": "main_external_feature_input_lock",
+  "main_external_feature_set": "C63_no_constant_time",
+  "main_external_feature_set_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\main_acc_top3_v5_00M\\C63_no_constant_time.csv",
+  "main_external_feature_names_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\main_acc_top3_v5_00M\\C63_no_constant_time_feature_names.json",
+  "main_external_feature_set_sha256": "276eb0ecc0ebe1597de8c2a89c9426f9c4412a09b200f9fec195fb845b095373",
+  "main_external_feature_names_sha256": "f865fe506b6387f076e9b0f8abf82be7172530fdba2c8a9fffcd65d6888bcfb5",
+  "feature_registry_path": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\main_acc_top3_v5_00M\\Aalto_v5_00M_derived_feature_set_registry.json",
+  "feature_registry_sha256": "8f1df862843cb87b95e2809473d56469dbc958252ccb8dd1a300d4267d29ca64",
+  "derived_from": "v5_00M_main_gearbox_xyz_f75_feature_sets.py",
+  "selection_policy": "policy-aligned C63_no_constant_time; no Aalto validation/test feature-set selection",
+  "main_sensors": [
+    "acc3",
+    "acc4",
+    "acc1"
+  ],
+  "main_sensor_group": "aalto_acc_top3_trainval_only",
+  "n_features": 63,
+  "expected_n_features": 63,
+  "n_time_features": 21,
+  "n_wpt_features": 42,
+  "sensors_in_feature_names": [
+    "acc3",
+    "acc4",
+    "acc1"
+  ],
+  "n_rows": 117987,
+  "n_files": 425,
+  "split_counts": {
+    "test": 2880,
+    "train_pool": 65385,
+    "val": 49722
+  },
+  "n_test_feature_rows_created": 2880,
+  "n_test_rows_used": 0,
+  "feature_set_selection_done": false,
+  "training_for_feature_selection_done": false,
+  "training_for_paper_result_done": false,
+  "allowed_sensitivity_feature_sets": [
+    "C75_full",
+    "C54_nonredundant_wpt",
+    "C39_physical_summary"
+  ],
+  "forbidden_downstream_inputs": [
+    "old 08C output directory main_acc_top3_time_wpt",
+    "validation-selected 08D feature set lock",
+    "sensor-selection audit features",
+    "C75/C54/C39 as main input unless explicitly running sensitivity experiment"
+  ],
+  "n_nan_checked_head": 0,
+  "n_inf_checked_head": 0,
+  "issues": [],
+  "fatal_issues": []
+}

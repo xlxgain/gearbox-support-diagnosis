@@ -1,0 +1,5 @@
+﻿split_role,n_files
+train_pool,144
+val,48
+test,48
+unique_files_detected,240

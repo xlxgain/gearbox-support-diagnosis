@@ -1,0 +1,132 @@
+{
+  "dataset": "Aalto",
+  "status": "PASS",
+  "feature_status": "PASS_CANONICAL_63",
+  "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\main_acc_top3_v5_00M\\C63_no_constant_time.csv",
+  "feature_csv_sha256": "276eb0ecc0ebe1597de8c2a89c9426f9c4412a09b200f9fec195fb845b095373",
+  "split_csv": "",
+  "split_csv_sha256": "",
+  "split_source": "feature_table",
+  "split_merge_key": null,
+  "recommended_file_col": "relative_path",
+  "recommended_label_col": "label_detail",
+  "recommended_split_col": "effective_split",
+  "recommended_condition_cols": [
+    "speed_condition",
+    "load_condition",
+    "condition_id"
+  ],
+  "recommended_feature_cols_count": 63,
+  "recommended_feature_cols_preview": [
+    "acc3__time__skewness",
+    "acc3__time__kurtosis",
+    "acc3__time__peak_to_peak",
+    "acc3__time__crest_factor",
+    "acc3__time__impulse_factor",
+    "acc3__time__clearance_factor",
+    "acc3__time__waveform_factor",
+    "acc3__wpt__wpt_band_0_energy_ratio",
+    "acc3__wpt__wpt_band_1_energy_ratio",
+    "acc3__wpt__wpt_band_2_energy_ratio"
+  ],
+  "n_rows": 117987,
+  "n_columns": 102,
+  "n_files": 425,
+  "n_labels": 9,
+  "n_conditions": {
+    "speed_condition": 6,
+    "load_condition": 3,
+    "condition_id": 18
+  },
+  "split_values": [
+    "test",
+    "train_pool",
+    "val"
+  ],
+  "train_pool_files": 250,
+  "val_files": 157,
+  "candidate_top5": [
+    {
+      "file_col": "relative_path",
+      "n_rows": 117987,
+      "n_file_groups": 425,
+      "unique_ratio": 0.0036020917558714097,
+      "median_rows_per_file": 337.0,
+      "max_rows_per_file": 337,
+      "stable": true,
+      "unstable_cols": "",
+      "max_nunique_by_stable_col": "{\"label_detail\": 1, \"effective_split\": 1, \"speed_condition\": 1, \"load_condition\": 1, \"condition_id\": 1}",
+      "bad_group_examples": "",
+      "known_bad_name": false,
+      "split_values_seen": "test,train_pool,val",
+      "score": 942.5
+    },
+    {
+      "file_col": "file_id",
+      "n_rows": 117987,
+      "n_file_groups": 425,
+      "unique_ratio": 0.0036020917558714097,
+      "median_rows_per_file": 337.0,
+      "max_rows_per_file": 337,
+      "stable": true,
+      "unstable_cols": "",
+      "max_nunique_by_stable_col": "{\"label_detail\": 1, \"effective_split\": 1, \"speed_condition\": 1, \"load_condition\": 1, \"condition_id\": 1}",
+      "bad_group_examples": "",
+      "known_bad_name": false,
+      "split_values_seen": "test,train_pool,val",
+      "score": 942.5
+    },
+    {
+      "file_col": "source_absolute_path",
+      "n_rows": 117987,
+      "n_file_groups": 425,
+      "unique_ratio": 0.0036020917558714097,
+      "median_rows_per_file": 337.0,
+      "max_rows_per_file": 337,
+      "stable": true,
+      "unstable_cols": "",
+      "max_nunique_by_stable_col": "{\"label_detail\": 1, \"effective_split\": 1, \"speed_condition\": 1, \"load_condition\": 1, \"condition_id\": 1}",
+      "bad_group_examples": "",
+      "known_bad_name": false,
+      "split_values_seen": "test,train_pool,val",
+      "score": 942.5
+    },
+    {
+      "file_col": "window_index_in_file",
+      "n_rows": 117987,
+      "n_file_groups": 337,
+      "unique_ratio": 0.0028562468746556823,
+      "median_rows_per_file": 283.0,
+      "max_rows_per_file": 425,
+      "stable": false,
+      "unstable_cols": "label_detail,effective_split,speed_condition,load_condition,condition_id",
+      "max_nunique_by_stable_col": "{\"label_detail\": 9, \"effective_split\": 3, \"speed_condition\": 6, \"load_condition\": 3, \"condition_id\": 18}",
+      "bad_group_examples": "0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19",
+      "known_bad_name": false,
+      "split_values_seen": "test,train_pool,val",
+      "score": -66.3
+    },
+    {
+      "file_col": "window_id_in_file",
+      "n_rows": 117987,
+      "n_file_groups": 337,
+      "unique_ratio": 0.0028562468746556823,
+      "median_rows_per_file": 283.0,
+      "max_rows_per_file": 425,
+      "stable": false,
+      "unstable_cols": "label_detail,effective_split,speed_condition,load_condition,condition_id",
+      "max_nunique_by_stable_col": "{\"label_detail\": 9, \"effective_split\": 3, \"speed_condition\": 6, \"load_condition\": 3, \"condition_id\": 18}",
+      "bad_group_examples": "0;1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19",
+      "known_bad_name": false,
+      "split_values_seen": "test,train_pool,val",
+      "score": -66.3
+    }
+  ],
+  "paths": {
+    "candidate_file_col_stability": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05A_external_dataset_contract_audit\\Aalto\\01_candidate_file_col_stability.csv",
+    "split_profile": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05A_external_dataset_contract_audit\\Aalto\\02_split_profile.csv",
+    "label_condition_profile": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05A_external_dataset_contract_audit\\Aalto\\03_label_condition_profile.csv",
+    "column_inventory": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05A_external_dataset_contract_audit\\Aalto\\04_column_inventory.csv",
+    "recommended_config": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\external_support\\main\\audit\\V7_05A_external_dataset_contract_audit\\Aalto\\05_recommended_config.json"
+  }
+}

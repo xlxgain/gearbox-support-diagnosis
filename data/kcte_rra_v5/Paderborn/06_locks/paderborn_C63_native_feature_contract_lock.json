@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-11 16:21:15",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09E_Paderborn_C63_native_time_WPT_feature_extraction",
+  "feature_contract_id": "paderborn_C63_native_time_wpt_w8192_s8192_v1",
+  "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\04_features\\paderborn_C63_native_time_wpt_w8192_s8192.csv",
+  "feature_names_json": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\05_feature_sets\\F_paderborn_C63_native_feature_names.json",
+  "n_features": 63,
+  "n_rows": 79485,
+  "n_failed_record_tasks": 0,
+  "channels": [
+    {
+      "channel_name": "phase_current_1",
+      "mat_path": "Y[1].Data",
+      "role": "high_frequency_current"
+    },
+    {
+      "channel_name": "phase_current_2",
+      "mat_path": "Y[2].Data",
+      "role": "high_frequency_current"
+    },
+    {
+      "channel_name": "vibration_1",
+      "mat_path": "Y[6].Data",
+      "role": "high_frequency_vibration"
+    }
+  ],
+  "window_size": 8192,
+  "step_size": 8192,
+  "source_metadata_signal_ok": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\01_metadata\\paderborn_metadata_contract_filtered_signal_ok.csv",
+  "source_window_index_signal_ok": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\03_windows\\paderborn_window_index_paderborn_hf3_C63_native_w8192_s8192_SIGNAL_OK.csv",
+  "source_signal_window_lock_signal_ok": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_signal_window_contract_lock_SIGNAL_OK.json",
+  "source_bad_record_exception_lock": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_bad_record_exception_lock.json",
+  "ready_for_09F_feature_contract_audit": true,
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "split_created": false,
+  "issues": [],
+  "warnings": []
+}

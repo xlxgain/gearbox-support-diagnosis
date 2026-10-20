@@ -1,0 +1,4 @@
+﻿classifier,fraction,budget,n_rows,n_files,mean_right_support,mean_right_density_risk,mean_right_nn_same_label_dist,mean_right_topk_same_label_ratio,mean_right_nn_same_concept_dist,mean_right_topk_same_concept_ratio
+LightGBM,0.6,86,4,4,3.0,0.0497870683678639,5.636079974288256,0.30000000000000004,5.636079974288256,0.25
+LogisticRegression,0.6,86,5,5,3.0,0.0497870683678639,4.157249072611475,0.24,4.648862292521116,0.16
+SVM_RBF,0.6,86,4,4,3.0,0.0497870683678639,3.3450149506161906,0.30000000000000004,3.3450149506161906,0.25

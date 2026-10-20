@@ -1,0 +1,16 @@
+﻿metric,value
+feature_rows,79485
+feature_columns,63
+record_split_rows,2559
+window_split_rows,79485
+train_pool_records,1600
+val_records,480
+test_holdout_records,479
+train_pool_concepts,16
+val_concepts,16
+test_concepts,16
+eval_target_for_protocol,val
+selection_pool_for_small_sample,train_pool
+test_usage_in_09H,holdout_only_not_used_for_selection_or_tuning
+n_test_rows_used,0
+training_run,False

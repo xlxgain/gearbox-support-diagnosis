@@ -1,0 +1,3 @@
+fixed_split,n_windows,n_files
+train_pool,6768,144
+val,2256,48

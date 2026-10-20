@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "dataset": "MCC5",
+  "policy": "C63_no_constant_time",
+  "n_rows": 11280,
+  "n_features": 63,
+  "expected_n_features": 63,
+  "sensors": [
+    "gearbox_vibration_x",
+    "gearbox_vibration_y",
+    "gearbox_vibration_z"
+  ],
+  "sensors_in_features": [
+    "gearbox_vibration_x",
+    "gearbox_vibration_y",
+    "gearbox_vibration_z"
+  ],
+  "n_nan": 0,
+  "n_inf": 0,
+  "missing_features_first10": [],
+  "extra_features_first10": [],
+  "issues": [],
+  "fatal_issues": []
+}

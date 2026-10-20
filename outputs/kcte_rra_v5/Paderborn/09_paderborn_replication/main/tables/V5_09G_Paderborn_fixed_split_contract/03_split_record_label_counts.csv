@@ -1,0 +1,13 @@
+﻿effective_split,label_main,n_records
+test,KA_damage_family,159
+test,KB_damage_family,80
+test,KI_damage_family,160
+test,healthy,80
+train_pool,KA_damage_family,640
+train_pool,KB_damage_family,80
+train_pool,KI_damage_family,560
+train_pool,healthy,320
+val,KA_damage_family,160
+val,KB_damage_family,80
+val,KI_damage_family,160
+val,healthy,80

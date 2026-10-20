@@ -1,0 +1,12 @@
+﻿claim_type,claim,recommended_location
+allowed,Coverage fracture is anatomically present in a measurable part of the error structure.,Results
+allowed,Full label-speed-load BSM provides stronger error-structure evidence than simpler risk views when supported by the claim gate.,Results
+allowed,CBI-improved files should be discussed through multi-run probability anatomy rather than one-shot rescued-file stories.,Results / Discussion
+allowed,MCC5 residual boundary can be described as support-thickness-first with limited representation-gap subset when supported by 04F.,Discussion
+allowed,"CDM provides three known-risk action directions: 补齐/补广, 补厚, 补强.",Discussion
+allowed,Cross-dataset boundary contrast should be used to qualify rather than average external results.,Robustness / Discussion
+forbidden,Do not claim coverage fracture explains all errors.,Boundary
+forbidden,Do not claim CBI rescued specific files from a single seed.,Boundary
+forbidden,Do not claim CDM guarantees that data acquisition will improve accuracy.,Boundary
+forbidden,Do not claim feature-space support gap proves metadata coverage fracture.,Boundary
+forbidden,Do not claim CNN/embedding distance proves physical support gap.,Boundary

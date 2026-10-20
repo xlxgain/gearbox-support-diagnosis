@@ -1,0 +1,4 @@
+﻿next_step,action,purpose,ready_now
+V5_06B,build_raw_window_dataset_or_loader,prepare gearbox_xyz raw-window tensors using train/val only,True
+V5_06C,train_lightweight_1dcnn_af2_vs_reference,test whether coverage-risk trend exists on raw signals,True
+V5_06D,deep_support_evidence_pack,summarize raw-signal stress test,False

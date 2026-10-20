@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-11 12:26:35",
+  "project": "kcte_rra_v5",
+  "dataset": "Aalto",
+  "step": "V5_08C_Aalto_v5_00M_derived_feature_sets",
+  "root": "${ORIGINAL_ROOT}",
+  "input_main_sensor_contract": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\main_sensor_contract.json",
+  "input_window_index": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\03_window_index\\window_index.csv",
+  "data_dir": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\04_features\\main_acc_top3_v5_00M_time_wpt",
+  "feature_set_dir": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\main_acc_top3_v5_00M",
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\results\\V5_08C_Aalto_v5_00M_derived_feature_sets",
+  "n_jobs": 14,
+  "main_sensor_group": "aalto_acc_top3_trainval_only",
+  "main_sensors": [
+    "acc3",
+    "acc4",
+    "acc1"
+  ],
+  "main_external_feature_set": "C63_no_constant_time",
+  "n_file_tasks": 425,
+  "n_task_fail": 0,
+  "n_feature_sets": 4,
+  "split_counts": {
+    "test": 2880,
+    "train_pool": 65385,
+    "val": 49722
+  },
+  "n_test_feature_rows_created": 2880,
+  "n_test_rows_used": 0,
+  "feature_set_selection_done": false,
+  "training_for_feature_selection_done": false,
+  "training_for_paper_result_done": false,
+  "main_status": "AALTO_V5_00M_DERIVED_FEATURE_SETS_READY"
+}

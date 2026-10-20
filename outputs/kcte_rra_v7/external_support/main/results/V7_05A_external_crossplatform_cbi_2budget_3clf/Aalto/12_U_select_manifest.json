@@ -1,0 +1,47 @@
+{
+  "dataset": "Aalto",
+  "step": "V7_05A_external_crossplatform_cbi_2budget_3clf",
+  "role": "external cross-platform CBI/BSM validation",
+  "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\main_acc_top3_v5_00M\\C63_no_constant_time.csv",
+  "feature_csv_sha256": "276eb0ecc0ebe1597de8c2a89c9426f9c4412a09b200f9fec195fb845b095373",
+  "split_csv": "",
+  "split_csv_sha256": "",
+  "file_col": "relative_path",
+  "label_col": "label_detail",
+  "split_col": "effective_split",
+  "condition_cols": [
+    "speed_condition",
+    "load_condition"
+  ],
+  "feature_set_name": "C63_no_constant_time__main_acc_top3_v5_00M",
+  "n_feature_cols": 63,
+  "n_train_pool_files": 250,
+  "n_val_files": 157,
+  "n_labels": 9,
+  "n_concepts_train_pool": 162,
+  "fractions": [
+    0.2,
+    0.4
+  ],
+  "budgets": {
+    "0.2": 50,
+    "0.4": 100
+  },
+  "selectors": [
+    "random_budget",
+    "label_uniform_random",
+    "cbi_lucf_v1"
+  ],
+  "classifiers": [
+    "LightGBM",
+    "SVM_RBF",
+    "LogisticRegression"
+  ],
+  "repeats": 20,
+  "seed_base": 20260514,
+  "U_select_source": "train_pool",
+  "selection_uses_val_or_test": false,
+  "test_used_for_selection": false,
+  "test_used_for_training": false,
+  "test_used_for_tuning": false
+}

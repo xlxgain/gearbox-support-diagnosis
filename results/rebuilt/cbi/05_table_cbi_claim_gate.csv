@@ -1,0 +1,9 @@
+﻿claim,status,evidence,caveat
+CBI-LUCF improves file-level accuracy over label-uniform random at the same budget,PASS,Δfile_acc range=0.007 to 0.084,Primary controlled baseline is label_uniform_random; random and condition-balanced are reported separately.
+CBI-LUCF improves macro-F1 and G-mean across classifiers and budgets,PASS,Δmacro-F1 range=0.006 to 0.078; ΔG-mean range=0.011 to 0.144,"Use file-level metrics, not window-level accuracy."
+CBI-LUCF reduces wrong-file count over label-uniform random,PASS,wrong-file reduction range=0.350 to 4.050,"improvement_n_wrong_files is baseline minus CBI, so positive means fewer wrong files."
+CBI-LUCF reduces blind-spot BSM0 risk over label-uniform random,PASS,BSM0 reduction range=0.029 to 0.136,"At 40% and 60%, CBI can drive BSM0 to zero; remaining error requires Failure Anatomy."
+CBI-LUCF reduces density-aware coverage risk over label-uniform random,PASS,density-risk reduction range=0.030 to 0.064,density-risk is lower-is-better; positive improvement is baseline minus CBI.
+CBI-LUCF may trade blind spots for thin support at very small budgets,PASS_WITH_CAVEAT,"lowcov_le1 improvement range=-0.075 to 0.209; positive rows=3, negative rows=6",Do not claim all coverage-risk components improve monotonically; report BSM0 and lowcov separately.
+CBI-LUCF does not rely on label-count sacrifice relative to label-uniform random,PASS,label-count-range improvement range=0.000 to 0.000,label_count_range is a sanity check; final no-sacrifice should also inspect per-label recall in Failure Anatomy/robustness if needed.
+CBI-LUCF is directionally favorable against all three baselines,PARTIAL,,"If marked PARTIAL, anchor main claim on label-uniform random and discuss baseline-specific exceptions."

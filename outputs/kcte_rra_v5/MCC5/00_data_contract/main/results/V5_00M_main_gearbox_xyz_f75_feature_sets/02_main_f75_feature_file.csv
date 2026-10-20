@@ -1,0 +1,2 @@
+﻿feature_family,feature_path,output_copy,n_features,sha256
+F75_main_gearbox_xyz_clean,${ORIGINAL_ROOT}\data\kcte_rra_v5\MCC5\04_features\main_gearbox_xyz\F75_main_gearbox_xyz_clean.csv,${ORIGINAL_ROOT}\outputs\kcte_rra_v5\MCC5\00_data_contract\main\results\V5_00M_main_gearbox_xyz_f75_feature_sets\features\F75_main_gearbox_xyz_clean.csv,75,12eff1e992ecc59c443faeb297b2afbbfb1bd5abbb192a000890d8cb670eb292

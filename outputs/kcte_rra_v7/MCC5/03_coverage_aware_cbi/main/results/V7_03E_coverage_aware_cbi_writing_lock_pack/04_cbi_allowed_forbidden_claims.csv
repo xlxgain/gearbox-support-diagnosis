@@ -1,0 +1,12 @@
+﻿claim_type,claim,recommended_location
+allowed,CBI is a same-budget controlled intervention over training-file coverage structure.,Method / Results
+allowed,CBI-LUCF improves file-level metrics over label-uniform at the same budget.,Results
+allowed,CBI reduces BSM0 and density-risk compared with random and label-uniform baselines.,Results
+allowed,"Expanded partial-condition baselines show CBI gains are not reducible to simple label-speed or label-load balancing, with refined caveats.",Results / Supplement
+allowed,CBI does not use validation/test accuracy or target concept membership for selection.,Method / Protocol
+allowed,CBI produces a fixed-budget breadth-density trade-off; not all coverage dimensions are fully thickened.,Discussion
+forbidden,Do not call CBI a deployable optimal sampler.,Boundary
+forbidden,Do not claim CBI is a new classifier or feature extractor.,Boundary
+forbidden,Do not claim CBI uses validation/test accuracy or target concepts.,Boundary
+forbidden,Do not hide partial-condition baseline exceptions; use refined interpretation.,Boundary
+forbidden,Do not claim CBI solves all residual errors; residual analysis belongs to Failure Anatomy/CDM.,Boundary

@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "main_status": "AALTO_PROTOCOL_INPUT_AUDIT_READY",
+  "created_at": "2026-05-11 12:33:17",
+  "project": "kcte_rra_v5",
+  "dataset": "Aalto",
+  "step": "V5_08E_Aalto_protocol_input_audit",
+  "protocol_input_ready": true,
+  "allowed_main_feature_contract": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\06_locks\\aalto_main_external_feature_contract.json",
+  "allowed_feature_input_contract": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\06_locks\\aalto_feature_input_contract.json",
+  "allowed_main_feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\main_acc_top3_v5_00M\\C63_no_constant_time.csv",
+  "allowed_main_feature_names_json": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Aalto\\05_feature_sets\\main_acc_top3_v5_00M\\C63_no_constant_time_feature_names.json",
+  "allowed_main_feature_sha256": "276eb0ecc0ebe1597de8c2a89c9426f9c4412a09b200f9fec195fb845b095373",
+  "allowed_main_feature_names_sha256": "f865fe506b6387f076e9b0f8abf82be7172530fdba2c8a9fffcd65d6888bcfb5",
+  "main_external_feature_set": "C63_no_constant_time",
+  "derived_from": "v5_00M_main_gearbox_xyz_f75_feature_sets.py",
+  "main_sensors": [
+    "acc3",
+    "acc4",
+    "acc1"
+  ],
+  "n_rows": 117987,
+  "n_files": 425,
+  "n_labels": 9,
+  "n_concepts": 162,
+  "split_col": "effective_split",
+  "split_counts": {
+    "test": 2880,
+    "train_pool": 65385,
+    "val": 49722
+  },
+  "n_features": 63,
+  "expected_n_features": 63,
+  "n_time_features": 21,
+  "n_wpt_features": 42,
+  "n_deprecated_blocking_artifacts": 0,
+  "deprecated_artifact_audit_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Aalto\\08_external_replication\\main\\tables\\V5_08E_Aalto_protocol_input_audit\\01_deprecated_aalto_artifact_audit.csv",
+  "n_test_feature_rows_created": 2880,
+  "n_test_rows_used": 0,
+  "feature_set_selection_done": false,
+  "training_for_feature_selection_done": false,
+  "training_for_paper_result_done": false,
+  "downstream_protocol_rule": [
+    "Protocol scripts must read aalto_protocol_input_audit_lock.json or aalto_main_external_feature_contract.json.",
+    "Main feature input must be C63_no_constant_time under main_acc_top3_v5_00M.",
+    "C75/C54/C39 are sensitivity-only and must not be used as main inputs.",
+    "No validation-selected feature-set lock may be read downstream.",
+    "No sensor-selection audit feature table may be read downstream."
+  ],
+  "issues": [],
+  "fatal_issues": []
+}

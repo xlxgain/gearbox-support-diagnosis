@@ -1,0 +1,13 @@
+﻿effective_split,label_main,n_bearing_codes
+test,KA_damage_family,2
+test,KB_damage_family,1
+test,KI_damage_family,2
+test,healthy,1
+train_pool,KA_damage_family,8
+train_pool,KB_damage_family,1
+train_pool,KI_damage_family,7
+train_pool,healthy,4
+val,KA_damage_family,2
+val,KB_damage_family,1
+val,KI_damage_family,2
+val,healthy,1

@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-09 17:43:21",
+  "project": "kcte_rra_v5",
+  "dataset": "MCC5",
+  "step": "V5-00F_trainval_only_sensor_selection",
+  "root": "${ORIGINAL_ROOT}",
+  "input_window_index": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\03_windows\\window_index.csv",
+  "data_dir": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\05_feature_sets\\sensor_selection_trainval_only",
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\00_data_contract\\main\\results\\V5_00F_trainval_only_sensor_selection",
+  "n_jobs": 16,
+  "n_bootstrap": 30,
+  "top_k": 3,
+  "n_windows_available_total": 11280,
+  "n_test_windows_available_but_not_used": 2256,
+  "n_test_windows_used": 0,
+  "n_train_windows": 6768,
+  "n_val_windows": 2256,
+  "n_feature_rows": 9024,
+  "n_feature_cols": 120,
+  "n_file_audit_fail": 0,
+  "strict_core_sensors": [
+    "gearbox_vibration_y",
+    "gearbox_vibration_x"
+  ],
+  "formal_top3_sensors": [
+    "gearbox_vibration_y",
+    "gearbox_vibration_x",
+    "gearbox_vibration_z"
+  ],
+  "formal_group_name": "gearbox_xyz",
+  "formal_matches_gearbox_xyz": true,
+  "issues": []
+}

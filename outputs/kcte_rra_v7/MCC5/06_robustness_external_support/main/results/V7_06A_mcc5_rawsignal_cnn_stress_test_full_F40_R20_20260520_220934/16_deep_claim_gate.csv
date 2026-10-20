@@ -1,0 +1,11 @@
+﻿claim,status,detail,value
+tensor_contract_clean,PASS,tensor shape and metadata row contract,
+split_integrity_clean,PASS,file-level split disjoint,
+no_v6_imports,PASS,selector=src.kcte_rra_v7.common.v5_common_cbi_selectors; bsm=src.kcte_rra_v7.common.bsm_metrics,
+selected_files_equal_training_files,PASS,CNN train_loader filtered exactly to selected_files,0
+file_level_metrics_present,PASS,formal file-level metrics must be non-empty and non-NaN,"{'nonpass_rows': 0, 'nan_metrics': False}"
+no_test_rows_used,PASS,test rows are not used in training/eval loop,
+bsm_computed_on_selected_subset,PASS,"BSM reference is current selected_files, not full train_pool",
+common_bsm_used,PASS,public BSM function used,src.kcte_rra_v7.common.bsm_metrics
+raw_signal_coverage_risk_pattern_visible,PARTIAL,CBI risk not uniformly lower than available baselines,
+not_architecture_benchmark,PASS,"script labels CNN/ResNet as raw-signal stress test, not SOTA/model contribution",

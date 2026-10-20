@@ -1,0 +1,2 @@
+﻿status,main_status,sensor_group_name,main_sensors,strict_core_sensors,all_candidate_accelerometers,n_main_sensors,n_strict_core_sensors,n_test_rows_used,feature_extraction_done,final_feature_set_created,n_unexpected_data_files_before_formal_feature_extraction
+PASS,AALTO_FORMAL_SENSOR_CONTRACT_LOCK_READY,aalto_acc_top3_trainval_only,"acc3,acc4,acc1","acc3,acc1","acc1,acc2,acc3,acc4",3,2,0,False,False,0

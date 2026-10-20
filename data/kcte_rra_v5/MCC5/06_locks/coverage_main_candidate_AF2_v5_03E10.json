@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-10 15:39:34",
+  "project": "kcte_rra_v5",
+  "dataset": "MCC5",
+  "step": "V5-03E10_AF2_main_candidate_lock",
+  "main_candidate_protocol": "AF2_mixed_weight_alpha0p5_eta0p25",
+  "main_candidate_output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\03_coverage_aware_control\\main\\results\\V5_03E10_AF2_main_candidate_lock",
+  "selection_source_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\03_coverage_aware_control\\experiments\\exp_AF_A_derived_formal_selection\\results\\V5_03E8_A_derived_formal_selection_variants",
+  "downstream_source_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\03_coverage_aware_control\\experiments\\exp_AF_A_derived_formal_selection\\results\\V5_03E9_AF_downstream_classifier_benchmark",
+  "formal_parameters": {
+    "alpha": 0.5,
+    "K": 3,
+    "eta": 0.25,
+    "rho": 1.0,
+    "G_cond": "on",
+    "G_sev": "on",
+    "G_weak_safe": "off",
+    "G_balance": "off",
+    "E_select": "E_trainpool_proxy"
+  },
+  "data_safety": {
+    "test_files_used_for_selection": 0,
+    "test_predictions_used_for_selection": 0,
+    "test_rows_used_for_training_or_validation_selection": 0,
+    "support_unit": "raw CSV file / record"
+  },
+  "lightgbm_0p4_summary": [
+    {
+      "model_name": "LightGBM",
+      "classifier_role": "main_backbone",
+      "protocol": "AF2_mixed_weight_alpha0p5_eta0p25",
+      "fraction": 0.4,
+      "n_repeats": 30,
+      "n_train_files_mean": 58.0,
+      "n_unseen_val_labels_mean": 0.0,
+      "file_acc_mean": 0.7201388888888889,
+      "file_acc_std": 0.0463216325946359,
+      "file_macro_f1_mean": 0.7215984270502459,
+      "file_macro_f1_std": 0.0468149224690416,
+      "file_gmean_mean": 0.6937236150943371,
+      "file_balanced_acc_mean": 0.7331349206349206,
+      "weak_file_acc_mean": 0.6194444444444444,
+      "n_wrong_files_mean": 13.433333333333334,
+      "n_weak_wrong_files_mean": 9.133333333333333,
+      "worst_class_recall_mean": 0.3746031746031745,
+      "health_recall_mean": 0.7444444444444444,
+      "bsm0_rate_all_mean": 0.0208333333333333,
+      "bsm0_rate_wrong_mean": 0.0442744720879395,
+      "density_bsm_alpha_0p75_mean_all": 0.4210498180774307,
+      "metadata_support_adequacy_mean_all": 0.4097222222222222
+    }
+  ],
+  "protocol_status_registry_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\03_coverage_aware_control\\main\\results\\V5_03E10_AF2_main_candidate_lock\\15_protocol_status_registry.csv",
+  "forbidden_main_scan_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\03_coverage_aware_control\\main\\results\\V5_03E10_AF2_main_candidate_lock\\14_main_forbidden_item_scan.csv",
+  "main_status": "AF2_MAIN_CANDIDATE_LOCKED",
+  "issues": [],
+  "fatal_issues": [],
+  "next_required_steps": [
+    "Run AF2 failure anatomy using only V5-03E10 main candidate lock outputs",
+    "Keep AF0/AF1/DG2/A reference as experiment or ablation only",
+    "Promote to final paper mainline only after failure anatomy passes"
+  ]
+}

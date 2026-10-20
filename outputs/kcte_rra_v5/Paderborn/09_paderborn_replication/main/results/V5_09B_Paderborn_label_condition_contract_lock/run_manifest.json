@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-11 15:51:27",
+  "project": "kcte_rra_v5",
+  "dataset": "Paderborn",
+  "step": "V5_09B_Paderborn_label_condition_contract_lock",
+  "metadata_contract_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\01_metadata\\paderborn_metadata_contract.csv",
+  "source_inventory_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09A_Paderborn_contract_audit\\01_raw_file_inventory.csv",
+  "recommended_main_label_column": "label_family4",
+  "recommended_main_condition_column": "condition_id",
+  "recommended_main_concept_column": "concept_main_condition",
+  "available_label_columns": [
+    "label_binary",
+    "label_family4",
+    "label_code32"
+  ],
+  "file_unit": "one .mat measurement record",
+  "file_key_column": "file_key",
+  "raw_signal_file_relative_path_column": "relative_path",
+  "n_records": 2560,
+  "n_label_family4": 4,
+  "n_conditions": 4,
+  "n_main_concepts": 16,
+  "n_test_rows_used": 0,
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "issues": [],
+  "warnings": [],
+  "label_policy_reason": "label_family4 gives a conservative 4-class Paderborn external task (healthy / KA / KI / KB families). label_code32 is retained for audit but not recommended as main task because it may become bearing-instance identification. label_binary is retained as a coarse sanity task but is too simple for the main coverage-risk protocol.",
+  "input_hashes": {
+    "09A_inventory_csv": "952723287b4f8be6a62af76ee77daefbaf85908cddd9a3284042e15430d5694d"
+  },
+  "data_outputs": {
+    "metadata_contract_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\01_metadata\\paderborn_metadata_contract.csv",
+    "label_condition_lock_json": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\06_locks\\paderborn_label_condition_contract_lock.json",
+    "metadata_contract_sha256": "c746e0d0cf5bc01bcac44d0eca236ecacb1fca7d560dff3ceb92bc4aba06c335",
+    "label_condition_lock_sha256": "1a044d9387952c101b1eccb25dd6a8148fbddde4a3c08b90f3b4d63d848ca293"
+  },
+  "result_outputs": {
+    "metadata_contract_copy": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09B_Paderborn_label_condition_contract_lock\\01_paderborn_metadata_contract.csv",
+    "audit_summary": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09B_Paderborn_label_condition_contract_lock\\01_contract_audit_summary.csv",
+    "label_family4_condition_counts": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\tables\\V5_09B_Paderborn_label_condition_contract_lock\\06_label_family4_condition_counts.csv",
+    "decision": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\Paderborn\\09_paderborn_replication\\main\\results\\V5_09B_Paderborn_label_condition_contract_lock\\02_label_condition_contract_decision.json"
+  }
+}

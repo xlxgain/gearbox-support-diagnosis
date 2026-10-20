@@ -1,0 +1,6 @@
+﻿anchor_id,discussion_point,evidence_source,status
+EXT-D1,"External support should test regime specificity, not universal average accuracy.",05D dataset role summary.,supported_boundary
+EXT-D2,Aalto is a positive or partial-positive stress case where class/health imbalance and coverage repair matter.,05B/05D trend table and claim gate.,supported
+EXT-D3,Paderborn is a saturation-boundary case where low BSM risk and flat intervention response are expected.,05C saturation audit and 05D claim gate.,supported
+EXT-D4,External dataset-native concept remapping is essential before interpreting coverage-risk.,05A contract audit + 05D role summary.,protocol_boundary
+EXT-D5,"Low external absolute accuracy should be read through domain gap vs coverage gap, not as CRF failure.",External role summary and saturation audit.,discussion_boundary

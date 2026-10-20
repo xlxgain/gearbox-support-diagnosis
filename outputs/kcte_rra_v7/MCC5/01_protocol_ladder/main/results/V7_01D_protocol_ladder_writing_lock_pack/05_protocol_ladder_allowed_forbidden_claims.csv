@@ -1,0 +1,13 @@
+﻿claim_type,claim,recommended_location
+allowed,Protocol ladder is a reliability audit chain that progressively tightens evaluation assumptions.,Main text
+allowed,R1 window-random can produce an optimistic file-level reliability illusion when same-file windows leak across train/eval.,Main text
+allowed,R2 strict file-level countercheck reduces the optimistic claim compared with leaked R1 file aggregation.,Main text
+allowed,R3 random small-file selection exposes support fracture and unstable reliability.,Main text
+allowed,R4 CBI preview removes complete blind spots and improves file-level metrics under the same budget.,Main text
+allowed,Label-uniform is a controlled baseline showing that CBI is not merely class balancing.,Main text / Supplement
+allowed,"BSM0, lowcov≤1, and support≥3 should be interpreted as distinct coverage dimensions under fixed budget.",Discussion
+forbidden,Do not present Protocol ladder as a new classifier.,Boundary
+forbidden,Do not claim R4 CBI is a deployable optimal sampler.,Boundary
+forbidden,Do not claim CBI fully repairs all coverage dimensions because lowcov/thickness trade-off remains.,Boundary
+forbidden,Do not use window-random R1 as formal file-level reliability evidence.,Boundary
+forbidden,Do not claim test data was used for selection or BSM target; it was explicitly excluded.,Boundary

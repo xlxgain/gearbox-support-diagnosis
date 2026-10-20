@@ -1,0 +1,6 @@
+﻿anchor_id,discussion_point,evidence_source,status
+FA-D1,CBI changes support structure; Failure Anatomy validates whether risk enters error structure.,04F core claims.,supported
+FA-D2,Do not turn intervention gains into single-file rescue stories.,04F core claims / module boundary.,boundary
+FA-D3,CDM converts inspected deficiency into known-risk action vocabulary.,04_cdm_three_layer_diagnosis_table.csv.,supported
+FA-D4,"MCC5 and external datasets should be contrasted by boundary type, not collapsed into a single external score.",05_cross_dataset_boundary_table.csv.,supported
+FA-D5,"Residuals and feature-space gaps are secondary/refined boundaries, not proof that metadata coverage explains everything.",04F claim gate.,supported_refined

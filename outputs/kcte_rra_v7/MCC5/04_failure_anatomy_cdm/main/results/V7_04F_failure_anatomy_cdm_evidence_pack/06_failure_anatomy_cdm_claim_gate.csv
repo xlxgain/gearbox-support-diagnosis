@@ -1,0 +1,6 @@
+﻿claim,status,evidence,caveat
+Failure Anatomy / CDM evidence pack has all required upstream modules,PASS,"module_status=[{'module': '04B_error_concentration_negative_controls', 'overall_status': 'PASS'}, {'module': '04C_multirun_probability_anatomy', 'overall_status': 'PASS'}, {'module': '04D2_thin_support_refinement', 'overall_status': 'PASS'}, {'module': '04E_limited_feature_residual_boundary', 'overall_status': 'PASS'}]",04D1 is intentionally absorbed through 04D2/04E boundary refinement.
+Paper-ready core claims are available,PASS,n_core_claims=6; n_PASS=6,Use caveats in the table; do not overclaim causality.
+MCC5 CDM boundary is support-thickness-first,PASS,"boundary_counts={'support_thickness_deficit_dominant': 6, 'limited_representation_gap_in_covered_residual': 3}","Limited covered residual subset can be discussed as secondary, not dominant."
+Three-layer CDM action vocabulary is ready,PASS,"补齐/补广, 补厚, 补强 are mapped to measurable evidence signatures and representative cases.","Frame as audit-guided intervention direction, not a guarantee of accuracy."
+Cross-dataset boundary contrast is ready,PASS,n_dataset_roles=3,Do not collapse datasets into one averaged external score.

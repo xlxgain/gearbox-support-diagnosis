@@ -1,0 +1,34 @@
+{
+  "module": "external",
+  "return_code": 0,
+  "status": "PASS",
+  "tables": [
+    {
+      "table": "01_external_stage_compact_table.csv",
+      "status": "PASS",
+      "rows": 4
+    },
+    {
+      "table": "02_external_paper_table.csv",
+      "status": "PASS",
+      "rows": 4
+    },
+    {
+      "table": "03_external_dataset_role_summary.csv",
+      "status": "PASS",
+      "rows": 2
+    },
+    {
+      "table": "04_external_combined_claim_gate.csv",
+      "status": "PASS",
+      "rows": 4
+    }
+  ],
+  "rendered_png": [
+    "fig_EXT3_macro_f1_chain.png",
+    "fig_EXT4_bsm0_chain.png",
+    "fig_EXT5_density_risk_chain.png"
+  ],
+  "training_executed": false,
+  "final_paper_numbering_confirmed": false
+}

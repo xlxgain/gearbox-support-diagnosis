@@ -1,0 +1,10 @@
+﻿classifier,fraction,budget,n_persistent_rows,right_covered_ge3_rate_weighted,right_thin_rate_weighted,mean_support_delta_weighted,rate_left_thin_to_right_covered_weighted,rate_left_thin_to_right_thin_weighted,residual_route_interpretation,recommended_next_step
+LightGBM,0.2,29,290,0.0,1.0,0.04482758620689655,0.0,1.0,unresolved_coverage_deficit_dominant,04E should be scoped as limited feature audit; keep coverage deficit as main residual
+LightGBM,0.4,58,137,0.0,1.0,0.1897810218978102,0.0,0.9708029197080292,unresolved_coverage_deficit_dominant,04E should be scoped as limited feature audit; keep coverage deficit as main residual
+LightGBM,0.6,86,91,0.04395604395604396,0.9560439560439561,0.42857142857142855,0.01098901098901099,0.7912087912087912,unresolved_coverage_deficit_dominant,04E should be scoped as limited feature audit; keep coverage deficit as main residual
+LogisticRegression,0.2,29,306,0.0,1.0,0.058823529411764705,0.0,1.0,unresolved_coverage_deficit_dominant,04E should be scoped as limited feature audit; keep coverage deficit as main residual
+LogisticRegression,0.4,58,150,0.0,1.0,0.10666666666666667,0.0,0.9733333333333334,unresolved_coverage_deficit_dominant,04E should be scoped as limited feature audit; keep coverage deficit as main residual
+LogisticRegression,0.6,86,158,0.03164556962025317,0.9683544303797469,0.27848101265822783,0.03164556962025317,0.7531645569620253,unresolved_coverage_deficit_dominant,04E should be scoped as limited feature audit; keep coverage deficit as main residual
+SVM_RBF,0.2,29,305,0.0,1.0,0.036065573770491806,0.0,1.0,unresolved_coverage_deficit_dominant,04E should be scoped as limited feature audit; keep coverage deficit as main residual
+SVM_RBF,0.4,58,143,0.0,1.0,0.07692307692307693,0.0,0.958041958041958,unresolved_coverage_deficit_dominant,04E should be scoped as limited feature audit; keep coverage deficit as main residual
+SVM_RBF,0.6,86,123,0.032520325203252036,0.967479674796748,0.22764227642276422,0.008130081300813009,0.7967479674796748,unresolved_coverage_deficit_dominant,04E should be scoped as limited feature audit; keep coverage deficit as main residual

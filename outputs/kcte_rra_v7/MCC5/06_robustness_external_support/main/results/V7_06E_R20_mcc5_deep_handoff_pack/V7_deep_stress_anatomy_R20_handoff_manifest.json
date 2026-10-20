@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "step": "V7_06E_R20_mcc5_deep_handoff_pack",
+  "created_at": "2026-05-20 22:52:41",
+  "project_root": "${ORIGINAL_ROOT}",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack",
+  "source_dirs": {
+    "06A": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06A_mcc5_rawsignal_cnn_stress_test_full_F40_R20_20260520_220934",
+    "06B": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06B_R20_mcc5_deep_bsm_anatomy_pack",
+    "06C": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06C_R20_mcc5_deep_tail_floor_bsm_response_audit",
+    "06D": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06D_R20_mcc5_deep_writing_lock_pack"
+  },
+  "paper_position": "Deep stress anatomy + Discussion evidence anchor; not a new deep method.",
+  "paper_verdict": "PARTIAL_POSITIVE_STRESS_TEST_LOCKED_FOR_WRITING",
+  "key_files_index": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack\\01_deep_handoff_master_index.csv",
+  "claim_status_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack\\02_deep_handoff_claim_status.csv",
+  "table_registry_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack\\03_deep_handoff_table_registry.csv",
+  "discussion_anchor_registry_csv": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack\\04_deep_discussion_anchor_registry.csv",
+  "source_brief_md": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack\\V7_deep_stress_anatomy_source_brief.md",
+  "key_numbers_json": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\06_robustness_external_support\\main\\results\\V7_06E_R20_mcc5_deep_handoff_pack\\05_deep_handoff_key_numbers.json",
+  "n_indexed_files": 23,
+  "n_missing_files": 0,
+  "missing_files": [],
+  "allowed_summary": [
+    "CBI removes complete blind spots and reduces density-risk under raw-signal neural models.",
+    "Average file-level metrics improve under CBI for TinyCNN and TinyResNet.",
+    "Fixed-budget breadth-density trade-off remains visible.",
+    "Zero-recall tail floors remain; G-mean/min-recall are not solved.",
+    "BSM-guided supervision is an outlook only, not validated in this paper."
+  ],
+  "forbidden_summary": [
+    "No new deep-learning method claim.",
+    "No SOTA neural benchmark claim.",
+    "No claim that CBI fully solves zero-recall or tail-class collapse.",
+    "No claim that BSM-guided GAN/PINN/group-DRO has been implemented or validated."
+  ]
+}

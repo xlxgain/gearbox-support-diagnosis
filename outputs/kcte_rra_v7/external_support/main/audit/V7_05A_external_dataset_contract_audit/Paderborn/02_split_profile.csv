@@ -1,0 +1,4 @@
+﻿split,n_rows,n_files,n_labels,n_condition_id,n_label_condition_concepts
+test,14888,479,4,4,16
+train_pool,49676,1600,4,4,16
+val,14921,480,4,4,16

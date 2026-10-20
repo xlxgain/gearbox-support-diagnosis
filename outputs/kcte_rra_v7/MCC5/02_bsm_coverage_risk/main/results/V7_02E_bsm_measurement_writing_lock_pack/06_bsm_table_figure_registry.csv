@@ -1,0 +1,7 @@
+﻿item_id,source_file,recommended_location,purpose
+Table_BSM_1,01_bsm_measurement_main_summary_table.csv,Main text,Core BSM-error association across F20/F40/F60.
+Table_BSM_2,02_bsm_support_bucket_gradient_table.csv,Main text or Supplement,Wrong-rate gradient by support bucket.
+Table_BSM_3,03_bsm_negative_control_table.csv,Supplement / compact main,Negative-control evidence for concept-family specificity.
+Table_BSM_4,04_bsm_claim_lock.csv,Internal writing lock,Allowed evidence strength and caveats.
+Figure_BSM_1,01 + 02 tables,Main text,BSM risk stratification and support-gradient plot.
+Figure_BSM_2,03 table,Supplement,Negative-control concept-family comparison.

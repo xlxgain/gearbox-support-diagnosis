@@ -1,0 +1,6 @@
+﻿claim,status,evidence,caveat
+Feature residual audit bank is available,PASS,n_bank_rows=8640,Rows are transition-repeat records joined with right-selector feature-space support.
+MCC5 persistent residual remains support-thickness dominated,PASS,persistent mean right support=1.1550; persistent thin_unresolved_no_improvement=0.5901,"This keeps MCC5 in the 补厚 boundary, not a full 补强 boundary."
+Feature-space difficulty is quantified as a secondary residual signal,PASS,persistent-rescued Δnn_same_label_dist=0.6617; Δsame_label_weak=0.0251,"If PARTIAL, do not use feature-space as a main MCC5 explanation."
+Right-covered persistent residual subset is explicitly bounded,PASS,right-covered persistent rows=13,"If small, covered feature-space residual is only a limited audit, not the main claim."
+CDM boundary diagnosis is support-thickness-first for MCC5,PASS,"diagnosis_counts={'support_thickness_deficit_dominant': 6, 'limited_representation_gap_in_covered_residual': 3}","Use Paderborn, not MCC5, as the main representation-strength boundary case."

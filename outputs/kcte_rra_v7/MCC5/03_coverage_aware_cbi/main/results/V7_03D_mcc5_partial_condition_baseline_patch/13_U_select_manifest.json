@@ -1,0 +1,75 @@
+{
+  "dataset": "MCC5",
+  "step": "V7_03D_partial_condition_baseline_patch",
+  "role": "U_select and candidate-pool audit for coverage-aware CBI patch",
+  "concept_definition": {
+    "full_lsl_concept_cols": [
+      "label_8class",
+      "speed_condition",
+      "load_condition"
+    ],
+    "partial_patch_selectors": [
+      "label_speed_balanced_random",
+      "label_load_balanced_random"
+    ],
+    "label_speed_cols": [
+      "label_8class",
+      "speed_condition"
+    ],
+    "label_load_cols": [
+      "label_8class",
+      "load_condition"
+    ]
+  },
+  "candidate_pool": {
+    "allowed_splits": [
+      "train_pool",
+      "train"
+    ],
+    "file_col": "file_name",
+    "split_col": "effective_split",
+    "n_candidate_files": 144,
+    "n_val_files": 48,
+    "n_full_lsl_concepts_in_candidate_pool": 48,
+    "split_counts": {
+      "train_pool": 144
+    }
+  },
+  "budgets": {
+    "0.2": 29,
+    "0.4": 58,
+    "0.6": 86
+  },
+  "fractions": [
+    0.2,
+    0.4,
+    0.6
+  ],
+  "selectors": [
+    "label_speed_balanced_random",
+    "label_load_balanced_random"
+  ],
+  "classifiers": [
+    "LightGBM",
+    "SVM_RBF",
+    "LogisticRegression"
+  ],
+  "repeats": 20,
+  "inputs": {
+    "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\05_feature_sets\\main_gearbox_xyz\\C63_no_constant_time.csv",
+    "feature_csv_sha256": "0cbaa5475a097a4b1a1339af551669df6a5b67d83165347855f0bb0051f3e108",
+    "split_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\02_splits\\fixed_split_assignments.csv",
+    "split_csv_sha256": "ccd177b637b4093abbb539eb8bedca9b2160132c7540292e4b603085c7ce373b",
+    "old_03b_metric_by_run_read_only": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03B_mcc5_samebudget_selector_3clf_3budget_parallel\\06_metric_by_run_with_bsm.csv",
+    "old_03b_metric_by_run_sha256": "54cfaaf4fc102c49622a2bbd6a980e7d968f85a0b7ca8d9e1c6ea4c23ce4e145"
+  },
+  "leakage_policy": {
+    "selection_uses_val_files": false,
+    "selection_uses_test_files": false,
+    "selection_uses_val_labels_as_targets": false,
+    "selection_uses_test_metrics": false,
+    "previous_outputs_used_for_training": false,
+    "previous_03b_used_only_for_combined_posthoc_summary": true
+  },
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\03_coverage_aware_cbi\\main\\results\\V7_03D_mcc5_partial_condition_baseline_patch"
+}

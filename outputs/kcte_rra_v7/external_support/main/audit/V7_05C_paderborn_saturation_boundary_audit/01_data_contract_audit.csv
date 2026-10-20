@@ -1,0 +1,11 @@
+﻿check,status,value,expected,comment
+file_col,PASS,record_id,record_id,Paderborn should use record_id as file-level unit.
+label_col,PASS,label_family4,label_family4,
+condition_col,PASS,condition_id,condition_id,
+feature_col_count,PASS,63,63,
+n_records,PASS,2559,about 2559,
+split_values,PASS,"{'train_pool': 1600, 'val': 480, 'test': 479}",train_pool/val present,
+n_labels,PASS,4,4 label_family4 classes,
+n_conditions,PASS,4,4 condition_id levels,
+n_concepts,PASS,16,16 label_family4 × condition_id concepts,
+bearing_code_disjoint,PASS,"[{'pair': 'test|train_pool', 'n_overlap': 0, 'examples': ''}, {'pair': 'test|val', 'n_overlap': 0, 'examples': ''}, {'pair': 'train_pool|val', 'n_overlap': 0, 'examples': ''}]",zero overlap between splits,

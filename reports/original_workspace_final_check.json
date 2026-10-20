@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "guarded_original_files": 1104,
+  "guarded_original_changes": 0,
+  "source": "reports/candidate_checks.json original_verification",
+  "MCC5_C63_hash_after_smoke_unchanged": true,
+  "original_write_operations": 0,
+  "all_experiment_outputs_in_candidate_runs": true
+}

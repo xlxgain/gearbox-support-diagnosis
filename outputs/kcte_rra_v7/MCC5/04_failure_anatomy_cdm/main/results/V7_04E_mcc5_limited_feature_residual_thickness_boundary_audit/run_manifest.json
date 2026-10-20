@@ -1,0 +1,33 @@
+{
+  "project": "kcte_rra_v7",
+  "step": "V7_04E_mcc5_limited_feature_residual_thickness_boundary_audit",
+  "created_at_utc": "2026-05-17T07:26:20+00:00",
+  "status": "PASS",
+  "root": "${ORIGINAL_ROOT}",
+  "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\05_feature_sets\\main_gearbox_xyz\\C63_no_constant_time.csv",
+  "feature_csv_sha256": "0cbaa5475a097a4b1a1339af551669df6a5b67d83165347855f0bb0051f3e108",
+  "dir_04a": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank",
+  "dir_04d2": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04D2_mcc5_thin_support_refinement_audit",
+  "selected_path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04A_mcc5_failure_anatomy_file_state_bank\\02_selected_assignments_unified.csv",
+  "selected_sha256": "a82891a176296229f8215a72426cfc00f1b150db13ed06b4fa3a088c962fbcd2",
+  "refine_path": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04D2_mcc5_thin_support_refinement_audit\\01_thin_support_refinement_bank.csv",
+  "refine_sha256": "78c4361e74e8223eabb2de64db5b8434f402ae11f7723d69a38c6262a7158521",
+  "out_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v7\\MCC5\\04_failure_anatomy_cdm\\main\\results\\V7_04E_mcc5_limited_feature_residual_thickness_boundary_audit",
+  "file_col": "file_name",
+  "n_feature_cols": 63,
+  "knn_k": 5,
+  "n_file_vectors": 240,
+  "n_feature_gap_rows": 5760,
+  "n_bank_rows": 8640,
+  "n_state_summary_rows": 36,
+  "n_diagnosis_rows": 9,
+  "claim_status_counts": {
+    "PASS": 5
+  },
+  "training_run": false,
+  "feature_extraction_done": false,
+  "split_created": false,
+  "uses_test_for_selection": false,
+  "uses_test_for_training": false,
+  "input_policy": "Reads current V7_04A/04D2 outputs and raw-locked C63 feature table only; no V5/V6 result outputs."
+}

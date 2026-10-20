@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-10 13:47:44",
+  "project": "kcte_rra_v5",
+  "dataset": "MCC5",
+  "step": "V5-03E0_coverage_branch_quarantine_and_lock",
+  "apply": true,
+  "formal_mainline_coverage_protocol": null,
+  "formal_mainline_status": "NOT_LOCKED_YET",
+  "candidate_mainline_protocol": "constrained_dg_formula2_candidate",
+  "candidate_branch": "exp_03E_constrained_DG_formula2_candidate",
+  "candidate_branch_status": "BRANCH_UNDER_VALIDATION_NOT_MAINLINE",
+  "ended_branches": [
+    {
+      "branch": "exp_A_lexicographic_density_guarded_ended",
+      "status": "ENDED_EXPERIMENT_BRANCH",
+      "reason": "A-series implementation is lexicographic/priority greedy and no longer strict enough for final formula-driven paper method.",
+      "allowed_use": "historical comparison only; do not read as formal mainline input"
+    },
+    {
+      "branch": "exp_D_formula1_weighted_objective_audit",
+      "status": "FORMULA1_AUDIT_BRANCH",
+      "reason": "Formula1 is replaced by constrained DG Formula 2.0.",
+      "allowed_use": "objective consistency history only; do not read as formal mainline input"
+    }
+  ],
+  "dg2_candidate_policy": {
+    "protocol": "constrained_dg_formula2_candidate",
+    "formula": "hard_label_guard + explicit_R0 + capped_density + mixed_concept_weights + feasibility_aware_greedy",
+    "initial_location_code": "${ORIGINAL_ROOT}\\experiments\\kcte_rra_v5\\MCC5\\exp_03E_constrained_DG_formula2_candidate\\code",
+    "initial_location_outputs": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\03_coverage_aware_control\\experiments\\exp_03E_constrained_DG_formula2_candidate\\results",
+    "promotion_required_checks": [
+      "test_files_used_for_selection = 0",
+      "objective-level coverage-risk not worse than A-series",
+      "LightGBM file_acc/macro-F1 no worse or negligibly lower",
+      "weak_file_acc/G-mean/health_recall/worst_class_recall not collapsed",
+      "SVM/Logistic trend not reversed",
+      "Failure anatomy not collapsed",
+      "parameter sensitivity stable"
+    ]
+  },
+  "remaining_forbidden_items": [],
+  "issues": []
+}

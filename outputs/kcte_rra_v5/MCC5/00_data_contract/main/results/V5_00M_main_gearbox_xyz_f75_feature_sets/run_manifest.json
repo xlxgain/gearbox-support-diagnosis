@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "created_at": "2026-05-09 18:50:31",
+  "project": "kcte_rra_v5",
+  "dataset": "MCC5",
+  "step": "V5-00M_main_gearbox_xyz_f75_feature_sets",
+  "root": "${ORIGINAL_ROOT}",
+  "input_main_sensor_contract": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\05_feature_sets\\main_sensor_contract.json",
+  "input_window_index": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\03_windows\\window_index.csv",
+  "data_dir": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\04_features\\main_gearbox_xyz",
+  "feature_set_dir": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\MCC5\\05_feature_sets\\main_gearbox_xyz",
+  "output_dir": "${ORIGINAL_ROOT}\\outputs\\kcte_rra_v5\\MCC5\\00_data_contract\\main\\results\\V5_00M_main_gearbox_xyz_f75_feature_sets",
+  "n_jobs": 16,
+  "main_sensor_group": "gearbox_xyz",
+  "main_sensors": [
+    "gearbox_vibration_x",
+    "gearbox_vibration_y",
+    "gearbox_vibration_z"
+  ],
+  "n_file_tasks": 240,
+  "n_task_fail": 0,
+  "n_feature_sets": 4,
+  "main_status": "MAIN_GEARBOX_XYZ_FEATURE_SETS_READY"
+}

@@ -1,0 +1,14 @@
+﻿column_norm,column_name,inferred_role,n_files,numeric_file_count,sample_non_na_mean
+acc1,acc1,candidate_vibration_accelerometer,425,425,256.0
+acc2,acc2,candidate_vibration_accelerometer,425,425,256.0
+acc3,acc3,candidate_vibration_accelerometer,425,425,256.0
+acc4,acc4,candidate_vibration_accelerometer,425,425,256.0
+enc1_ang,enc1_ang,candidate_numeric_signal,425,425,256.0
+enc2_ang,enc2_ang,candidate_numeric_signal,425,425,256.0
+enc3_ang,enc3_ang,candidate_numeric_signal,425,425,256.0
+enc4_ang,enc4_ang,candidate_numeric_signal,425,425,256.0
+enc5_ang,enc5_ang,candidate_numeric_signal,425,425,256.0
+time,time,time_or_index,425,425,256.0
+torq1,Torq1,candidate_numeric_signal,425,425,256.0
+torq2,Torq2,candidate_numeric_signal,425,425,256.0
+unnamed_0,Unnamed: 0,candidate_numeric_signal,425,425,256.0

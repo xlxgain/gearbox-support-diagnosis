@@ -1,0 +1,9 @@
+{
+  "formal_top3_sensors": [
+    "gearbox_vibration_y",
+    "gearbox_vibration_x",
+    "gearbox_vibration_z"
+  ],
+  "formal_group_name": "gearbox_xyz",
+  "rule": "top-3 by train-only sensor_score ranking; validation only for sanity audit"
+}

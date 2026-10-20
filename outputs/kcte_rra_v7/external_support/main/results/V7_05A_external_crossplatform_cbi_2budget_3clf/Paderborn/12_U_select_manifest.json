@@ -1,0 +1,46 @@
+{
+  "dataset": "Paderborn",
+  "step": "V7_05A_external_crossplatform_cbi_2budget_3clf",
+  "role": "external cross-platform CBI/BSM validation",
+  "feature_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\04_features\\paderborn_C63_native_time_wpt_w8192_s8192.csv",
+  "feature_csv_sha256": "f80562fe8ee14a10b03727df94e2f0ffb6acf906b8e6000b1864533f09e3d31f",
+  "split_csv": "${ORIGINAL_ROOT}\\data\\kcte_rra_v5\\Paderborn\\02_splits\\paderborn_fixed_split_assignments.csv",
+  "split_csv_sha256": "fce5df11fdd56363826b93fcc6f285c7f9c938af4c6e75c72250c6df2e6961d8",
+  "file_col": "record_id",
+  "label_col": "label_family4",
+  "split_col": "effective_split",
+  "condition_cols": [
+    "condition_id"
+  ],
+  "feature_set_name": "C63_native_time_wpt_w8192_s8192_SIGNAL_OK",
+  "n_feature_cols": 63,
+  "n_train_pool_files": 1600,
+  "n_val_files": 480,
+  "n_labels": 4,
+  "n_concepts_train_pool": 16,
+  "fractions": [
+    0.2,
+    0.4
+  ],
+  "budgets": {
+    "0.2": 320,
+    "0.4": 640
+  },
+  "selectors": [
+    "random_budget",
+    "label_uniform_random",
+    "cbi_lucf_v1"
+  ],
+  "classifiers": [
+    "LightGBM",
+    "SVM_RBF",
+    "LogisticRegression"
+  ],
+  "repeats": 20,
+  "seed_base": 20260514,
+  "U_select_source": "train_pool",
+  "selection_uses_val_or_test": false,
+  "test_used_for_selection": false,
+  "test_used_for_training": false,
+  "test_used_for_tuning": false
+}

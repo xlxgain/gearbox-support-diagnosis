@@ -1,0 +1,17 @@
+﻿fraction,protocol,small_split,count
+0.2,coverage_aware,test,1440
+0.2,coverage_aware,train,870
+0.2,coverage_aware,unused_train_pool,3450
+0.2,coverage_aware,val,1440
+0.2,random,test,1440
+0.2,random,train,870
+0.2,random,unused_train_pool,3450
+0.2,random,val,1440
+0.4,coverage_aware,test,1440
+0.4,coverage_aware,train,1740
+0.4,coverage_aware,unused_train_pool,2580
+0.4,coverage_aware,val,1440
+0.4,random,test,1440
+0.4,random,train,1740
+0.4,random,unused_train_pool,2580
+0.4,random,val,1440

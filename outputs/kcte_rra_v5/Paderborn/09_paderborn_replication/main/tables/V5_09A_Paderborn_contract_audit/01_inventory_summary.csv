@@ -1,0 +1,11 @@
+﻿metric,value
+n_files_total,2624.0
+n_measurement_candidate_files,2560.0
+n_mat_files,2560.0
+n_csv_files,0.0
+n_top_dirs,32.0
+n_bearing_codes_prelim,32.0
+n_condition_ids_prelim,4.0
+n_unparsed_bearing_code_files,0.0
+n_unparsed_condition_files,0.0
+total_measurement_size_gb,20.82501470297575

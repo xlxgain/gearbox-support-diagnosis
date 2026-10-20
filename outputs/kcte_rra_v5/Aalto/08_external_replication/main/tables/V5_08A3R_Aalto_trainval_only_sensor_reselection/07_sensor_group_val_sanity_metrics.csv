@@ -1,0 +1,7 @@
+﻿group_name,sensors,n_sensors,n_features,val_window_acc,val_window_macro_f1,val_window_balanced_acc,val_file_acc,val_file_macro_f1
+top1_by_train_only_score,acc3,1,20,1.0,1.0,1.0,1.0,1.0
+top2_by_train_only_score,"acc3,acc4",2,40,1.0,1.0,1.0,1.0,1.0
+top3_by_train_only_score,"acc3,acc4,acc1",3,60,1.0,1.0,1.0,1.0,1.0
+top4_by_train_only_score,"acc3,acc4,acc1,acc2",4,80,1.0,1.0,1.0,1.0,1.0
+all_dataset_native_accelerometers,"acc1,acc2,acc3,acc4",4,80,1.0,1.0,1.0,1.0,1.0
+strict_core_rank_topk_stable,"acc3,acc1",2,40,1.0,1.0,1.0,1.0,1.0

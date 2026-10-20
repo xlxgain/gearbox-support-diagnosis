@@ -1,0 +1,13 @@
+﻿category,claim,where_to_write,evidence_anchor
+allowed,"The raw-signal CNN/TinyResNet experiment is an architecture-level stress test, not a neural-network benchmark.",Robustness 6.x method/setup paragraph,06A clean protocol gate; 06C paper_position
+allowed,CBI eliminates complete blind spots and reduces density-risk under raw-signal neural models.,Robustness 6.x result paragraph,06B tradeoff table; 06C D1
+allowed,"Average file-level reliability improves under CBI for both TinyCNN and TinyResNet, especially macro-F1, balanced accuracy, and wrong-file count.",Robustness main result table text,06A summary; 06B tradeoff table
+allowed,Coverage indicators are not interchangeable: breadth repair can coexist with adverse thickness movement under fixed budget.,Robustness anatomy paragraph / Discussion,06B breadth-density tradeoff; 06C D2
+allowed,Average reliability improvement can coexist with persistent zero-recall label floors under small-file raw-signal neural learning.,Robustness anatomy paragraph / Discussion,06C stress response map; D3
+allowed,TinyResNet improves average metrics over TinyCNN but does not automatically remove tail-recall failures.,Robustness architecture interaction paragraph,06B/06C architecture interaction
+outlook_only,"BSM may serve as a future navigation signal for group-robust losses, hard-concept thickening, and deficit-guided physical/generative supervision.",Discussion/Future outlook only,06C D5
+forbidden,The paper proposes a new deep-learning architecture or deep diagnostic method.,nowhere,not supported
+forbidden,CBI fully solves neural zero-recall/tail-class collapse.,nowhere,contradicted by 06B/06C zero-recall evidence
+forbidden,TinyResNet solves weak-class reliability failures.,nowhere,contradicted by architecture tail-floor evidence
+forbidden,BSM-guided GAN/PINN/group-DRO has been validated in this paper.,nowhere,outlook only; not implemented
+forbidden,The CNN experiment proves universal robustness or SOTA performance.,nowhere,not a benchmark; external scope limited

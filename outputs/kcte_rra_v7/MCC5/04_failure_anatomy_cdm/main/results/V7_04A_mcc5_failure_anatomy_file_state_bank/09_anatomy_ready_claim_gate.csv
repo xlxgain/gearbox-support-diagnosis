@@ -1,0 +1,7 @@
+﻿claim,status,evidence,caveat
+Unified file-state bank is non-empty,PASS,"n_file_state_rows=34560, n_unique_val_files=48",
+Every file-state row has BSM/support metadata,PASS,missing_support_rows=0,
+Primary selector pairing is complete for random/label-uniform/CBI,PASS,primary_present_rate=1.000; identical_val_file_set_rate=1.000,Failure Anatomy transitions require paired validation files.
+Transition bank is available for primary comparisons,PASS,"observed_transitions=['label_uniform_to_cbi', 'random_to_cbi', 'random_to_label_uniform']",
+20/40/60 budget levels are available for MCC5 anatomy,PASS,"fractions=[0.2, 0.4, 0.6]","If REVIEW, anatomy can still proceed but budget-response interpretation must be limited."
+Selected assignments and support bank are available,PASS,"n_selected_rows=13840, n_support_rows=11520, selected_outside_val_check=0",

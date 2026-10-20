@@ -1,0 +1,10 @@
+﻿item,value
+raw_manifest_path,${ORIGINAL_ROOT}\data\kcte_rra_v5\MCC5\00_raw\raw_manifest.csv
+raw_manifest_rows,240
+raw_manifest_unique_files,240
+window_index_path,${ORIGINAL_ROOT}\data\kcte_rra_v5\MCC5\03_windows\window_file_audit.csv
+window_rows,240
+window_unique_files,240
+window_per_file_min,1
+window_per_file_mean,1.0
+window_per_file_max,1
