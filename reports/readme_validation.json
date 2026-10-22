@@ -1,0 +1,227 @@
+{
+  "date": "2026-10-20",
+  "platform": "win32",
+  "python": "3.13.14",
+  "fresh_virtual_environment": true,
+  "training_executed": false,
+  "dependency_versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "PyWavelets": "1.10.0",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "tabulate": "0.10.0"
+  },
+  "executed_checks": [
+    {
+      "command": "python -B -m unittest discover -s tests -v",
+      "status": "PASS",
+      "return_code": 0,
+      "log": "runs/readme-validation/unit-tests.txt"
+    },
+    {
+      "command": "python -B tools/check_candidate.py",
+      "status": "PASS",
+      "return_code": 0,
+      "log": "runs/readme-validation/candidate-check.txt"
+    },
+    {
+      "command": "python -B tools/show_baseline.py",
+      "status": "PASS",
+      "return_code": 0,
+      "log": "runs/readme-validation/baseline.txt"
+    },
+    {
+      "command": "python -B tools/rebuild_results.py --tag readme-offline",
+      "status": "PASS",
+      "return_code": 0,
+      "log": "runs/readme-validation/offline.txt"
+    },
+    {
+      "command": "python -B tools/rebuild_legacy_assets.py --module cbi --tag readme-cbi",
+      "status": "PASS",
+      "return_code": 0,
+      "log": "runs/readme-validation/cbi.txt"
+    },
+    {
+      "command": "python -B tools/rebuild_legacy_assets.py --module external --tag readme-external",
+      "status": "PASS",
+      "return_code": 0,
+      "log": "runs/readme-validation/external.txt"
+    },
+    {
+      "command": "python -B tools/run_experiment.py --help",
+      "status": "PASS",
+      "return_code": 0,
+      "log": "runs/readme-validation/experiment-help.txt"
+    },
+    {
+      "command": "python -B tools/prepare_data.py --help",
+      "status": "PASS",
+      "return_code": 0,
+      "log": "runs/readme-validation/preparation-help.txt"
+    }
+  ],
+  "readme_sha256": "c90e1ff356c6e0f4aa7b703274606dd0b8604c9f8d493bc92b3916d00eb1eed6",
+  "command_review": [
+    {
+      "command": "python -m venv .venv",
+      "status": "PASS",
+      "evidence": "Created a new local virtual environment; exit code 0."
+    },
+    {
+      "command": ".\\.venv\\Scripts\\Activate.ps1",
+      "status": "PASS",
+      "evidence": "Executed in PowerShell before editable installation and pip check; exit code 0."
+    },
+    {
+      "command": "source .venv/bin/activate",
+      "status": "NOT_EXECUTED",
+      "evidence": "Standard POSIX activation instruction; only Windows was exercised."
+    },
+    {
+      "command": "python -m pip install --index-url https://pypi.org/simple -r requirements.txt",
+      "status": "PASS",
+      "evidence": "Fresh environment dependency installation completed; exit code 0."
+    },
+    {
+      "command": "python -m pip install --index-url https://pypi.org/simple -e . --no-deps",
+      "status": "PASS",
+      "evidence": "Editable wheel built and installed in the fresh environment; exit code 0."
+    },
+    {
+      "command": "python -m pip check",
+      "status": "PASS",
+      "evidence": "No broken requirements found; exit code 0."
+    },
+    {
+      "command": "python -c \"from pathlib import Path; p=Path('configs/paths.local.json'); p.exists() or p.write_bytes(Path('configs/paths.example.json').read_bytes())\"",
+      "status": "PASS",
+      "evidence": "Executed in PowerShell and in an isolated temporary directory: copies the template byte for byte when absent and preserves an existing configuration."
+    },
+    {
+      "command": "python -B tools/prepare_data.py --dataset MCC5 --paths configs/paths.local.json --tag mcc5-inventory",
+      "status": "CLI_ARGUMENTS_CHECKED_EXECUTION_NOT_RUN",
+      "evidence": "Actual argparse entry point parsed the command with configuration and input resolution mocked. No raw inventory executed."
+    },
+    {
+      "command": "python -B -m unittest discover -s tests -v",
+      "status": "PASS",
+      "evidence": "runs/readme-validation/unit-tests.txt"
+    },
+    {
+      "command": "python -B tools/check_candidate.py",
+      "status": "PASS",
+      "evidence": "runs/readme-validation/candidate-check.txt"
+    },
+    {
+      "command": "python -B tools/show_baseline.py",
+      "status": "PASS",
+      "evidence": "runs/readme-validation/baseline.txt"
+    },
+    {
+      "command": "python -B tools/rebuild_results.py --tag readme-offline",
+      "status": "PASS",
+      "evidence": "runs/readme-validation/offline.txt"
+    },
+    {
+      "command": "python -B tools/run_experiment.py mcc5 --paths configs/paths.local.json --verify-inputs",
+      "status": "CLI_ARGUMENTS_CHECKED_EXECUTION_NOT_RUN",
+      "evidence": "Actual argparse entry point parsed the command with the execution function mocked. No inputs verified or models trained.",
+      "parsed_entry": "mcc5",
+      "parsed_mode": "smoke",
+      "execution_requested": false
+    },
+    {
+      "command": "python -B tools/run_experiment.py mcc5 --paths configs/paths.local.json --tag mcc5-smoke --smoke-selectors cbi_lucf_v1 label_uniform_random --execute",
+      "status": "CLI_ARGUMENTS_CHECKED_EXECUTION_NOT_RUN",
+      "evidence": "Actual argparse entry point parsed the command with the execution function mocked. No inputs verified or models trained.",
+      "parsed_entry": "mcc5",
+      "parsed_mode": "smoke",
+      "execution_requested": true,
+      "prior_execution_evidence": "reports/real_data_smoke.json: PASS; two MCC5 LightGBM tasks; no rerun in this README revision."
+    },
+    {
+      "command": "python -B tools/run_experiment.py mcc5 --paths configs/paths.local.json --tag mcc5-full --mode full --execute",
+      "status": "CLI_ARGUMENTS_CHECKED_EXECUTION_NOT_RUN",
+      "evidence": "Actual argparse entry point parsed the command with the execution function mocked. No inputs verified or models trained.",
+      "parsed_entry": "mcc5",
+      "parsed_mode": "full",
+      "execution_requested": true
+    },
+    {
+      "command": "python -B tools/run_experiment.py external --dataset Aalto --paths configs/paths.local.json --tag aalto-full --mode full --execute",
+      "status": "CLI_ARGUMENTS_CHECKED_EXECUTION_NOT_RUN",
+      "evidence": "Actual argparse entry point parsed the command with the execution function mocked. No inputs verified or models trained.",
+      "parsed_entry": "external",
+      "parsed_mode": "full",
+      "execution_requested": true
+    },
+    {
+      "command": "python -B tools/run_experiment.py external --dataset Paderborn --paths configs/paths.local.json --tag paderborn-full --mode full --execute",
+      "status": "CLI_ARGUMENTS_CHECKED_EXECUTION_NOT_RUN",
+      "evidence": "Actual argparse entry point parsed the command with the execution function mocked. No inputs verified or models trained.",
+      "parsed_entry": "external",
+      "parsed_mode": "full",
+      "execution_requested": true
+    },
+    {
+      "command": "python -m pip install --index-url https://pypi.org/simple -r requirements-deep.txt",
+      "status": "NOT_EXECUTED",
+      "evidence": "File exists and includes requirements.txt plus torch>=2.2,<3. Optional PyTorch installation and deep fitting were not run."
+    },
+    {
+      "command": "python -B tools/run_experiment.py deep --paths configs/paths.local.json --verify-inputs",
+      "status": "CLI_ARGUMENTS_CHECKED_EXECUTION_NOT_RUN",
+      "evidence": "Actual argparse entry point parsed the command with the execution function mocked. No inputs verified or models trained.",
+      "parsed_entry": "deep",
+      "parsed_mode": "smoke",
+      "execution_requested": false
+    },
+    {
+      "command": "python -B tools/run_experiment.py deep --paths configs/paths.local.json --tag deep-full --mode full --execute",
+      "status": "CLI_ARGUMENTS_CHECKED_EXECUTION_NOT_RUN",
+      "evidence": "Actual argparse entry point parsed the command with the execution function mocked. No inputs verified or models trained.",
+      "parsed_entry": "deep",
+      "parsed_mode": "full",
+      "execution_requested": true
+    },
+    {
+      "command": "python -B tools/rebuild_legacy_assets.py --module cbi --tag readme-cbi",
+      "status": "PASS",
+      "evidence": "runs/readme-validation/cbi.txt"
+    },
+    {
+      "command": "python -B tools/rebuild_legacy_assets.py --module external --tag readme-external",
+      "status": "PASS",
+      "evidence": "runs/readme-validation/external.txt"
+    }
+  ],
+  "numerical_results": {
+    "offline_checks": 9,
+    "offline_status": "PASS",
+    "legacy_table_checks": 10,
+    "legacy_png_files": 6,
+    "offline_pdf_files": 3
+  },
+  "self_review": {
+    "local_links": 9,
+    "broken_local_links": [],
+    "directory_entries": 16,
+    "documented_offline_output_files_checked": 12,
+    "section_count": 10,
+    "private_paths_or_removed_internal_topics_in_readme": false,
+    "provider_links_match_dataset_documentation": true,
+    "remote_link_availability_checked": false,
+    "algorithm_or_historical_result_changes": false,
+    "original_project_accessed_or_modified": false
+  },
+  "notes": [
+    "The preconfigured package mirror failed to resolve numpy. The explicit PyPI installation in README succeeded.",
+    "Detailed execution logs and regenerated outputs are local files under ignored runs/; this report preserves the command outcomes.",
+    "No additional model training was run. CLI argument checks are not training or input-verification passes."
+  ]
+}

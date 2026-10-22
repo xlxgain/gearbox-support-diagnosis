@@ -21,7 +21,7 @@ python -B tools/rebuild_legacy_assets.py --module external --tag my-external-ass
 `rebuild_results.py`只从已有文件级预测/逐次指标生成CSV、数值核对JSON及3张检查用PDF，写入新`runs/my-offline-check`。已有目录拒绝覆盖。无需原始数据、特征或PyTorch。新PDF不是已验证的论文最终版式。
 其中`rebuild_results.py`生成独立核算和PDF；两个`rebuild_legacy_assets.py`入口运行原03C/05D统计绘图代码，已核对10张CSV并生成6张原命名PNG，但不据此推断最终稿编号。
 
-实际通过环境为Python3.13.13/Windows，见`reports/`及`results/rebuilt/verification.json`。其他系统和全新环境仍需验证；`constraints-observed.txt`不是历史精确锁文件。
+本阶段在现有Python 3.13.14/Windows环境通过22项测试、安装检查和离线重建，未启动训练，见[本阶段验证记录](../reports/engineering_validation_20261022.json)。更早的全新环境安装记录单独保存在`reports/readme_validation.json`；Linux及Python 3.11的GitHub Actions已配置但尚未实际运行。`constraints-observed.txt`不是历史精确锁文件。
 
 ## 数据配置与smoke
 

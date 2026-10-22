@@ -2,9 +2,12 @@
 from __future__ import annotations
 import argparse
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from gearbox_support.paths import configuration, external
 
 
 def main():
@@ -12,12 +15,7 @@ def main():
     parser.add_argument('--paths', type=Path, default=ROOT / 'configs/paths.example.json')
     parser.add_argument('--entry', choices=['mcc5_03B', 'external_05A', 'mcc5_R20_FULL'], required=True)
     args = parser.parse_args()
-    config = json.loads(args.paths.read_text(encoding='utf-8'))
-    configured_root = Path(config['candidate_root'])
-    if not configured_root.is_absolute():
-        configured_root = ROOT / configured_root
-    if configured_root.resolve() != ROOT:
-        raise SystemExit('candidate_root must resolve to this candidate directory, never the original project.')
+    config = configuration(args.paths)
     required = []
     if args.entry == 'mcc5_03B':
         required = [('MCC5_C63', config['external_feature_csv']['MCC5'])]
@@ -29,18 +27,22 @@ def main():
                     for name in ['X_raw_windows_float32.npy', 'tensor_bank_index.csv']]
     checks = []
     for label, value in required:
-        path = Path(value) if value else None
-        if path is not None and not path.is_absolute():
-            path = ROOT / path
+        reason = None
+        try:
+            path = external(value, config)
+        except (ValueError, FileNotFoundError) as exc:
+            path = None
+            reason = str(exc)
         checks.append({'input': label, 'configured_path': str(path) if path else None,
                        'file_exists': bool(path and path.is_file()),
+                       'reason': reason,
                        'content_or_hash_checked': False})
     metadata = json.loads((ROOT / 'configs/entrypoints.json').read_text(encoding='utf-8'))
     entry = next(e for e in metadata['entries'] if e['id'] == args.entry)
     print(json.dumps({'entry': entry, 'input_checks': checks,
                       'input_paths_present': all(c['file_exists'] for c in checks),
                       'execution_enabled': False,
-                      'next_stage': 'Validate hashes, adapt legacy CLI/input paths and isolate outputs before any execution.',
+                      'next_stage': 'Use tools/run_experiment.py --verify-inputs for content checks; preflight checks presence only.',
                       'training_executed': False}, ensure_ascii=False, indent=2))
     return 0 if all(c['file_exists'] for c in checks) else 2
 

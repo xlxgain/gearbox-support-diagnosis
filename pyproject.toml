@@ -5,7 +5,17 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "gearbox-support-diagnosis"
 version = "0.1.0"
-description = "Research candidate for file-level training support, BSM and CBI in fault diagnosis"
+description = "File-level training support and coverage-aware selection for fault diagnosis"
+readme = "README.md"
+keywords = ["fault diagnosis", "gearbox", "file-level evaluation", "training support", "reproducible research"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
 requires-python = ">=3.11"
 dynamic = ["dependencies"]
 

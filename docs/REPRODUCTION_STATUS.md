@@ -1,5 +1,27 @@
 # Reproduction status and paper-source registry
 
+## Engineering verification: 22 October 2026
+
+The current [engineering report](../reports/engineering_validation_20261022.json)
+records 22 passing unit tests, editable installation and dependency checks,
+937 passing public-source/evidence hash checks, nine passing offline numerical
+checks, and ten matching tables from original 03C/05D scripts. Three PDF review
+plots and six PNG plots were generated in fresh `runs/` directories. A separate
+before/after check confirmed that all 984 files in the baseline source, data,
+output, result, configuration and provenance trees remained unchanged.
+
+This stage performed **no model training** and accessed no external dataset or
+original research workspace. Local checks used the existing Python 3.13.14
+Windows environment. The expanded Python 3.11/3.13 Linux/Windows CI matrix is
+configured but has not been run on GitHub. The earlier fresh-install and MCC5
+smoke records remain historical evidence, not new executions.
+
+The [paper–code map](PAPER_CODE_MAP.md) identifies components and saved evidence.
+Licensing and final citation metadata remain pending; no license grant, author
+identity, DOI or final numbered manuscript mapping has been invented.
+
+## Interpretation of the preserved records
+
 Four levels must not be conflated:
 
 1. **SAVED**: historical output preserved, with source SHA256.

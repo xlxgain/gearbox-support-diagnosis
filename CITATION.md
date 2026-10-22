@@ -7,5 +7,12 @@ Until the authors provide final bibliographic metadata, cite the underlying data
 using the providers' instructions in [docs/DATASETS.md](docs/DATASETS.md). Dataset
 citations do not replace a citation for this software or its associated paper.
 
-A valid CITATION.cff should be added after the authors approve the actual author
-names, paper title, release version and publication/repository identifiers.
+For a reproducibility record, retain the exact Git commit ID (`git rev-parse HEAD`),
+package version, entrypoint, input hashes and generated verification report.
+These identify the software and execution context but do not replace the paper's
+formal citation.
+
+`CITATION.cff` is intentionally absent: its required author metadata cannot yet
+be supplied accurately. Add a validated CFF file when actual software authors,
+the paper title and any publication/repository identifiers are confirmed. The
+package's `0.1.0` version is not a published release or a software DOI.

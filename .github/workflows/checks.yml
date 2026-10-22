@@ -1,17 +1,39 @@
 name: Lightweight checks (no datasets or training)
 on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
 jobs:
   offline:
     strategy:
       matrix:
         os: [ubuntu-latest, windows-latest]
+        python: ['3.11', '3.13']
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.13'
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: python -m pip install --upgrade pip
       - run: python -m pip install -r requirements.txt
+      - run: python -m pip install -e . --no-deps
+      - run: python -m pip check
       - run: python -B -m unittest discover -s tests -v
+      - run: python -B tools/check_candidate.py
       - run: python -B tools/rebuild_results.py --tag ci-offline
+      - run: python -B tools/rebuild_legacy_assets.py --module cbi --tag ci-cbi
+      - run: python -B tools/rebuild_legacy_assets.py --module external --tag ci-external
       - run: python -B tools/release_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: offline-${{ matrix.os }}-py${{ matrix.python }}
+          path: |
+            runs/ci-offline/
+            runs/ci-cbi/verification.json
+            runs/ci-cbi/execution.log
+            runs/ci-cbi/artifacts/
+            runs/ci-external/verification.json
+            runs/ci-external/execution.log
+            runs/ci-external/artifacts/
