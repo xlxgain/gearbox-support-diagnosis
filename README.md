@@ -13,10 +13,6 @@ data provide additional evaluations. The repository includes experiment code,
 fixed data splits, saved results, and tools for rebuilding statistics and figures.
 
 This is the **V7 experimental baseline associated with the RESS manuscript**.
-The Aalto input contract retains **acc3, acc4, acc1** in that order. This
-identifies the channels used in the saved experiments; it does not establish
-that the historical sensor-selection procedure has been independently verified.
-Saved run manifests, input hashes and reported results define the baseline.
 
 [中文使用说明](docs/USAGE_ZH.md) · [Paper–code correspondence](docs/PAPER_CODE_MAP.md)
 · [Detailed reproduction scope](docs/REPRODUCTION_STATUS.md)
