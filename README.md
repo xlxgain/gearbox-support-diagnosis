@@ -14,8 +14,6 @@ fixed data splits, saved results, and tools for rebuilding statistics and figure
 
 This is the **V7 experimental baseline associated with the RESS manuscript**.
 
-[中文使用说明](docs/USAGE_ZH.md) · [Paper–code correspondence](docs/PAPER_CODE_MAP.md)
-· [Detailed reproduction scope](docs/REPRODUCTION_STATUS.md)
 
 ## Research Scope and Main Features
 
